@@ -701,7 +701,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span> </div>
 <div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span>  <span class="comment">// check that the searched for name starts with the detector&#39;s</span></div>
 <div class="line"><a id="l00663" name="l00663"></a><span class="lineno">  663</span>  <span class="comment">// name as they are generated</span></div>
-<div class="line"><a id="l00664" name="l00664"></a><span class="lineno">  664</span>  <span class="keywordflow">if</span> (cname.substr(0, MEMBER_NAME.length()) != MEMBER_NAME) {</div>
+<div class="line"><a id="l00664" name="l00664"></a><span class="lineno">  664</span>  <span class="keywordflow">if</span> (!cname.starts_with(MEMBER_NAME)) {</div>
 <div class="line"><a id="l00665" name="l00665"></a><span class="lineno">  665</span>    <span class="keywordflow">return</span> std::shared_ptr&lt;const IComponent&gt;();</div>
 <div class="line"><a id="l00666" name="l00666"></a><span class="lineno">  666</span>  } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00667" name="l00667"></a><span class="lineno">  667</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../d6/dfb/classMantid_1_1Geometry_1_1CompAssembly.html#a70e59ac2a188d66f62ee1fd69f1d2979">CompAssembly::getComponentByName</a>(cname, nlevels);</div>

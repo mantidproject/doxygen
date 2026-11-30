@@ -325,7 +325,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>  <span class="comment">// return its value.</span></div>
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>  std::string lookFor = <span class="stringliteral">&quot;INS   HTYPE&quot;</span>;</div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; lines.size(); ++i) {</div>
-<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    <span class="keywordflow">if</span> (lines[i].substr(0, lookFor.size()) == lookFor) {</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    <span class="keywordflow">if</span> (lines[i].starts_with(lookFor)) {</div>
 <div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>      <span class="keywordflow">if</span> (lines[i].size() &lt; lookFor.size() + 7) {</div>
 <div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>        <span class="comment">// line too short</span></div>
 <div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>        <span class="keywordflow">return</span> <span class="stringliteral">&quot;HTYPE line too short&quot;</span>;</div>
@@ -347,7 +347,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>  <span class="comment">// return its value.</span></div>
 <div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>  std::string lookFor = <span class="stringliteral">&quot;INS   BANK&quot;</span>;</div>
 <div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; lines.size(); ++i) {</div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>    <span class="keywordflow">if</span> (lines[i].substr(0, lookFor.size()) == lookFor) {</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>    <span class="keywordflow">if</span> (lines[i].starts_with(lookFor)) {</div>
 <div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>      <span class="keywordflow">if</span> (lines[i].size() &lt; lookFor.size() + 3) {</div>
 <div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>        <span class="comment">// line too short</span></div>
 <div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>        <span class="keywordflow">return</span> 0;</div>
@@ -367,8 +367,8 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>  <span class="comment">// to their order in the file.</span></div>
 <div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; lines.size(); ++i) {</div>
 <div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>    <span class="keywordtype">string</span> line = lines[i];</div>
-<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>    <span class="keywordflow">if</span> (line.substr(0, 3) == <span class="stringliteral">&quot;INS&quot;</span>) { <span class="comment">// Ignore all lines that don&#39;t begin with INS</span></div>
-<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>      <span class="keywordflow">if</span> (line.contains(<span class="stringliteral">&quot;BNKPAR&quot;</span>)) {  <span class="comment">// We&#39;ve found start of a new bank</span></div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>    <span class="keywordflow">if</span> (line.starts_with(<span class="stringliteral">&quot;INS&quot;</span>)) {   <span class="comment">// Ignore all lines that don&#39;t begin with INS</span></div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>      <span class="keywordflow">if</span> (line.contains(<span class="stringliteral">&quot;BNKPAR&quot;</span>)) { <span class="comment">// We&#39;ve found start of a new bank</span></div>
 <div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>        bankStartIndex.emplace_back(i);</div>
 <div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>      }</div>
 <div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    } <span class="comment">// INS</span></div>
@@ -421,7 +421,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>                                               <span class="keywordtype">double</span> &amp;param2, <span class="keywordtype">double</span> &amp;param3, <span class="keywordtype">double</span> &amp;param4) {</div>
 <div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = lineIndex; i &lt; lines.size(); ++i) {</div>
 <div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>    <span class="keywordtype">string</span> line = lines[i];</div>
-<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>    <span class="keywordflow">if</span> ((line.substr(0, 3) == <span class="stringliteral">&quot;INS&quot;</span>) &amp;&amp; (line.substr(6, 4) == <span class="stringliteral">&quot;PRCF&quot;</span>)) {</div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>    <span class="keywordflow">if</span> ((line.starts_with(<span class="stringliteral">&quot;INS&quot;</span>)) &amp;&amp; (line.substr(6, 4) == <span class="stringliteral">&quot;PRCF&quot;</span>)) {</div>
 <div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>      std::istringstream paramLine;</div>
 <div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>      paramLine.str(lines[i].substr(15));</div>
 <div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>      paramLine &gt;&gt; param1 &gt;&gt; param2 &gt;&gt; param3 &gt;&gt; param4;</div>

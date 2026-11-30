@@ -196,9 +196,9 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  <span class="comment">// We must sort the peaks</span></div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  std::vector&lt;std::pair&lt;std::string, bool&gt;&gt; criteria;</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  <span class="keywordflow">if</span> (sortType.compare(0, 2, <span class="stringliteral">&quot;Re&quot;</span>) == 0)</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  <span class="keywordflow">if</span> (sortType.starts_with(<span class="stringliteral">&quot;Re&quot;</span>))</div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    criteria.emplace_back(<span class="stringliteral">&quot;DSpacing&quot;</span>, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sortType.compare(0, 2, <span class="stringliteral">&quot;Ru&quot;</span>) == 0)</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sortType.starts_with(<span class="stringliteral">&quot;Ru&quot;</span>))</div>
 <div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    criteria.emplace_back(<span class="stringliteral">&quot;RunNumber&quot;</span>, <span class="keyword">true</span>);</div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>  criteria.emplace_back(<span class="stringliteral">&quot;BankName&quot;</span>, <span class="keyword">true</span>);</div>
 <div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>  criteria.emplace_back(<span class="stringliteral">&quot;h&quot;</span>, <span class="keyword">true</span>);</div>
@@ -209,11 +209,11 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  <span class="comment">// =========================================</span></div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>  std::vector&lt;Peak&gt; peaks = <a class="code hl_variable" href="../../d3/d53/classMantid_1_1Crystal_1_1StatisticsOfPeaksWorkspace.html#a3f2fa5f0740ca7d4732fbc69311336a8">ws</a>-&gt;getPeaks();</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  <a class="code hl_function" href="../../d3/d53/classMantid_1_1Crystal_1_1StatisticsOfPeaksWorkspace.html#a7dd558a277fc3b0d448200ffa08ad754">doSortHKL</a>(<a class="code hl_variable" href="../../d3/d53/classMantid_1_1Crystal_1_1StatisticsOfPeaksWorkspace.html#a3f2fa5f0740ca7d4732fbc69311336a8">ws</a>, <span class="stringliteral">&quot;Overall&quot;</span>);</div>
-<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>  <span class="keywordflow">if</span> (sortType.compare(0, 2, <span class="stringliteral">&quot;Ov&quot;</span>) == 0)</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>  <span class="keywordflow">if</span> (sortType.starts_with(<span class="stringliteral">&quot;Ov&quot;</span>))</div>
 <div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  <span class="comment">// run number</span></div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  std::string oldSequence;</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="keywordflow">if</span> (sortType.compare(0, 2, <span class="stringliteral">&quot;Re&quot;</span>) == 0) {</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="keywordflow">if</span> (sortType.starts_with(<span class="stringliteral">&quot;Re&quot;</span>)) {</div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    <span class="keywordtype">double</span> dspacing = peaks[0].getDSpacing();</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <span class="keywordflow">if</span> (dspacing &gt; 3.0)</div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      oldSequence = <span class="stringliteral">&quot;Inf - 3.0&quot;</span>;</div>
@@ -229,7 +229,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>      oldSequence = <span class="stringliteral">&quot;1.0 - 0.5&quot;</span>;</div>
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>      oldSequence = <span class="stringliteral">&quot;0.5 - 0.0&quot;</span>;</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sortType.compare(0, 2, <span class="stringliteral">&quot;Ru&quot;</span>) == 0)</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sortType.starts_with(<span class="stringliteral">&quot;Ru&quot;</span>))</div>
 <div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    oldSequence = <a class="code hl_function" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string</a>(peaks[0].getRunNumber());</div>
 <div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    oldSequence = peaks[0].getBankName();</div>
@@ -238,7 +238,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span> </div>
 <div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <a class="code hl_class" href="../../d1/d33/classMantid_1_1DataObjects_1_1Peak.html">Peak</a> &amp;p = peaks[wi];</div>
 <div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    std::string sequence;</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <span class="keywordflow">if</span> (sortType.compare(0, 2, <span class="stringliteral">&quot;Re&quot;</span>) == 0) {</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <span class="keywordflow">if</span> (sortType.starts_with(<span class="stringliteral">&quot;Re&quot;</span>)) {</div>
 <div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>      <span class="keywordtype">double</span> dspacing = p.<a class="code hl_function" href="../../d1/d33/classMantid_1_1DataObjects_1_1Peak.html#a121a67444251c0dcd2bc6185be8f7bfa">getDSpacing</a>();</div>
 <div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>      <span class="keywordflow">if</span> (dspacing &gt; 3.0)</div>
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>        sequence = <span class="stringliteral">&quot;Inf - 3.0&quot;</span>;</div>
@@ -254,7 +254,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>        sequence = <span class="stringliteral">&quot;1.0 - 0.5&quot;</span>;</div>
 <div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>      <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        sequence = <span class="stringliteral">&quot;0.5 - 0.0&quot;</span>;</div>
-<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sortType.compare(0, 2, <span class="stringliteral">&quot;Ru&quot;</span>) == 0)</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sortType.starts_with(<span class="stringliteral">&quot;Ru&quot;</span>))</div>
 <div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>      sequence = <a class="code hl_function" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string</a>(p.<a class="code hl_function" href="../../d0/d3d/classMantid_1_1DataObjects_1_1BasePeak.html#a9b748cc5aa8088ab7e0cd66c8b6d9c26">getRunNumber</a>());</div>
 <div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>    <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>      sequence = p.<a class="code hl_function" href="../../d1/d33/classMantid_1_1DataObjects_1_1Peak.html#ad88e2bc6b9b5beb0cec5332aa28c8d58">getBankName</a>();</div>

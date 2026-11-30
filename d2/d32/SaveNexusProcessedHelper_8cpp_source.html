@@ -791,7 +791,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>  std::map&lt;std::string, std::string&gt; entries = <a class="code hl_variable" href="../../d2/de0/classMantid_1_1Nexus_1_1NexusFileIO.html#a383a79e0999cbd600ff9067ce4e442bb">m_filehandle</a>-&gt;getEntries();</div>
 <div class="line"><a id="l00712" name="l00712"></a><span class="lineno">  712</span>  <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;entrie : entries) {</div>
 <div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span>    <span class="keywordflow">if</span> (entrie.second == <span class="stringliteral">&quot;NXentry&quot;</span>) {</div>
-<div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>      <span class="keywordflow">if</span> (entrie.first.find(<span class="stringliteral">&quot;mantid_workspace_&quot;</span>) == 0)</div>
+<div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>      <span class="keywordflow">if</span> (entrie.first.starts_with(<span class="stringliteral">&quot;mantid_workspace_&quot;</span>))</div>
 <div class="line"><a id="l00715" name="l00715"></a><span class="lineno">  715</span>        <a class="code hl_variable" href="../../dd/d52/Matrix_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>++;</div>
 <div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span>    }</div>
 <div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span>  }</div>

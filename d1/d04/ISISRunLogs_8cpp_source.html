@@ -216,7 +216,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>  <span class="keyword">const</span> <span class="keyword">auto</span> &amp;props = run.<a class="code hl_function" href="../../db/da3/classMantid_1_1API_1_1LogManager.html#aa7c314fafca24ace92024789420f9f4e">getProperties</a>();</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> prop : props) {</div>
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <span class="comment">// add all properties starting with period</span></div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keywordflow">if</span> (prop-&gt;name().rfind(<span class="stringliteral">&quot;period&quot;</span>, 0) == 0) {</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keywordflow">if</span> (prop-&gt;name().starts_with(<span class="stringliteral">&quot;period&quot;</span>)) {</div>
 <div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>      <span class="comment">// add if not already in the list</span></div>
 <div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>      <span class="keywordflow">if</span> (std::find(retVal.cbegin(), retVal.cend(), prop-&gt;name()) == retVal.cend()) {</div>
 <div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>        retVal.emplace_back(prop-&gt;name());</div>

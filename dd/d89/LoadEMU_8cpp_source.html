@@ -1428,76 +1428,75 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l01291" name="l01291"></a><span class="lineno"> 1291</span>  <span class="keywordtype">size_t</span> binFiles = 0;</div>
 <div class="line"><a id="l01292" name="l01292"></a><span class="lineno"> 1292</span>  <span class="keyword">const</span> std::vector&lt;std::string&gt; &amp;subFiles = file.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#a87b0a92eadf4b98cab2ca9b13841d093">files</a>();</div>
 <div class="line"><a id="l01293" name="l01293"></a><span class="lineno"> 1293</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;subFile : subFiles) {</div>
-<div class="line"><a id="l01294" name="l01294"></a><span class="lineno"> 1294</span>    <span class="keyword">auto</span> len = subFile.length();</div>
-<div class="line"><a id="l01295" name="l01295"></a><span class="lineno"> 1295</span>    <span class="keywordflow">if</span> ((len &gt; 4) &amp;&amp; (subFile.find_first_of(<span class="stringliteral">&quot;\\/&quot;</span>, 0, 2) == std::string::npos)) {</div>
-<div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span>      <span class="keywordflow">if</span> ((subFile.rfind(<span class="stringliteral">&quot;.hdf&quot;</span>) == len - 4) &amp;&amp; (subFile.compare(0, 3, <span class="stringliteral">&quot;EMU&quot;</span>) == 0))</div>
-<div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span>        hdfFiles++;</div>
-<div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span>      <span class="keywordflow">else</span> <span class="keywordflow">if</span> (subFile.rfind(<span class="stringliteral">&quot;.bin&quot;</span>) == len - 4)</div>
-<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>        binFiles++;</div>
-<div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span>    }</div>
-<div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span>  }</div>
-<div class="line"><a id="l01302" name="l01302"></a><span class="lineno"> 1302</span> </div>
-<div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>  <span class="keywordflow">return</span> (hdfFiles == 1) &amp;&amp; (binFiles == 1) ? 50 : 0;</div>
-<div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span>}</div>
+<div class="line"><a id="l01294" name="l01294"></a><span class="lineno"> 1294</span>    <span class="keywordflow">if</span> ((subFile.length() &gt; 4) &amp;&amp; (subFile.find_first_of(<span class="stringliteral">&quot;\\/&quot;</span>, 0, 2) == std::string::npos)) {</div>
+<div class="line"><a id="l01295" name="l01295"></a><span class="lineno"> 1295</span>      <span class="keywordflow">if</span> (subFile.ends_with(<span class="stringliteral">&quot;.hdf&quot;</span>) &amp;&amp; subFile.starts_with(<span class="stringliteral">&quot;EMU&quot;</span>))</div>
+<div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span>        hdfFiles++;</div>
+<div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span>      <span class="keywordflow">else</span> <span class="keywordflow">if</span> (subFile.ends_with(<span class="stringliteral">&quot;.bin&quot;</span>))</div>
+<div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span>        binFiles++;</div>
+<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>    }</div>
+<div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span>  }</div>
+<div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span> </div>
+<div class="line"><a id="l01302" name="l01302"></a><span class="lineno"> 1302</span>  <span class="keywordflow">return</span> (hdfFiles == 1) &amp;&amp; (binFiles == 1) ? 50 : 0;</div>
+<div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>}</div>
 </div>
-<div class="line"><a id="l01305" name="l01305"></a><span class="lineno"> 1305</span> </div>
-<div class="line"><a id="l01308" name="l01308"></a><span class="lineno"><a class="line" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#af8bd35ed05b629a7bc24e64931f1b82e"> 1308</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#af8bd35ed05b629a7bc24e64931f1b82e">LoadEMUTar::init</a>() { <a class="code hl_function" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#a6dd0fd7bdcd432ca32c33f4a4c26583c">LoadEMU&lt;Kernel::FileDescriptor&gt;::init</a>(<span class="keyword">false</span>); }</div>
-<div class="line"><a id="l01309" name="l01309"></a><span class="lineno"> 1309</span> </div>
-<div class="foldopen" id="foldopen01313" data-start="{" data-end="}">
-<div class="line"><a id="l01313" name="l01313"></a><span class="lineno"><a class="line" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#acf96d648fe41945c7f1e6a863d882168"> 1313</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#acf96d648fe41945c7f1e6a863d882168">LoadEMUTar::exec</a>() {</div>
-<div class="line"><a id="l01314" name="l01314"></a><span class="lineno"> 1314</span> </div>
-<div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span>  <span class="comment">// Opens the tar and extracts the hdf and event data to temporary files</span></div>
-<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span>  std::string filename = <a class="code hl_function" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#a3f42e205cfdb677cc2b4033e4f2ef3da">Base::getPropertyValue</a>(<a class="code hl_variable" href="../../d8/d23/namespaceMantid_1_1DataHandling.html#a6680bb68283f7fa1125f830305e84f68">FilenameStr</a>);</div>
-<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>  <a class="code hl_class" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html">ANSTO::Tar::File</a> tarFile(filename);</div>
-<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>  <span class="keywordflow">if</span> (!tarFile.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#ae75263223194cace518a724fedfee1a3">good</a>())</div>
-<div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span>    <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;invalid EMU tar file&quot;</span>);</div>
-<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span> </div>
-<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>  <span class="comment">// dataset selection not supported in tar version - order is not guaranteed</span></div>
-<div class="line"><a id="l01322" name="l01322"></a><span class="lineno"> 1322</span>  <a class="code hl_variable" href="../../d7/de9/classMantid_1_1DataHandling_1_1LoadEMU.html#af26cf8f1686f0023def21b4579b34eff">m_datasetIndex</a> = 0;</div>
-<div class="line"><a id="l01323" name="l01323"></a><span class="lineno"> 1323</span> </div>
-<div class="line"><a id="l01324" name="l01324"></a><span class="lineno"> 1324</span>  <span class="comment">// lambda functions to find the first file of extension and to extract</span></div>
-<div class="line"><a id="l01325" name="l01325"></a><span class="lineno"> 1325</span>  <span class="comment">// the file</span></div>
-<div class="line"><a id="l01326" name="l01326"></a><span class="lineno"> 1326</span>  <span class="keyword">const</span> std::vector&lt;std::string&gt; &amp;files = tarFile.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#a87b0a92eadf4b98cab2ca9b13841d093">files</a>();</div>
-<div class="line"><a id="l01327" name="l01327"></a><span class="lineno"> 1327</span>  <span class="keyword">auto</span> selectFile = [&amp;](<span class="keyword">const</span> std::string &amp;ext) {</div>
-<div class="line"><a id="l01328" name="l01328"></a><span class="lineno"> 1328</span>    <span class="keyword">auto</span> itf = std::find_if(files.cbegin(), files.cend(),</div>
-<div class="line"><a id="l01329" name="l01329"></a><span class="lineno"> 1329</span>                            [&amp;ext](<span class="keyword">const</span> std::string &amp;file) { return file.rfind(ext) == file.length() - 4; });</div>
-<div class="line"><a id="l01330" name="l01330"></a><span class="lineno"> 1330</span>    <span class="keywordflow">if</span> (itf == files.end())</div>
-<div class="line"><a id="l01331" name="l01331"></a><span class="lineno"> 1331</span>      <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;missing tar file data&quot;</span>);</div>
-<div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>      tarFile.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#a818cf1f7808b6692c7845a2bcd0fcd5c">select</a>(itf-&gt;c_str());</div>
-<div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span>  };</div>
-<div class="line"><a id="l01335" name="l01335"></a><span class="lineno"> 1335</span>  <span class="keyword">auto</span> extractFile = [&amp;](Poco::TemporaryFile &amp;tfile) {</div>
-<div class="line"><a id="l01336" name="l01336"></a><span class="lineno"> 1336</span>    std::shared_ptr&lt;FILE&gt; handle(fopen(tfile.path().c_str(), <span class="stringliteral">&quot;wb&quot;</span>), fclose);</div>
-<div class="line"><a id="l01337" name="l01337"></a><span class="lineno"> 1337</span>    <span class="keywordflow">if</span> (handle) {</div>
-<div class="line"><a id="l01338" name="l01338"></a><span class="lineno"> 1338</span>      <span class="comment">// copy content</span></div>
-<div class="line"><a id="l01339" name="l01339"></a><span class="lineno"> 1339</span>      <span class="keywordtype">char</span> buffer[4096];</div>
-<div class="line"><a id="l01340" name="l01340"></a><span class="lineno"> 1340</span>      <span class="keywordtype">size_t</span> bytesRead;</div>
-<div class="line"><a id="l01341" name="l01341"></a><span class="lineno"> 1341</span>      <span class="keywordflow">while</span> (0 != (bytesRead = tarFile.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#a7b3460c3ea3c122b0f78bddcf219d5ca">read</a>(buffer, <span class="keyword">sizeof</span>(buffer))))</div>
-<div class="line"><a id="l01342" name="l01342"></a><span class="lineno"> 1342</span>        fwrite(buffer, bytesRead, 1, handle.get());</div>
-<div class="line"><a id="l01343" name="l01343"></a><span class="lineno"> 1343</span>      handle.reset();</div>
-<div class="line"><a id="l01344" name="l01344"></a><span class="lineno"> 1344</span>    }</div>
-<div class="line"><a id="l01345" name="l01345"></a><span class="lineno"> 1345</span>  };</div>
-<div class="line"><a id="l01346" name="l01346"></a><span class="lineno"> 1346</span> </div>
-<div class="line"><a id="l01347" name="l01347"></a><span class="lineno"> 1347</span>  <span class="comment">// extract hdf file into tmp file</span></div>
-<div class="line"><a id="l01348" name="l01348"></a><span class="lineno"> 1348</span>  selectFile(<span class="stringliteral">&quot;.hdf&quot;</span>);</div>
-<div class="line"><a id="l01349" name="l01349"></a><span class="lineno"> 1349</span>  Poco::TemporaryFile hdfFile;</div>
-<div class="line"><a id="l01350" name="l01350"></a><span class="lineno"> 1350</span>  extractFile(hdfFile);</div>
-<div class="line"><a id="l01351" name="l01351"></a><span class="lineno"> 1351</span> </div>
-<div class="line"><a id="l01352" name="l01352"></a><span class="lineno"> 1352</span>  <span class="comment">// extract the event file</span></div>
-<div class="line"><a id="l01353" name="l01353"></a><span class="lineno"> 1353</span>  selectFile(<span class="stringliteral">&quot;.bin&quot;</span>);</div>
-<div class="line"><a id="l01354" name="l01354"></a><span class="lineno"> 1354</span>  Poco::TemporaryFile eventFile;</div>
-<div class="line"><a id="l01355" name="l01355"></a><span class="lineno"> 1355</span>  extractFile(eventFile);</div>
-<div class="line"><a id="l01356" name="l01356"></a><span class="lineno"> 1356</span> </div>
-<div class="line"><a id="l01357" name="l01357"></a><span class="lineno"> 1357</span>  <span class="comment">// call the common loader</span></div>
-<div class="line"><a id="l01358" name="l01358"></a><span class="lineno"> 1358</span>  <a class="code hl_function" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#aace3ff902f31d5cfa309fff3d6b069aa">LoadEMU&lt;Kernel::FileDescriptor&gt;::exec</a>(hdfFile.path(), eventFile.path());</div>
-<div class="line"><a id="l01359" name="l01359"></a><span class="lineno"> 1359</span>}</div>
+<div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span> </div>
+<div class="line"><a id="l01307" name="l01307"></a><span class="lineno"><a class="line" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#af8bd35ed05b629a7bc24e64931f1b82e"> 1307</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#af8bd35ed05b629a7bc24e64931f1b82e">LoadEMUTar::init</a>() { <a class="code hl_function" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#a6dd0fd7bdcd432ca32c33f4a4c26583c">LoadEMU&lt;Kernel::FileDescriptor&gt;::init</a>(<span class="keyword">false</span>); }</div>
+<div class="line"><a id="l01308" name="l01308"></a><span class="lineno"> 1308</span> </div>
+<div class="foldopen" id="foldopen01312" data-start="{" data-end="}">
+<div class="line"><a id="l01312" name="l01312"></a><span class="lineno"><a class="line" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#acf96d648fe41945c7f1e6a863d882168"> 1312</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#acf96d648fe41945c7f1e6a863d882168">LoadEMUTar::exec</a>() {</div>
+<div class="line"><a id="l01313" name="l01313"></a><span class="lineno"> 1313</span> </div>
+<div class="line"><a id="l01314" name="l01314"></a><span class="lineno"> 1314</span>  <span class="comment">// Opens the tar and extracts the hdf and event data to temporary files</span></div>
+<div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span>  std::string filename = <a class="code hl_function" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#a3f42e205cfdb677cc2b4033e4f2ef3da">Base::getPropertyValue</a>(<a class="code hl_variable" href="../../d8/d23/namespaceMantid_1_1DataHandling.html#a6680bb68283f7fa1125f830305e84f68">FilenameStr</a>);</div>
+<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span>  <a class="code hl_class" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html">ANSTO::Tar::File</a> tarFile(filename);</div>
+<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>  <span class="keywordflow">if</span> (!tarFile.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#ae75263223194cace518a724fedfee1a3">good</a>())</div>
+<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>    <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;invalid EMU tar file&quot;</span>);</div>
+<div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span> </div>
+<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span>  <span class="comment">// dataset selection not supported in tar version - order is not guaranteed</span></div>
+<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>  <a class="code hl_variable" href="../../d7/de9/classMantid_1_1DataHandling_1_1LoadEMU.html#af26cf8f1686f0023def21b4579b34eff">m_datasetIndex</a> = 0;</div>
+<div class="line"><a id="l01322" name="l01322"></a><span class="lineno"> 1322</span> </div>
+<div class="line"><a id="l01323" name="l01323"></a><span class="lineno"> 1323</span>  <span class="comment">// lambda functions to find the first file of extension and to extract</span></div>
+<div class="line"><a id="l01324" name="l01324"></a><span class="lineno"> 1324</span>  <span class="comment">// the file</span></div>
+<div class="line"><a id="l01325" name="l01325"></a><span class="lineno"> 1325</span>  <span class="keyword">const</span> std::vector&lt;std::string&gt; &amp;files = tarFile.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#a87b0a92eadf4b98cab2ca9b13841d093">files</a>();</div>
+<div class="line"><a id="l01326" name="l01326"></a><span class="lineno"> 1326</span>  <span class="keyword">auto</span> selectFile = [&amp;](<span class="keyword">const</span> std::string &amp;ext) {</div>
+<div class="line"><a id="l01327" name="l01327"></a><span class="lineno"> 1327</span>    <span class="keyword">auto</span> itf = std::find_if(files.cbegin(), files.cend(),</div>
+<div class="line"><a id="l01328" name="l01328"></a><span class="lineno"> 1328</span>                            [&amp;ext](<span class="keyword">const</span> std::string &amp;file) { return file.rfind(ext) == file.length() - 4; });</div>
+<div class="line"><a id="l01329" name="l01329"></a><span class="lineno"> 1329</span>    <span class="keywordflow">if</span> (itf == files.end())</div>
+<div class="line"><a id="l01330" name="l01330"></a><span class="lineno"> 1330</span>      <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;missing tar file data&quot;</span>);</div>
+<div class="line"><a id="l01331" name="l01331"></a><span class="lineno"> 1331</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span>      tarFile.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#a818cf1f7808b6692c7845a2bcd0fcd5c">select</a>(itf-&gt;c_str());</div>
+<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>  };</div>
+<div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span>  <span class="keyword">auto</span> extractFile = [&amp;](Poco::TemporaryFile &amp;tfile) {</div>
+<div class="line"><a id="l01335" name="l01335"></a><span class="lineno"> 1335</span>    std::shared_ptr&lt;FILE&gt; handle(fopen(tfile.path().c_str(), <span class="stringliteral">&quot;wb&quot;</span>), fclose);</div>
+<div class="line"><a id="l01336" name="l01336"></a><span class="lineno"> 1336</span>    <span class="keywordflow">if</span> (handle) {</div>
+<div class="line"><a id="l01337" name="l01337"></a><span class="lineno"> 1337</span>      <span class="comment">// copy content</span></div>
+<div class="line"><a id="l01338" name="l01338"></a><span class="lineno"> 1338</span>      <span class="keywordtype">char</span> buffer[4096];</div>
+<div class="line"><a id="l01339" name="l01339"></a><span class="lineno"> 1339</span>      <span class="keywordtype">size_t</span> bytesRead;</div>
+<div class="line"><a id="l01340" name="l01340"></a><span class="lineno"> 1340</span>      <span class="keywordflow">while</span> (0 != (bytesRead = tarFile.<a class="code hl_function" href="../../d6/d1d/classMantid_1_1DataHandling_1_1ANSTO_1_1Tar_1_1File.html#a7b3460c3ea3c122b0f78bddcf219d5ca">read</a>(buffer, <span class="keyword">sizeof</span>(buffer))))</div>
+<div class="line"><a id="l01341" name="l01341"></a><span class="lineno"> 1341</span>        fwrite(buffer, bytesRead, 1, handle.get());</div>
+<div class="line"><a id="l01342" name="l01342"></a><span class="lineno"> 1342</span>      handle.reset();</div>
+<div class="line"><a id="l01343" name="l01343"></a><span class="lineno"> 1343</span>    }</div>
+<div class="line"><a id="l01344" name="l01344"></a><span class="lineno"> 1344</span>  };</div>
+<div class="line"><a id="l01345" name="l01345"></a><span class="lineno"> 1345</span> </div>
+<div class="line"><a id="l01346" name="l01346"></a><span class="lineno"> 1346</span>  <span class="comment">// extract hdf file into tmp file</span></div>
+<div class="line"><a id="l01347" name="l01347"></a><span class="lineno"> 1347</span>  selectFile(<span class="stringliteral">&quot;.hdf&quot;</span>);</div>
+<div class="line"><a id="l01348" name="l01348"></a><span class="lineno"> 1348</span>  Poco::TemporaryFile hdfFile;</div>
+<div class="line"><a id="l01349" name="l01349"></a><span class="lineno"> 1349</span>  extractFile(hdfFile);</div>
+<div class="line"><a id="l01350" name="l01350"></a><span class="lineno"> 1350</span> </div>
+<div class="line"><a id="l01351" name="l01351"></a><span class="lineno"> 1351</span>  <span class="comment">// extract the event file</span></div>
+<div class="line"><a id="l01352" name="l01352"></a><span class="lineno"> 1352</span>  selectFile(<span class="stringliteral">&quot;.bin&quot;</span>);</div>
+<div class="line"><a id="l01353" name="l01353"></a><span class="lineno"> 1353</span>  Poco::TemporaryFile eventFile;</div>
+<div class="line"><a id="l01354" name="l01354"></a><span class="lineno"> 1354</span>  extractFile(eventFile);</div>
+<div class="line"><a id="l01355" name="l01355"></a><span class="lineno"> 1355</span> </div>
+<div class="line"><a id="l01356" name="l01356"></a><span class="lineno"> 1356</span>  <span class="comment">// call the common loader</span></div>
+<div class="line"><a id="l01357" name="l01357"></a><span class="lineno"> 1357</span>  <a class="code hl_function" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#aace3ff902f31d5cfa309fff3d6b069aa">LoadEMU&lt;Kernel::FileDescriptor&gt;::exec</a>(hdfFile.path(), eventFile.path());</div>
+<div class="line"><a id="l01358" name="l01358"></a><span class="lineno"> 1358</span>}</div>
 </div>
-<div class="line"><a id="l01360" name="l01360"></a><span class="lineno"> 1360</span> </div>
-<div class="line"><a id="l01361" name="l01361"></a><span class="lineno"> 1361</span><span class="comment">// register the algorithms into the AlgorithmFactory</span></div>
-<div class="line"><a id="l01362" name="l01362"></a><span class="lineno"> 1362</span><a class="code hl_define" href="../../d5/db4/RegisterFileLoader_8h.html#a2f226eb8da0d4adb411ba1400602ff86">DECLARE_FILELOADER_ALGORITHM</a>(<a class="code hl_class" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html">LoadEMUTar</a>)</div>
-<div class="line"><a id="l01363" name="l01363"></a><span class="lineno"> 1363</span><a class="code hl_define" href="../../d5/db4/RegisterFileLoader_8h.html#a158d869347050051314884830cd89471">DECLARE_NEXUS_FILELOADER_ALGORITHM</a>(<a class="code hl_class" href="../../de/dba/classMantid_1_1DataHandling_1_1LoadEMUHdf.html">LoadEMUHdf</a>)</div>
-<div class="line"><a id="l01364" name="l01364"></a><span class="lineno"> 1364</span> </div>
-<div class="line"><a id="l01365" name="l01365"></a><span class="lineno"> 1365</span>} <span class="comment">// namespace Mantid::DataHandling</span></div>
+<div class="line"><a id="l01359" name="l01359"></a><span class="lineno"> 1359</span> </div>
+<div class="line"><a id="l01360" name="l01360"></a><span class="lineno"> 1360</span><span class="comment">// register the algorithms into the AlgorithmFactory</span></div>
+<div class="line"><a id="l01361" name="l01361"></a><span class="lineno"> 1361</span><a class="code hl_define" href="../../d5/db4/RegisterFileLoader_8h.html#a2f226eb8da0d4adb411ba1400602ff86">DECLARE_FILELOADER_ALGORITHM</a>(<a class="code hl_class" href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html">LoadEMUTar</a>)</div>
+<div class="line"><a id="l01362" name="l01362"></a><span class="lineno"> 1362</span><a class="code hl_define" href="../../d5/db4/RegisterFileLoader_8h.html#a158d869347050051314884830cd89471">DECLARE_NEXUS_FILELOADER_ALGORITHM</a>(<a class="code hl_class" href="../../de/dba/classMantid_1_1DataHandling_1_1LoadEMUHdf.html">LoadEMUHdf</a>)</div>
+<div class="line"><a id="l01363" name="l01363"></a><span class="lineno"> 1363</span> </div>
+<div class="line"><a id="l01364" name="l01364"></a><span class="lineno"> 1364</span>} <span class="comment">// namespace Mantid::DataHandling</span></div>
 </div>
 </div>
 </div>
@@ -1627,9 +1626,9 @@ $(document).ready(function() { init_codefold(1); });
 <div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMUTar_html_ac80d70087e1ff32605e9e581fa26ff27"><div class="ttname"><a href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#ac80d70087e1ff32605e9e581fa26ff27">Mantid::DataHandling::LoadEMUTar::name</a></div><div class="ttdeci">const std::string name() const override</div><div class="ttdoc">Algorithms name for identification.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l01272">LoadEMU.cpp:1272</a></div></div>
 <div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMUTar_html_ac8c973a69f48c233490de92801e3c52f"><div class="ttname"><a href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#ac8c973a69f48c233490de92801e3c52f">Mantid::DataHandling::LoadEMUTar::confidence</a></div><div class="ttdeci">int confidence(Kernel::FileDescriptor &amp;descriptor) const override</div><div class="ttdoc">Return the confidence as an integer value that this algorithm can load the file descriptor.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l01282">LoadEMU.cpp:1282</a></div></div>
 <div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMUTar_html_ace8cd1417b459e76ebd0aabded8f17e1"><div class="ttname"><a href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#ace8cd1417b459e76ebd0aabded8f17e1">Mantid::DataHandling::LoadEMUTar::category</a></div><div class="ttdeci">const std::string category() const override</div><div class="ttdoc">Algorithm's category for identification.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l01269">LoadEMU.cpp:1269</a></div></div>
-<div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMUTar_html_acf96d648fe41945c7f1e6a863d882168"><div class="ttname"><a href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#acf96d648fe41945c7f1e6a863d882168">Mantid::DataHandling::LoadEMUTar::exec</a></div><div class="ttdeci">void exec() override</div><div class="ttdoc">Execute the algorithm.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l01313">LoadEMU.cpp:1313</a></div></div>
+<div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMUTar_html_acf96d648fe41945c7f1e6a863d882168"><div class="ttname"><a href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#acf96d648fe41945c7f1e6a863d882168">Mantid::DataHandling::LoadEMUTar::exec</a></div><div class="ttdeci">void exec() override</div><div class="ttdoc">Execute the algorithm.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l01312">LoadEMU.cpp:1312</a></div></div>
 <div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMUTar_html_adabf0f7f899bd72cbc129ae4c34ae696"><div class="ttname"><a href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#adabf0f7f899bd72cbc129ae4c34ae696">Mantid::DataHandling::LoadEMUTar::seeAlso</a></div><div class="ttdeci">const std::vector&lt; std::string &gt; seeAlso() const override</div><div class="ttdoc">Similar algorithms.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l01267">LoadEMU.cpp:1267</a></div></div>
-<div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMUTar_html_af8bd35ed05b629a7bc24e64931f1b82e"><div class="ttname"><a href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#af8bd35ed05b629a7bc24e64931f1b82e">Mantid::DataHandling::LoadEMUTar::init</a></div><div class="ttdeci">void init() override</div><div class="ttdoc">Initialise the algorithm and declare the standard properties for the general file descriptor.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l01308">LoadEMU.cpp:1308</a></div></div>
+<div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMUTar_html_af8bd35ed05b629a7bc24e64931f1b82e"><div class="ttname"><a href="../../d9/d1b/classMantid_1_1DataHandling_1_1LoadEMUTar.html#af8bd35ed05b629a7bc24e64931f1b82e">Mantid::DataHandling::LoadEMUTar::init</a></div><div class="ttdeci">void init() override</div><div class="ttdoc">Initialise the algorithm and declare the standard properties for the general file descriptor.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l01307">LoadEMU.cpp:1307</a></div></div>
 <div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMU_html"><div class="ttname"><a href="../../d7/de9/classMantid_1_1DataHandling_1_1LoadEMU.html">Mantid::DataHandling::LoadEMU</a></div><div class="ttdef"><b>Definition</b> <a href="../../d3/d63/LoadEMU_8h_source.html#l00034">LoadEMU.h:34</a></div></div>
 <div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMU_html_a22e39e9eb4a2ca17b13c10939152d49f"><div class="ttname"><a href="../../d7/de9/classMantid_1_1DataHandling_1_1LoadEMU.html#a22e39e9eb4a2ca17b13c10939152d49f">Mantid::DataHandling::LoadEMU::prepareEventStorage</a></div><div class="ttdeci">void prepareEventStorage(ANSTO::ProgressTracker &amp;prog, const std::vector&lt; size_t &gt; &amp;eventCounts, std::vector&lt; EventVector_pt &gt; &amp;eventVectors)</div><div class="ttdoc">Allocate space for the event storage in eventVectors after the eventCounts have been determined.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l00853">LoadEMU.cpp:853</a></div></div>
 <div class="ttc" id="aclassMantid_1_1DataHandling_1_1LoadEMU_html_a2792856db4fed79c21d349503a034637"><div class="ttname"><a href="../../d7/de9/classMantid_1_1DataHandling_1_1LoadEMU.html#a2792856db4fed79c21d349503a034637">Mantid::DataHandling::LoadEMU::calibrateDopplerPhase</a></div><div class="ttdeci">void calibrateDopplerPhase(const std::vector&lt; size_t &gt; &amp;eventCounts, const std::vector&lt; EventVector_pt &gt; &amp;eventVectors)</div><div class="ttdoc">Calibrate the doppler phase based on the analysed events using the eventCounts and eventVectors.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d89/LoadEMU_8cpp_source.html#l00905">LoadEMU.cpp:905</a></div></div>

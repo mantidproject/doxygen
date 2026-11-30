@@ -435,7 +435,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span> </div>
 <div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>  std::string rowName = <a class="code hl_function" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#a5356ea547c4381e4144caa2b37599ead">getProperty</a>(<span class="stringliteral">&quot;RowName&quot;</span>);</div>
 <div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>  <span class="keywordtype">double</span> completeness = 0.0;</div>
-<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>  <span class="keywordflow">if</span> (rowName.substr(0, 4) != <span class="stringliteral">&quot;bank&quot;</span>) {</div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>  <span class="keywordflow">if</span> (!rowName.starts_with(<span class="stringliteral">&quot;bank&quot;</span>)) {</div>
 <div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>    completeness = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(statistics.<a class="code hl_variable" href="../../de/ddd/classMantid_1_1Crystal_1_1PeakStatisticsTools_1_1PeaksStatistics.html#a9d730dd6e131fff5a1b28f0051402a89">m_completeness</a>);</div>
 <div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>  }</div>
 <div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span> </div>

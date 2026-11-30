@@ -134,7 +134,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>std::vector&lt;std::string&gt; getFunctionNamesInString(std::string <span class="keyword">const</span> &amp;functionString) {</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  std::vector&lt;std::string&gt; functionNames;</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span> &amp;str : <a class="code hl_function" href="../../df/d7a/namespaceMantidQt_1_1MantidWidgets.html#a83dbef7bbcde1aa9ad09681274460980">splitStringBy</a>(functionString, <span class="stringliteral">&quot;,();&quot;</span>))</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    if (str.substr(0, 5) == <span class="stringliteral">&quot;name=&quot;</span>)</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    if (str.starts_with(<span class="stringliteral">&quot;name=&quot;</span>))</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>      functionNames.emplace_back(str.substr(5));</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>  <span class="keywordflow">return</span> functionNames;</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>}</div>

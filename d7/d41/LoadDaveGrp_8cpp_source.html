@@ -137,7 +137,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  <span class="comment">// First line is a comment: #</span></div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  std::getline(descriptor.<a class="code hl_function" href="../../dd/dab/classMantid_1_1Kernel_1_1FileDescriptor.html#aa05a22956650201e9f29cdb36b712719">data</a>(), curline);</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <span class="keywordflow">if</span> (curline.substr(0, 1) == <span class="stringliteral">&quot;#&quot;</span>) {</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <span class="keywordflow">if</span> (curline.starts_with(<span class="stringliteral">&quot;#&quot;</span>)) {</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    daveGrp = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  } <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordflow">return</span> 0;</div>
@@ -151,7 +151,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  <span class="comment">// Third line is a comment: #</span></div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  std::getline(descriptor.<a class="code hl_function" href="../../dd/dab/classMantid_1_1Kernel_1_1FileDescriptor.html#aa05a22956650201e9f29cdb36b712719">data</a>(), curline);</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <span class="keywordflow">if</span> (curline.substr(0, 1) != <span class="stringliteral">&quot;#&quot;</span>)</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <span class="keywordflow">if</span> (!curline.starts_with(<span class="stringliteral">&quot;#&quot;</span>))</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">return</span> 0;</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  <span class="comment">// Fourth line is an integer</span></div>

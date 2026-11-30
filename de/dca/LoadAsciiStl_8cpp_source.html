@@ -119,7 +119,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  std::string line;</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  getline(file, line);</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  boost::trim(line);</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  <span class="keywordflow">return</span> (line.size() &gt;= 5 &amp;&amp; line.substr(0, 5) == <span class="stringliteral">&quot;solid&quot;</span>);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  <span class="keywordflow">return</span> line.starts_with(<span class="stringliteral">&quot;solid&quot;</span>);</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>}</div>
 </div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
@@ -210,10 +210,10 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  <a class="code hl_variable" href="../../d3/d41/classMantid_1_1DataHandling_1_1LoadAsciiStl.html#a740f822d782c36ec162a41d7b80b56d4">m_lineNumber</a>++;</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  <span class="keywordflow">if</span> (getline(file, line)) {</div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    boost::trim(line);</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    <span class="keywordflow">if</span> (line.size() &lt; type.size() || line.substr(0, type.size()) != type) {</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    <span class="keywordflow">if</span> (!line.starts_with(type)) {</div>
 <div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>      <span class="comment">// Before throwing, check for endsolid statment</span></div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>      <span class="keyword">const</span> std::string type2 = <span class="stringliteral">&quot;endsolid&quot;</span>;</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>      <span class="keywordflow">if</span> (line.size() &lt; type2.size() || line.substr(0, type2.size()) != type2) {</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>      <span class="keywordflow">if</span> (!line.starts_with(type2)) {</div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <span class="keywordflow">throw</span> <a class="code hl_class" href="../../d1/d26/classMantid_1_1Kernel_1_1Exception_1_1ParseError.html">Kernel::Exception::ParseError</a>(<span class="stringliteral">&quot;Expected STL line begining with &quot;</span> + type + <span class="stringliteral">&quot; or &quot;</span> + type2, <a class="code hl_variable" href="../../d9/d70/classMantid_1_1DataHandling_1_1LoadSingleMesh.html#a7c0c8a0a3cce27a7584bb2ed8b8c7621">m_filename</a>,</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>                                            <a class="code hl_variable" href="../../d3/d41/classMantid_1_1DataHandling_1_1LoadAsciiStl.html#a740f822d782c36ec162a41d7b80b56d4">m_lineNumber</a>);</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>      } <span class="keywordflow">else</span> {</div>

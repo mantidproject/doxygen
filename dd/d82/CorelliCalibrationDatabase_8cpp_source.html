@@ -705,7 +705,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00699" name="l00699"></a><span class="lineno">  699</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; num_components; ++i) {</div>
 <div class="line"><a id="l00700" name="l00700"></a><span class="lineno">  700</span>    std::string compname = component_info.name(i);</div>
 <div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span>    <span class="comment">// a component starts with bank must be a bank</span></div>
-<div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span>    <span class="keywordflow">if</span> (compname.compare(0, 4, <span class="stringliteral">&quot;bank&quot;</span>) == 0) {</div>
+<div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span>    <span class="keywordflow">if</span> (compname.starts_with(<span class="stringliteral">&quot;bank&quot;</span>)) {</div>
 <div class="line"><a id="l00703" name="l00703"></a><span class="lineno">  703</span>      componentnames.push_back(compname + <span class="stringliteral">&quot;/sixteenpack&quot;</span>);</div>
 <div class="line"><a id="l00704" name="l00704"></a><span class="lineno">  704</span>    }</div>
 <div class="line"><a id="l00705" name="l00705"></a><span class="lineno">  705</span>  }</div>

@@ -207,7 +207,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span> </div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  std::string noSpaces = boost::algorithm::erase_all_copy(noCentering, <span class="stringliteral">&quot; &quot;</span>);</div>
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span> </div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>  <span class="keywordflow">if</span> (noSpaces.substr(0, 1) == <span class="stringliteral">&quot;1&quot;</span> &amp;&amp; noSpaces.size() &gt; 2 &amp;&amp; noSpaces.substr(noSpaces.size() - 1, 1) == <span class="stringliteral">&quot;1&quot;</span>) {</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>  <span class="keywordflow">if</span> (noSpaces.starts_with(<span class="stringliteral">&quot;1&quot;</span>) &amp;&amp; noSpaces.size() &gt; 2 &amp;&amp; noSpaces.ends_with(<span class="stringliteral">&quot;1&quot;</span>)) {</div>
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    noSpaces = noSpaces.substr(1, noSpaces.size() - 2);</div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  }</div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span> </div>

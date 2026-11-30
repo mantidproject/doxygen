@@ -126,7 +126,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  }</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  boost::trim(line);</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <span class="keywordflow">while</span> (line.empty() || line.substr(0, 1) == <span class="stringliteral">&quot;#&quot;</span>) {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <span class="keywordflow">while</span> (line.empty() || line.starts_with(<span class="stringliteral">&quot;#&quot;</span>)) {</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordflow">if</span> (!getline(<a class="code hl_variable" href="../../d9/d70/classMantid_1_1DataHandling_1_1LoadSingleMesh.html#a7e2a8d38a14a082f171c70773c4706a5">m_file</a>, line)) {</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    }</div>

@@ -247,7 +247,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    data.push_back(<span class="stringliteral">&quot;module1&quot;</span>);</div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>  <span class="keywordflow">else</span> <span class="keywordflow">if</span> (inst == <span class="stringliteral">&quot;GPPD&quot;</span>) {</div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;moduleName : inputNames) {</div>
-<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>      <span class="keywordflow">if</span> (moduleName.compare(0, 4, <span class="stringliteral">&quot;bank&quot;</span>) == 0)</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>      <span class="keywordflow">if</span> (moduleName.starts_with(<span class="stringliteral">&quot;bank&quot;</span>))</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>        data = <a class="code hl_function" href="../../d5/d26/classMantid_1_1DataHandling_1_1LoadCSNSNexus.html#af339b8a0eb6e3ae36cc692174544379f">getGPPDModules</a>(moduleName);</div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>      <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>        data.push_back(moduleName);</div>
