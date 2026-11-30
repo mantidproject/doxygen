@@ -200,7 +200,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>  <span class="keywordtype">void</span> setProperty(<span class="keyword">const</span> std::string &amp;columnName, <span class="keyword">const</span> <span class="keywordtype">int</span> rowIndex, <span class="keywordtype">object</span> <a class="code hl_variable" href="../../d5/d0b/FitMW_8cpp.html#aee90379adb0307effb138f4871edbc5c">value</a>) {</div>
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    <span class="keyword">auto</span> &amp;peak = m_peaksWorkspace.getPeak(rowIndex);</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keywordflow">if</span> (m_setterMap.find(columnName) == m_setterMap.end()) {</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keywordflow">if</span> (!m_setterMap.contains(columnName)) {</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>      <span class="keywordflow">throw</span> std::runtime_error(columnName + <span class="stringliteral">&quot; is a read only column of a peaks workspace&quot;</span>);</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    }</div>
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    m_setterMap[columnName](peak, std::move(<a class="code hl_variable" href="../../d5/d0b/FitMW_8cpp.html#aee90379adb0307effb138f4871edbc5c">value</a>));</div>

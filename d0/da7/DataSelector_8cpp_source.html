@@ -376,7 +376,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>  QString baseName = qfio.completeBaseName();</div>
 <div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span> </div>
 <div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>  <span class="comment">// make up a name for the group workspace, if multiple files are specified</span></div>
-<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>  <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d1/d86/classMantidQt_1_1MantidWidgets_1_1DataSelector.html#a1884b1de0f6762c7e5e66683842e4fda">m_uiForm</a>.rfFileInput-&gt;allowMultipleFiles() &amp;&amp; filepath.count(<span class="stringliteral">&quot;,&quot;</span>) &gt; 0) {</div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>  <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d1/d86/classMantidQt_1_1MantidWidgets_1_1DataSelector.html#a1884b1de0f6762c7e5e66683842e4fda">m_uiForm</a>.rfFileInput-&gt;allowMultipleFiles() &amp;&amp; filepath.contains(<span class="stringliteral">&quot;,&quot;</span>)) {</div>
 <div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>    baseName += <span class="stringliteral">&quot;_group&quot;</span>;</div>
 <div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>  }</div>
 <div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span> </div>

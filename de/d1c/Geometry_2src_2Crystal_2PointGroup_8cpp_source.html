@@ -155,7 +155,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="../../d1/d26/classMantid_1_1Geometry_1_1PointGroup.html#a3ff5be06c0cc2a5e1db6bf4e4beffb0f">   81</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="../../d1/d26/classMantid_1_1Geometry_1_1PointGroup.html#a3ff5be06c0cc2a5e1db6bf4e4beffb0f">PointGroup::isEquivalent</a>(<span class="keyword">const</span> <a class="code hl_class" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Kernel::V3D</a> &amp;hkl, <span class="keyword">const</span> <a class="code hl_class" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Kernel::V3D</a> &amp;hkl2)<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  <span class="keyword">auto</span> hklEquivalents = <a class="code hl_function" href="../../d1/d26/classMantid_1_1Geometry_1_1PointGroup.html#a9ebbc1cbfe4df397a9e4ff26bc802f11">getAllEquivalents</a>(hkl);</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="keywordflow">return</span> (std::find(hklEquivalents.cbegin(), hklEquivalents.cend(), hkl2) != hklEquivalents.end());</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="keywordflow">return</span> (std::ranges::contains(hklEquivalents, hkl2));</div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
 </div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>

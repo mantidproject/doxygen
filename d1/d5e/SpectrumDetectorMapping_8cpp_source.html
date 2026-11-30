@@ -172,7 +172,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  <span class="keyword">const</span> <span class="keywordtype">size_t</span> nspec(spectrumNumbers.size());</div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; nspec; ++i) {</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keyword">auto</span> <span class="keywordtype">id</span> = detectorIDs[i];</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keywordflow">if</span> (ignoreIDs.count(<span class="keywordtype">id</span>) == 0)</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keywordflow">if</span> (!ignoreIDs.contains(<span class="keywordtype">id</span>))</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>      <a class="code hl_variable" href="../../d5/d79/classMantid_1_1API_1_1SpectrumDetectorMapping.html#a49bdbdd1c37812d3227efe29adb34410">m_mapping</a>[spectrumNumbers[i]].insert(<span class="keywordtype">id</span>);</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  }</div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>

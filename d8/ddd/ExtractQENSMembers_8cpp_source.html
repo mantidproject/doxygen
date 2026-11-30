@@ -336,7 +336,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>  <span class="keywordflow">for</span> (<span class="keyword">auto</span> i = 0u; i &lt; members.size(); ++i) {</div>
 <div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>    std::string <a class="code hl_variable" href="../../dd/d52/Matrix_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> = <span class="stringliteral">&quot;&quot;</span>;</div>
 <div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span> </div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>    <span class="keywordflow">if</span> (nameCounts.find(members[i]) == nameCounts.end())</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>    <span class="keywordflow">if</span> (!nameCounts.contains(members[i]))</div>
 <div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>      nameCounts[members[i]] = 1;</div>
 <div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>    <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>      <a class="code hl_variable" href="../../dd/d52/Matrix_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> = <a class="code hl_function" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string</a>(++nameCounts[members[i]]);</div>

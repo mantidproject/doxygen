@@ -120,7 +120,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>                                                          HTTPResponse::HTTP_ACCEPTED};</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  <span class="comment">// HTTP Status is not one of the positive statuses</span></div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="keywordflow">if</span> (successHTTPStatus.find(HTTPStatus) == successHTTPStatus.end()) {</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="keywordflow">if</span> (!successHTTPStatus.contains(HTTPStatus)) {</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="comment">// Attempt to parse response as json stream</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    Json::Value json;</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    ::Json::CharReaderBuilder readerBuilder;</div>

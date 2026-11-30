@@ -608,7 +608,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span> </div>
 <div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>  <span class="comment">// plus 1 to skip &#39;R&#39;</span></div>
 <div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>  <span class="keywordflow">if</span> (Rstart == lineStr.size() || !<a class="code hl_function" href="../../de/d72/namespaceMantid_1_1Kernel_1_1Strings.html#ae4dc64ed4cb1269fcc9d81e8e9327541">Mantid::Kernel::Strings::convert</a>(lineStr.c_str() + Rstart + 1, Ra) ||</div>
-<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>      ruleMap.find(Ra) == ruleMap.end())</div>
+<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>      !ruleMap.contains(Ra))</div>
 <div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>    <span class="keywordflow">return</span> 0;</div>
 <div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span> </div>
 <div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>  <span class="keywordflow">for</span> (Rend = Rstart + 1; Rend &lt; lineStr.size() &amp;&amp; lineStr[Rend] != <span class="charliteral">&#39;R&#39;</span>; Rend++) {</div>
@@ -616,7 +616,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>      type = 1; <span class="comment">// make union</span></div>
 <div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span>  }</div>
 <div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>  <span class="keywordflow">if</span> (Rend == lineStr.size() || !<a class="code hl_function" href="../../de/d72/namespaceMantid_1_1Kernel_1_1Strings.html#ae4dc64ed4cb1269fcc9d81e8e9327541">Mantid::Kernel::Strings::convert</a>(lineStr.c_str() + Rend + 1, Rb) ||</div>
-<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>      ruleMap.find(Rb) == ruleMap.end()) {</div>
+<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>      !ruleMap.contains(Rb)) {</div>
 <div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>    <span class="comment">// No second rule but we did find the first one</span></div>
 <div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>    compUnit = Ra;</div>
 <div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span>    <span class="keywordflow">return</span> 0;</div>

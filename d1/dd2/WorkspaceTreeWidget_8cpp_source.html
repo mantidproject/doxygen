@@ -923,7 +923,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>    <span class="keyword">auto</span> members = <a class="code hl_enumvalue" href="../../d7/d7c/NexusFile__fwd_8h.html#a96881bd3b3db6a94dd9ab50f30cb561eadb0f6f37ebeb6ea09489124345af2a45">group</a>-&gt;getAllItems();</div>
 <div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span>    <span class="keyword">auto</span> visibleNames = AnalysisDataService::Instance().getObjectNames();</div>
 <div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;ws : members) {</div>
-<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>      <span class="keywordflow">if</span> (std::find(visibleNames.begin(), visibleNames.end(), ws-&gt;getName()) != visibleNames.end()) {</div>
+<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>      <span class="keywordflow">if</span> (std::ranges::contains(visibleNames, ws-&gt;getName())) {</div>
 <div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>        <span class="keyword">auto</span> *node = <a class="code hl_function" href="../../d8/d24/classMantidQt_1_1MantidWidgets_1_1WorkspaceTreeWidget.html#ad10b70e7199cd8bcbfe3ab8fd92c0416">addTreeEntry</a>(std::make_pair(ws-&gt;getName(), ws), item);</div>
 <div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>        <a class="code hl_function" href="../../d8/d24/classMantidQt_1_1MantidWidgets_1_1WorkspaceTreeWidget.html#ab9111a9dff2396986963607902f56bd5">excludeItemFromSort</a>(node);</div>
 <div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d8/d24/classMantidQt_1_1MantidWidgets_1_1WorkspaceTreeWidget.html#a0dc008510c7b0823bb65f6e2eb65bf69">shouldBeSelected</a>(node-&gt;text(0)))</div>
@@ -1474,8 +1474,8 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l01370" name="l01370"></a><span class="lineno"> 1370</span>  }</div>
 <div class="line"><a id="l01371" name="l01371"></a><span class="lineno"> 1371</span> </div>
 <div class="line"><a id="l01372" name="l01372"></a><span class="lineno"> 1372</span>  <span class="comment">// Check to see if mandatory information is included</span></div>
-<div class="line"><a id="l01373" name="l01373"></a><span class="lineno"> 1373</span>  <span class="keywordflow">if</span> ((programKeysAndDetails.count(<span class="stringliteral">&quot;name&quot;</span>) != 0) &amp;&amp; (programKeysAndDetails.count(<span class="stringliteral">&quot;target&quot;</span>) != 0) &amp;&amp;</div>
-<div class="line"><a id="l01374" name="l01374"></a><span class="lineno"> 1374</span>      (programKeysAndDetails.count(<span class="stringliteral">&quot;saveusing&quot;</span>) != 0)) {</div>
+<div class="line"><a id="l01373" name="l01373"></a><span class="lineno"> 1373</span>  <span class="keywordflow">if</span> ((programKeysAndDetails.contains(<span class="stringliteral">&quot;name&quot;</span>)) &amp;&amp; (programKeysAndDetails.contains(<span class="stringliteral">&quot;target&quot;</span>)) &amp;&amp;</div>
+<div class="line"><a id="l01374" name="l01374"></a><span class="lineno"> 1374</span>      (programKeysAndDetails.contains(<span class="stringliteral">&quot;saveusing&quot;</span>))) {</div>
 <div class="line"><a id="l01375" name="l01375"></a><span class="lineno"> 1375</span>    std::string expTarget = expandEnvironmentVariables(programKeysAndDetails.find(<span class="stringliteral">&quot;target&quot;</span>)-&gt;second);</div>
 <div class="line"><a id="l01376" name="l01376"></a><span class="lineno"> 1376</span> </div>
 <div class="line"><a id="l01377" name="l01377"></a><span class="lineno"> 1377</span>    QFileInfo target(QString::fromStdString(expTarget));</div>
@@ -1502,7 +1502,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l01398" name="l01398"></a><span class="lineno"> 1398</span>        alg-&gt;setPropertyValue(<span class="stringliteral">&quot;InputWorkspace&quot;</span>, <a class="code hl_variable" href="../../d8/d24/classMantidQt_1_1MantidWidgets_1_1WorkspaceTreeWidget.html#abdb27c0114b8ae75648a4effc3a7b6e2">selectedWsName</a>.toStdString());</div>
 <div class="line"><a id="l01399" name="l01399"></a><span class="lineno"> 1399</span> </div>
 <div class="line"><a id="l01400" name="l01400"></a><span class="lineno"> 1400</span>        <span class="comment">// If there are any save parameters</span></div>
-<div class="line"><a id="l01401" name="l01401"></a><span class="lineno"> 1401</span>        <span class="keywordflow">if</span> (programKeysAndDetails.count(<span class="stringliteral">&quot;saveparameters&quot;</span>) != 0) {</div>
+<div class="line"><a id="l01401" name="l01401"></a><span class="lineno"> 1401</span>        <span class="keywordflow">if</span> (programKeysAndDetails.contains(<span class="stringliteral">&quot;saveparameters&quot;</span>)) {</div>
 <div class="line"><a id="l01402" name="l01402"></a><span class="lineno"> 1402</span>          QString saveParametersGrouped = QString::fromStdString(programKeysAndDetails.find(<span class="stringliteral">&quot;saveparameters&quot;</span>)-&gt;second);</div>
 <div class="line"><a id="l01403" name="l01403"></a><span class="lineno"> 1403</span>          QStringList saveParameters = saveParametersGrouped.split(<span class="charliteral">&#39;,&#39;</span>);</div>
 <div class="line"><a id="l01404" name="l01404"></a><span class="lineno"> 1404</span> </div>
@@ -1530,7 +1530,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l01426" name="l01426"></a><span class="lineno"> 1426</span>        QStringList arguments;</div>
 <div class="line"><a id="l01427" name="l01427"></a><span class="lineno"> 1427</span> </div>
 <div class="line"><a id="l01428" name="l01428"></a><span class="lineno"> 1428</span>        <span class="comment">// Arguments for the program to take. Default will be the file anyway.</span></div>
-<div class="line"><a id="l01429" name="l01429"></a><span class="lineno"> 1429</span>        <span class="keywordflow">if</span> (programKeysAndDetails.count(<span class="stringliteral">&quot;arguments&quot;</span>) != 0) {</div>
+<div class="line"><a id="l01429" name="l01429"></a><span class="lineno"> 1429</span>        <span class="keywordflow">if</span> (programKeysAndDetails.contains(<span class="stringliteral">&quot;arguments&quot;</span>)) {</div>
 <div class="line"><a id="l01430" name="l01430"></a><span class="lineno"> 1430</span>          QString temp = QString::fromStdString(programKeysAndDetails.find(<span class="stringliteral">&quot;arguments&quot;</span>)-&gt;second);</div>
 <div class="line"><a id="l01431" name="l01431"></a><span class="lineno"> 1431</span>          temp.replace(QString(<span class="stringliteral">&quot;[file]&quot;</span>), savedFile);</div>
 <div class="line"><a id="l01432" name="l01432"></a><span class="lineno"> 1432</span>          <span class="comment">// temp.replace(QString(&quot;[user]&quot;), user;</span></div>

@@ -737,7 +737,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00740" name="l00740"></a><span class="lineno">  740</span>    <span class="keyword">const</span> <span class="keyword">auto</span> &amp;detIDs = <a class="code hl_function" href="../../d8/d57/classMantid_1_1API_1_1MatrixWorkspace.html#a102f653c7988a6b711cc6accfbbb9216">getSpectrum</a>(i).<a class="code hl_function" href="../../d4/d53/classMantid_1_1API_1_1ISpectrum.html#abbb1729ff8f4a7f9bdcad4dd2cc57b02">getDetectorIDs</a>();</div>
 <div class="line"><a id="l00741" name="l00741"></a><span class="lineno">  741</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;detID : detIDs) {</div>
 <div class="line"><a id="l00742" name="l00742"></a><span class="lineno">  742</span>      <span class="comment">// only add things to the map that are being asked for</span></div>
-<div class="line"><a id="l00743" name="l00743"></a><span class="lineno">  743</span>      <span class="keywordflow">if</span> (detIdSet.count(detID) &gt; 0) {</div>
+<div class="line"><a id="l00743" name="l00743"></a><span class="lineno">  743</span>      <span class="keywordflow">if</span> (detIdSet.contains(detID)) {</div>
 <div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>        detectorIDtoWSIndices[detID].insert(i);</div>
 <div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span>      }</div>
 <div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span>    }</div>
@@ -1187,7 +1187,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span>  <span class="comment">// against throwing here).</span></div>
 <div class="line"><a id="l01281" name="l01281"></a><span class="lineno"> 1281</span>  <span class="keywordflow">if</span> (workspaceIndex &gt;= this-&gt;<a class="code hl_function" href="../../d8/d57/classMantid_1_1API_1_1MatrixWorkspace.html#a45f497b1c1daa956a1220ed2cadc565c">getNumberHistograms</a>())</div>
 <div class="line"><a id="l01282" name="l01282"></a><span class="lineno"> 1282</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01283" name="l01283"></a><span class="lineno"> 1283</span>  <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d57/classMantid_1_1API_1_1MatrixWorkspace.html#a6c69d9bc618bbee4b5a199cc6005dfa1">m_masks</a>.find(workspaceIndex) != <a class="code hl_variable" href="../../d8/d57/classMantid_1_1API_1_1MatrixWorkspace.html#a6c69d9bc618bbee4b5a199cc6005dfa1">m_masks</a>.end();</div>
+<div class="line"><a id="l01283" name="l01283"></a><span class="lineno"> 1283</span>  <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d57/classMantid_1_1API_1_1MatrixWorkspace.html#a6c69d9bc618bbee4b5a199cc6005dfa1">m_masks</a>.contains(workspaceIndex);</div>
 <div class="line"><a id="l01284" name="l01284"></a><span class="lineno"> 1284</span>}</div>
 </div>
 <div class="line"><a id="l01285" name="l01285"></a><span class="lineno"> 1285</span> </div>

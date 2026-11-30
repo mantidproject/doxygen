@@ -314,7 +314,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>  hFile-&gt;getEntries(groupEntries);</div>
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span> </div>
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="../../db/d22/namespaceMantid_1_1DataObjects.html#ada9e481cb775152f9a3a3bef1df129ec">create</a>(<span class="keyword">false</span>);</div>
-<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>  <span class="keywordflow">if</span> (groupEntries.find(<span class="stringliteral">&quot;box_structure&quot;</span>) == groupEntries.end()) <span class="comment">// dimensions dataset exist</span></div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>  <span class="keywordflow">if</span> (!groupEntries.contains(<span class="stringliteral">&quot;box_structure&quot;</span>)) <span class="comment">// dimensions dataset exist</span></div>
 <div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>    <a class="code hl_function" href="../../db/d22/namespaceMantid_1_1DataObjects.html#ada9e481cb775152f9a3a3bef1df129ec">create</a> = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span> </div>
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>  <span class="comment">// Start the box data group</span></div>
@@ -460,7 +460,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>  <span class="keywordflow">for</span> (uint16_t i = 0; i &lt; ws-&gt;getNumExperimentInfo(); i++) {</div>
 <div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>    <a class="code hl_typedef" href="../../d9/da0/namespaceMantid_1_1API.html#a275ea07b1633f4ad2e154ee2c2ba7723">API::ExperimentInfo_const_sptr</a> ei = ws-&gt;getExperimentInfo(i);</div>
 <div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span>    std::string groupName = <span class="stringliteral">&quot;experiment&quot;</span> + <a class="code hl_function" href="../../de/d72/namespaceMantid_1_1Kernel_1_1Strings.html#aeaa711054041ab6be490792bb08d39fc">Kernel::Strings::toString</a>(i);</div>
-<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span>    <span class="keywordflow">if</span> (entries.find(groupName) == entries.end()) {</div>
+<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span>    <span class="keywordflow">if</span> (!entries.contains(groupName)) {</div>
 <div class="line"><a id="l00383" name="l00383"></a><span class="lineno">  383</span>      <span class="comment">// Can&#39;t overwrite entries. Just add the new ones</span></div>
 <div class="line"><a id="l00384" name="l00384"></a><span class="lineno">  384</span>      file-&gt;makeGroup(groupName, <span class="stringliteral">&quot;NXgroup&quot;</span>, <span class="keyword">true</span>);</div>
 <div class="line"><a id="l00385" name="l00385"></a><span class="lineno">  385</span>      file-&gt;putAttr(<span class="stringliteral">&quot;version&quot;</span>, 1);</div>
@@ -734,7 +734,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>  std::map&lt;std::string, std::string&gt; groupEntries;</div>
 <div class="line"><a id="l00690" name="l00690"></a><span class="lineno">  690</span> </div>
 <div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>  hFile-&gt;getEntries(groupEntries);</div>
-<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>  <span class="keywordflow">if</span> (groupEntries.find(<span class="stringliteral">&quot;MDEventWorkspace&quot;</span>) != groupEntries.end()) <span class="comment">// WS group exist</span></div>
+<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>  <span class="keywordflow">if</span> (groupEntries.contains(<span class="stringliteral">&quot;MDEventWorkspace&quot;</span>)) <span class="comment">// WS group exist</span></div>
 <div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span>  {</div>
 <div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>    <span class="comment">// Open and check ws group</span></div>
 <div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span>    <span class="comment">// --------------------------------------------------------------------------------&gt;&gt;&gt;</span></div>
@@ -761,7 +761,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span>    <span class="comment">// check dimensions dataset</span></div>
 <div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span>    <span class="keywordtype">bool</span> dimDatasetExist(<span class="keyword">false</span>);</div>
 <div class="line"><a id="l00718" name="l00718"></a><span class="lineno">  718</span>    hFile-&gt;getEntries(groupEntries);</div>
-<div class="line"><a id="l00719" name="l00719"></a><span class="lineno">  719</span>    <span class="keywordflow">if</span> (groupEntries.find(<span class="stringliteral">&quot;dimensions&quot;</span>) != groupEntries.end()) <span class="comment">// dimensions dataset exist</span></div>
+<div class="line"><a id="l00719" name="l00719"></a><span class="lineno">  719</span>    <span class="keywordflow">if</span> (groupEntries.contains(<span class="stringliteral">&quot;dimensions&quot;</span>)) <span class="comment">// dimensions dataset exist</span></div>
 <div class="line"><a id="l00720" name="l00720"></a><span class="lineno">  720</span>      dimDatasetExist = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00721" name="l00721"></a><span class="lineno">  721</span> </div>
 <div class="line"><a id="l00722" name="l00722"></a><span class="lineno">  722</span>    <span class="keywordflow">if</span> (dimDatasetExist) {</div>

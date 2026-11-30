@@ -197,7 +197,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="../../d3/dc4/classMantid_1_1API_1_1AlgorithmFactoryImpl.html#a108d0793d4ac8d01ca1e1668c7d865ac">  109</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="../../d3/dc4/classMantid_1_1API_1_1AlgorithmFactoryImpl.html#a108d0793d4ac8d01ca1e1668c7d865ac">AlgorithmFactoryImpl::exists</a>(<span class="keyword">const</span> std::string &amp;algorithmName, <span class="keyword">const</span> <span class="keywordtype">int</span> version) {</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>  <span class="keywordflow">if</span> (version == -1) <span class="comment">// Find anything</span></div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  {</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keywordflow">return</span> (<a class="code hl_variable" href="../../d3/dc4/classMantid_1_1API_1_1AlgorithmFactoryImpl.html#a0edc1d1d1bdd083f28bf50eef3c26b60">m_vmap</a>.find(algorithmName) != <a class="code hl_variable" href="../../d3/dc4/classMantid_1_1API_1_1AlgorithmFactoryImpl.html#a0edc1d1d1bdd083f28bf50eef3c26b60">m_vmap</a>.end());</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keywordflow">return</span> (<a class="code hl_variable" href="../../d3/dc4/classMantid_1_1API_1_1AlgorithmFactoryImpl.html#a0edc1d1d1bdd083f28bf50eef3c26b60">m_vmap</a>.contains(algorithmName));</div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    std::string key = this-&gt;<a class="code hl_function" href="../../d3/dc4/classMantid_1_1API_1_1AlgorithmFactoryImpl.html#a2b4979f0b1c815097214a6f3cfac2cea">createName</a>(algorithmName, version);</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../dc/db6/classMantid_1_1Kernel_1_1DynamicFactory.html#acb433bd4409124d835b9ceacb63a0351">Kernel::DynamicFactory&lt;Algorithm&gt;::exists</a>(key);</div>
@@ -268,7 +268,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>      <span class="keywordflow">for</span> (std::vector&lt;std::string&gt;::const_iterator itCategories = categories.begin(); itCategories != itCategoriesEnd;</div>
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>           ++itCategories) {</div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>        <span class="comment">// if the entry is not in the set of hidden categories</span></div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>        <span class="keywordflow">if</span> (hiddenCategories.find(*itCategories) == hiddenCategories.end()) {</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>        <span class="keywordflow">if</span> (!hiddenCategories.contains(*itCategories)) {</div>
 <div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>          toBeRemoved = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>        }</div>
 <div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>      }</div>
@@ -340,7 +340,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>         ++itCategories) {</div>
 <div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>      <span class="keywordtype">bool</span> isHidden = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>      <span class="comment">// check if the category is hidden</span></div>
-<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>      <span class="keywordflow">if</span> (hiddenCategories.find(*itCategories) == hiddenCategories.end()) {</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>      <span class="keywordflow">if</span> (!hiddenCategories.contains(*itCategories)) {</div>
 <div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>        isHidden = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>      }</div>
 <div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>      resultCategories[*itCategories] = isHidden;</div>
@@ -419,7 +419,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span>      <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;categoryLayer : categoryLayers) {</div>
 <div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span>        currentLayer.append(categoryLayer);</div>
 <div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span> </div>
-<div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span>        <span class="keywordflow">if</span> (hiddenCategories.find(currentLayer) != hiddenCategories.end()) {</div>
+<div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span>        <span class="keywordflow">if</span> (hiddenCategories.contains(currentLayer)) {</div>
 <div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span>          <span class="comment">// Category is hidden, no need to check any others.</span></div>
 <div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>          categoryIsHidden = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>          <span class="keywordflow">break</span>;</div>

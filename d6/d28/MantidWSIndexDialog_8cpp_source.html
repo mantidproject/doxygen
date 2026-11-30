@@ -1229,7 +1229,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l01203" name="l01203"></a><span class="lineno"> 1203</span>  <span class="keyword">const</span> std::set&lt;int&gt; bInts = b.<a class="code hl_function" href="../../de/da0/classMantidQt_1_1MantidWidgets_1_1IntervalList.html#a2891987f857d45b3bcfd15dda0e79992">getIntSet</a>();</div>
 <div class="line"><a id="l01204" name="l01204"></a><span class="lineno"> 1204</span> </div>
 <div class="line"><a id="l01205" name="l01205"></a><span class="lineno"> 1205</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;aInt : aInts) {</div>
-<div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> inIntervalListB = bInts.find(aInt) != bInts.end();</div>
+<div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> inIntervalListB = bInts.contains(aInt);</div>
 <div class="line"><a id="l01207" name="l01207"></a><span class="lineno"> 1207</span>    <span class="keywordflow">if</span> (inIntervalListB)</div>
 <div class="line"><a id="l01208" name="l01208"></a><span class="lineno"> 1208</span>      output.<a class="code hl_function" href="../../de/da0/classMantidQt_1_1MantidWidgets_1_1IntervalList.html#aa04c54f4a0d178b911d8d4605fff2ec0">addInterval</a>(aInt);</div>
 <div class="line"><a id="l01209" name="l01209"></a><span class="lineno"> 1209</span>  }</div>

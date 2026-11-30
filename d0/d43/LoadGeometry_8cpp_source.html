@@ -150,7 +150,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    std::set&lt;std::string&gt; det_entries = allEntries.at(Mantid::NexusGeometry::NX_DETECTOR);</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> it = det_entries.begin(); it != det_entries.end(); ++it) {</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>      std::string id_name = *it + <span class="stringliteral">&quot;/&quot;</span> + Mantid::NexusGeometry::DETECTOR_IDS;</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>      <span class="keywordflow">if</span> (data_entries.find(id_name) == data_entries.end()) {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>      <span class="keywordflow">if</span> (!data_entries.contains(id_name)) {</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>      }</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    }</div>
@@ -159,7 +159,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    std::set&lt;std::string&gt; mon_entries = allEntries.at(Mantid::NexusGeometry::NX_MONITOR);</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> it = mon_entries.begin(); it != mon_entries.end(); ++it) {</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>      std::string id_name = *it + <span class="stringliteral">&quot;/&quot;</span> + Mantid::NexusGeometry::DETECTOR_ID;</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>      <span class="keywordflow">if</span> (data_entries.find(id_name) == data_entries.end()) {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>      <span class="keywordflow">if</span> (!data_entries.contains(id_name)) {</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>      }</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    }</div>
