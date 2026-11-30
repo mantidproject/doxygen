@@ -155,13 +155,13 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>}</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keywordtype">void</span> shiftAttribute(Element *e, <span class="keyword">const</span> std::string &amp;attr, <span class="keywordtype">double</span> d) {</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keywordtype">void</span> shiftAttribute(Element *e, <span class="keyword">const</span> std::string &amp;attr, <span class="keywordtype">double</span> <a class="code hl_variable" href="../../d4/dd7/EllipsoidTrajectoryNorm_8cpp.html#a873684cefeb665f3d5e6b495de57fc0d">d</a>) {</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <span class="keywordflow">if</span> (!e)</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  <span class="keywordflow">if</span> (!e-&gt;hasAttribute(attr))</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> v = std::stod(e-&gt;getAttribute(attr));</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>  e-&gt;setAttribute(attr, <a class="code hl_function" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string</a>(v + d));</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>  e-&gt;setAttribute(attr, <a class="code hl_function" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string</a>(v + <a class="code hl_variable" href="../../d4/dd7/EllipsoidTrajectoryNorm_8cpp.html#a873684cefeb665f3d5e6b495de57fc0d">d</a>));</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>};</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>Element *firstElem(Element *parent, <span class="keyword">const</span> std::string &amp;tag) {</div>
@@ -394,6 +394,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="ttc" id="aArrayProperty_8h_html"><div class="ttname"><a href="../../df/da4/ArrayProperty_8h.html">ArrayProperty.h</a></div></div>
 <div class="ttc" id="aAugmentedLagrangianOptimizer_8cpp_html_a3d05cf6aa68b03e254d70afbe869e305"><div class="ttname"><a href="../../d9/df2/AugmentedLagrangianOptimizer_8cpp.html#a3d05cf6aa68b03e254d70afbe869e305">n</a></div><div class="ttdeci">size_t n</div><div class="ttdef"><b>Definition</b> <a href="../../d9/df2/AugmentedLagrangianOptimizer_8cpp_source.html#l00042">AugmentedLagrangianOptimizer.cpp:42</a></div></div>
 <div class="ttc" id="aCSGObject_8h_html"><div class="ttname"><a href="../../db/dde/CSGObject_8h.html">CSGObject.h</a></div></div>
+<div class="ttc" id="aEllipsoidTrajectoryNorm_8cpp_html_a873684cefeb665f3d5e6b495de57fc0d"><div class="ttname"><a href="../../d4/dd7/EllipsoidTrajectoryNorm_8cpp.html#a873684cefeb665f3d5e6b495de57fc0d">d</a></div><div class="ttdeci">double d</div><div class="ttdef"><b>Definition</b> <a href="../../d4/dd7/EllipsoidTrajectoryNorm_8cpp_source.html#l00039">EllipsoidTrajectoryNorm.cpp:39</a></div></div>
 <div class="ttc" id="aExperimentInfo_8h_html"><div class="ttname"><a href="../../da/dd7/ExperimentInfo_8h.html">ExperimentInfo.h</a></div></div>
 <div class="ttc" id="aMatrixWorkspace_8h_html"><div class="ttname"><a href="../../d4/d0d/MatrixWorkspace_8h.html">MatrixWorkspace.h</a></div></div>
 <div class="ttc" id="aMeshObject_8h_html"><div class="ttname"><a href="../../df/dde/MeshObject_8h.html">MeshObject.h</a></div></div>

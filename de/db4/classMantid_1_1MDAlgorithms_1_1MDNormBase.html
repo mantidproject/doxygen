@@ -477,6 +477,9 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a27cabe82d91b2606d7a439bf7920147a" id="r_a27cabe82d91b2606d7a439bf7920147a"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/db4/classMantid_1_1MDAlgorithms_1_1MDNormBase.html#a27cabe82d91b2606d7a439bf7920147a">getDimensionChars</a> ()</td></tr>
 <tr class="separator:a27cabe82d91b2606d7a439bf7920147a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58c09169e0b41f5601a2eefdb605202d" id="r_a58c09169e0b41f5601a2eefdb605202d"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/db4/classMantid_1_1MDAlgorithms_1_1MDNormBase.html#a58c09169e0b41f5601a2eefdb605202d">interpolateIntegratedFlux</a> (double <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#af9966bf83559a0e8759072837e5ab80f">x</a>, const std::vector&lt; double &gt; &amp;xData, const std::vector&lt; double &gt; &amp;yData)</td></tr>
+<tr class="memdesc:a58c09169e0b41f5601a2eefdb605202d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cumulative flux at momentum x, linearly interpolated as <a class="el" href="../../dc/d15/classMantid_1_1MDAlgorithms_1_1MDNorm.html" title="MDNormalization : Bin single crystal diffraction or direct geometry inelastic data and calculate the ...">MDNorm</a> does.  <br /></td></tr>
+<tr class="separator:a58c09169e0b41f5601a2eefdb605202d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_static_methods_classMantid_1_1API_1_1Algorithm"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classMantid_1_1API_1_1Algorithm')"><img src="../../closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html">Mantid::API::Algorithm</a></td></tr>
 <tr class="memitem:a6c686176d4b6f85c17fe0ed27d287d02 inherit pub_static_methods_classMantid_1_1API_1_1Algorithm" id="r_a6c686176d4b6f85c17fe0ed27d287d02"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#a0934d9f70650f19c0b842728e7fe2242">IAlgorithm_sptr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#a6c686176d4b6f85c17fe0ed27d287d02">fromString</a> (const std::string &amp;input)</td></tr>
 <tr class="memdesc:a6c686176d4b6f85c17fe0ed27d287d02 inherit pub_static_methods_classMantid_1_1API_1_1Algorithm"><td class="mdescLeft">&#160;</td><td class="mdescRight">De-serialize an object from a string.  <br /></td></tr>
@@ -850,7 +853,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">209</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_dEIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00100">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_Ei</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_eIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_eX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_hIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_hIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_hX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_kIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_kIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_kX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_lIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_lIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_lX</a>, and <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_normWS</a>.</p>
+<p class="reference">References <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_dEIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00102">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_Ei</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_eIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_eX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_hIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_hIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_hX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_kIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_kIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_kX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_lIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_lIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_lX</a>, and <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00073">m_normWS</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
@@ -913,9 +916,9 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00606">606</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00641">641</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d4/d0d/MatrixWorkspace_8h_source.html#l00270">Mantid::API::MatrixWorkspace::x()</a>, and <a class="el" href="../../d4/d0d/MatrixWorkspace_8h_source.html#l00271">Mantid::API::MatrixWorkspace::y()</a>.</p>
+<p class="reference">References <a class="el" href="../../d4/d0d/MatrixWorkspace_8h_source.html#l00270">Mantid::API::MatrixWorkspace::x()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, and <a class="el" href="../../d4/d0d/MatrixWorkspace_8h_source.html#l00271">Mantid::API::MatrixWorkspace::y()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
 
@@ -992,9 +995,9 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">685</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">665</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00022">fabs</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00096">m_convention</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_dEIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00100">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_Ei</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_eX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_hIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_hmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_hmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_hX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kfmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kfmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_ki</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_kIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_kmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_kmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_kX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_lIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_lmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_lmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_lX</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00239">Mantid::Kernel::V3D::X()</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00240">Mantid::Kernel::V3D::Y()</a>, and <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00241">Mantid::Kernel::V3D::Z()</a>.</p>
+<p class="reference">References <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00022">fabs</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00098">m_convention</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_dEIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00102">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_Ei</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_eX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_hIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_hmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_hmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_hX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_kfmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_kfmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_ki</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_kIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_kX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_lIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_lmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_lmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_lX</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00239">Mantid::Kernel::V3D::X()</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00240">Mantid::Kernel::V3D::Y()</a>, and <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00241">Mantid::Kernel::V3D::Z()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
 
@@ -1052,7 +1055,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00293">293</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00250">calQTransform()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00074">m_backgroundWS</a>, and <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00069">m_inputWS</a>.</p>
+<p class="reference">References <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00250">calQTransform()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_backgroundWS</a>, and <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_inputWS</a>.</p>
 
 </div>
 </div>
@@ -1101,7 +1104,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00274">274</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00924">Mantid::Kernel::Matrix&lt; T &gt;::Invert()</a>, and <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00069">m_inputWS</a>.</p>
+<p class="reference">References <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00924">Mantid::Kernel::Matrix&lt; T &gt;::Invert()</a>, and <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_inputWS</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
@@ -1159,7 +1162,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">318</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00250">calQTransform()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00039">CHARGEBINSIZE</a>, <a class="el" href="../../d7/d36/Algorithm_8h_source.html#l00426">Mantid::API::Algorithm::g_log</a>, <a class="el" href="../../d7/d7c/API_2src_2Run_8cpp_source.html#l00525">Mantid::API::Run::getGoniometer()</a>, <a class="el" href="../../df/d96/Geometry_2src_2Instrument_2Goniometer_8cpp_source.html#l00288">Mantid::Geometry::Goniometer::getNumberAxes()</a>, <a class="el" href="../../da/d50/LogManager_8cpp_source.html#l00541">Mantid::API::LogManager::getProperty()</a>, <a class="el" href="../../df/d96/Geometry_2src_2Instrument_2Goniometer_8cpp_source.html#l00106">Mantid::Geometry::Goniometer::getR()</a>, <a class="el" href="../../da/d50/LogManager_8cpp_source.html#l00575">Mantid::API::LogManager::getTimeROI()</a>, <a class="el" href="../../da/d50/LogManager_8cpp_source.html#l00411">Mantid::API::LogManager::getTimeSeriesProperty()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00040">GONIOBINSTEP</a>, <a class="el" href="../../da/d50/LogManager_8cpp_source.html#l00365">Mantid::API::LogManager::hasProperty()</a>, <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00924">Mantid::Kernel::Matrix&lt; T &gt;::Invert()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00074">m_backgroundWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00069">m_inputWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00098">m_numExptInfos</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00104">m_progress</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00041">MINPROTONCHARGE</a>, <a class="el" href="../../d9/df2/AugmentedLagrangianOptimizer_8cpp_source.html#l00042">n</a>, <a class="el" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#af7d20753d77a5d2875edf5a37eaef39f">Mantid::API::Algorithm::name()</a>, <a class="el" href="../../df/d96/Geometry_2src_2Instrument_2Goniometer_8cpp_source.html#l00187">Mantid::Geometry::Goniometer::setRotationAngle()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00042">STATIONARYANGLIM</a>, <a class="el" href="../../de/d98/Kernel_2src_2TimeSeriesProperty_8cpp_source.html#l00952">Mantid::Kernel::TimeSeriesProperty&lt; TYPE &gt;::timesAsVector()</a>, <a class="el" href="../../df/de0/Kernel_2src_2Property_8cpp_source.html#l00193">Mantid::Kernel::Property::units()</a>, <a class="el" href="../../de/d98/Kernel_2src_2TimeSeriesProperty_8cpp_source.html#l00919">Mantid::Kernel::TimeSeriesProperty&lt; TYPE &gt;::valuesAsVector()</a>, and <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00117">Mantid::Kernel::Logger::warning()</a>.</p>
+<p class="reference">References <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00250">calQTransform()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00041">CHARGEBINSIZE</a>, <a class="el" href="../../d7/d36/Algorithm_8h_source.html#l00426">Mantid::API::Algorithm::g_log</a>, <a class="el" href="../../d7/d7c/API_2src_2Run_8cpp_source.html#l00525">Mantid::API::Run::getGoniometer()</a>, <a class="el" href="../../df/d96/Geometry_2src_2Instrument_2Goniometer_8cpp_source.html#l00288">Mantid::Geometry::Goniometer::getNumberAxes()</a>, <a class="el" href="../../da/d50/LogManager_8cpp_source.html#l00541">Mantid::API::LogManager::getProperty()</a>, <a class="el" href="../../df/d96/Geometry_2src_2Instrument_2Goniometer_8cpp_source.html#l00106">Mantid::Geometry::Goniometer::getR()</a>, <a class="el" href="../../da/d50/LogManager_8cpp_source.html#l00575">Mantid::API::LogManager::getTimeROI()</a>, <a class="el" href="../../da/d50/LogManager_8cpp_source.html#l00411">Mantid::API::LogManager::getTimeSeriesProperty()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00042">GONIOBINSTEP</a>, <a class="el" href="../../da/d50/LogManager_8cpp_source.html#l00365">Mantid::API::LogManager::hasProperty()</a>, <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00924">Mantid::Kernel::Matrix&lt; T &gt;::Invert()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_backgroundWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_inputWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00100">m_numExptInfos</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00106">m_progress</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00043">MINPROTONCHARGE</a>, <a class="el" href="../../d9/df2/AugmentedLagrangianOptimizer_8cpp_source.html#l00042">n</a>, <a class="el" href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#af7d20753d77a5d2875edf5a37eaef39f">Mantid::API::Algorithm::name()</a>, <a class="el" href="../../df/d96/Geometry_2src_2Instrument_2Goniometer_8cpp_source.html#l00187">Mantid::Geometry::Goniometer::setRotationAngle()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00044">STATIONARYANGLIM</a>, <a class="el" href="../../de/d98/Kernel_2src_2TimeSeriesProperty_8cpp_source.html#l00952">Mantid::Kernel::TimeSeriesProperty&lt; TYPE &gt;::timesAsVector()</a>, <a class="el" href="../../df/de0/Kernel_2src_2Property_8cpp_source.html#l00193">Mantid::Kernel::Property::units()</a>, <a class="el" href="../../de/d98/Kernel_2src_2TimeSeriesProperty_8cpp_source.html#l00919">Mantid::Kernel::TimeSeriesProperty&lt; TYPE &gt;::valuesAsVector()</a>, and <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00117">Mantid::Kernel::Logger::warning()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, and <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>.</p>
 
@@ -1231,7 +1234,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">458</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00068">Mantid::Kernel::AtomicOp()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00606">calcIntegralsForIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d9/dec/namespaceMantid_1_1Kernel.html#ad86ffd71c00f26eae83f1a2107beb838a63bcabf86a9a991864777c631c5b7617">Mantid::Kernel::delta</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00419">Mantid::API::SpectrumInfo::firstDetectorID()</a>, <a class="el" href="../../d6/dc1/API_2src_2Algorithm_8cpp_source.html#l01996">Mantid::API::Algorithm::getProperty()</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00384">Mantid::API::SpectrumInfo::hasDetectors()</a>, <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00063">Mantid::API::SpectrumInfo::isMasked()</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00056">Mantid::API::SpectrumInfo::isMonitor()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00074">m_backgroundWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00094">m_beamDir</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00072">m_bkgdNormWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00107">m_bkgdSignalArray</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00100">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_Ei</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_hmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_hmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_hX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kfmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kfmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_kmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_kmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_kX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_lmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_lmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_lX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_normWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_samplePos</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00106">m_signalArray</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00086">m_transformation</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00375">Mantid::Kernel::Matrix&lt; T &gt;::multiplyPoint()</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00118">PARALLEL_CHECK_INTERRUPT_REGION</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00103">PARALLEL_END_INTERRUPT_REGION</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00095">PARALLEL_START_INTERRUPT_REGION</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00185">Mantid::API::SpectrumInfo::phi()</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00235">PRAGMA_OMP</a>, <a class="el" href="../../d0/d18/ComptonScatteringCountRate_8cpp_source.html#l00099">rhs</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00039">Mantid::API::SpectrumInfo::size()</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00023">Mantid::Kernel::threadSafe()</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00103">Mantid::API::SpectrumInfo::twoTheta()</a>, and <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>.</p>
+<p class="reference">References <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00068">Mantid::Kernel::AtomicOp()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00641">calcIntegralsForIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d9/dec/namespaceMantid_1_1Kernel.html#ad86ffd71c00f26eae83f1a2107beb838a63bcabf86a9a991864777c631c5b7617">Mantid::Kernel::delta</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00419">Mantid::API::SpectrumInfo::firstDetectorID()</a>, <a class="el" href="../../d6/dc1/API_2src_2Algorithm_8cpp_source.html#l01996">Mantid::API::Algorithm::getProperty()</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00384">Mantid::API::SpectrumInfo::hasDetectors()</a>, <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00063">Mantid::API::SpectrumInfo::isMasked()</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00056">Mantid::API::SpectrumInfo::isMonitor()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_backgroundWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00096">m_beamDir</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00074">m_bkgdNormWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00109">m_bkgdSignalArray</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00102">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_Ei</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_hmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_hmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_hX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_kfmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_kfmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_kX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_lmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_lmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">m_lX</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00073">m_normWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00094">m_samplePos</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00108">m_signalArray</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_transformation</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00375">Mantid::Kernel::Matrix&lt; T &gt;::multiplyPoint()</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00118">PARALLEL_CHECK_INTERRUPT_REGION</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00103">PARALLEL_END_INTERRUPT_REGION</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00095">PARALLEL_START_INTERRUPT_REGION</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00185">Mantid::API::SpectrumInfo::phi()</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00235">PRAGMA_OMP</a>, <a class="el" href="../../d0/d18/ComptonScatteringCountRate_8cpp_source.html#l00099">rhs</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00039">Mantid::API::SpectrumInfo::size()</a>, <a class="el" href="../../da/d1c/MultiThreaded_8h_source.html#l00023">Mantid::Kernel::threadSafe()</a>, <a class="el" href="../../d4/d02/API_2src_2SpectrumInfo_8cpp_source.html#l00103">Mantid::API::SpectrumInfo::twoTheta()</a>, and <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00293">calculateNormalization()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00274">calculateNormalization()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>.</p>
 
@@ -1290,7 +1293,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00250">250</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00924">Mantid::Kernel::Matrix&lt; T &gt;::Invert()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_UB</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00084">m_W</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00675">Mantid::Kernel::Matrix&lt; T &gt;::setColumn()</a>, and <a class="el" href="../../dd/db0/Geometry_2src_2Crystal_2SymmetryOperation_8cpp_source.html#l00125">Mantid::Geometry::SymmetryOperation::transformHKL()</a>.</p>
+<p class="reference">References <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00924">Mantid::Kernel::Matrix&lt; T &gt;::Invert()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00084">m_UB</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00086">m_W</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00675">Mantid::Kernel::Matrix&lt; T &gt;::setColumn()</a>, and <a class="el" href="../../dd/db0/Geometry_2src_2Crystal_2SymmetryOperation_8cpp_source.html#l00125">Mantid::Geometry::SymmetryOperation::transformHKL()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00293">calculateNormalization()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>.</p>
 
@@ -1330,7 +1333,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00092">92</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../de/df1/MDHistoWorkspace_8h_source.html#l00053">Mantid::DataObjects::MDHistoWorkspace::clone()</a>, <a class="el" href="../../d6/dc1/API_2src_2Algorithm_8cpp_source.html#l01996">Mantid::API::Algorithm::getProperty()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00102">m_accumulate</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_normWS</a>, and <a class="el" href="../../d9/df2/AugmentedLagrangianOptimizer_8cpp_source.html#l00049">tmp</a>.</p>
+<p class="reference">References <a class="el" href="../../de/df1/MDHistoWorkspace_8h_source.html#l00053">Mantid::DataObjects::MDHistoWorkspace::clone()</a>, <a class="el" href="../../d6/dc1/API_2src_2Algorithm_8cpp_source.html#l01996">Mantid::API::Algorithm::getProperty()</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00104">m_accumulate</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00073">m_normWS</a>, and <a class="el" href="../../d9/df2/AugmentedLagrangianOptimizer_8cpp_source.html#l00049">tmp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
@@ -1381,7 +1384,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">144</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_dEIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_dEmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_dEmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00100">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_eIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_hIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_hIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_hmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_hmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_kIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_kIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_kmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_kmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_lIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">m_lIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_lmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">m_lmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_normWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00086">m_transformation</a>, <a class="el" href="../../d3/db1/Matrix_8h_source.html#l00146">Mantid::Kernel::Matrix&lt; T &gt;::numCols()</a>, and <a class="el" href="../../d3/db1/Matrix_8h_source.html#l00143">Mantid::Kernel::Matrix&lt; T &gt;::numRows()</a>.</p>
+<p class="reference">References <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_dEIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_dEmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_dEmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00102">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_eIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_hIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_hIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_hmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_hmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_kIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_kIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_kmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">m_lIdx</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">m_lIntegrated</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_lmax</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">m_lmin</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00073">m_normWS</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">m_transformation</a>, <a class="el" href="../../d3/db1/Matrix_8h_source.html#l00146">Mantid::Kernel::Matrix&lt; T &gt;::numCols()</a>, and <a class="el" href="../../d3/db1/Matrix_8h_source.html#l00143">Mantid::Kernel::Matrix&lt; T &gt;::numRows()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
@@ -1462,7 +1465,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00113">113</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00100">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00069">m_inputWS</a>, and <a class="el" href="../../d5/d0b/FitMW_8cpp_source.html#l00051">value</a>.</p>
+<p class="reference">References <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00102">m_diffraction</a>, <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_inputWS</a>, and <a class="el" href="../../d5/d0b/FitMW_8cpp_source.html#l00051">value</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
@@ -1496,9 +1499,61 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00044">44</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../dc/d98/TrustRegionMinimizer_8cpp_source.html#l00509">history</a>, and <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00069">m_inputWS</a>.</p>
+<p class="reference">References <a class="el" href="../../dc/d98/TrustRegionMinimizer_8cpp_source.html#l00509">history</a>, and <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">m_inputWS</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>.</p>
+
+</div>
+</div>
+<a id="a58c09169e0b41f5601a2eefdb605202d" name="a58c09169e0b41f5601a2eefdb605202d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58c09169e0b41f5601a2eefdb605202d">&#9670;&#160;</a></span>interpolateIntegratedFlux()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Mantid::MDAlgorithms::MDNormBase::interpolateIntegratedFlux </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>xData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>yData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cumulative flux at momentum x, linearly interpolated as <a class="el" href="../../dc/d15/classMantid_1_1MDAlgorithms_1_1MDNorm.html" title="MDNormalization : Bin single crystal diffraction or direct geometry inelastic data and calculate the ...">MDNorm</a> does. </p>
+<p>Evaluate a cumulative (integrated) flux spectrum at momentum x, by linear interpolation between the points (xData[j], yData[j]), exactly as <a class="el" href="../../dc/d15/classMantid_1_1MDAlgorithms_1_1MDNorm.html" title="MDNormalization : Bin single crystal diffraction or direct geometry inelastic data and calculate the ...">MDNorm</a> does: zero below xData.front(), yData.back() above xData.back() and in the last interval.</p>
+<p>xData may be bin edges (one longer than yData) or points. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00604">604</a> of file <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html">MDNormBase.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../d4/dd7/EllipsoidTrajectoryNorm_8cpp_source.html#l00376">Mantid::MDAlgorithms::EllipsoidTrajectoryNorm::chords()</a>, and <a class="el" href="../../d4/dd7/EllipsoidTrajectoryNorm_8cpp_source.html#l00339">Mantid::MDAlgorithms::EllipsoidTrajectoryNorm::integrate()</a>.</p>
 
 </div>
 </div>
@@ -1523,7 +1578,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00039">39</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00041">41</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>.</p>
 
@@ -1549,7 +1604,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00040">40</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00042">42</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>.</p>
 
@@ -1577,7 +1632,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Flag to accumulate normalization. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00102">102</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00104">104</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00092">createNormalizationWS()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
@@ -1605,7 +1660,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Input background workspace. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00074">74</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01163">Mantid::MDAlgorithms::MDNorm::binBackgroundWS()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00293">calculateNormalization()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00885">Mantid::MDAlgorithms::MDNorm::createBackgroundNormalizationWS()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>.</p>
 
@@ -1633,7 +1688,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Beam direction. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00094">94</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00096">96</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>.</p>
 
@@ -1659,7 +1714,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00072">72</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00074">74</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00885">Mantid::MDAlgorithms::MDNorm::createBackgroundNormalizationWS()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>.</p>
 
@@ -1685,7 +1740,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00107">107</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00109">109</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>.</p>
 
@@ -1713,9 +1768,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>ki-kf for Inelastic convention; kf-ki for Crystallography convention </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00096">96</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00098">98</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
 </div>
 </div>
@@ -1739,9 +1794,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">80</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">82</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01092">Mantid::MDAlgorithms::MDNorm::determineBasisVector()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01092">Mantid::MDAlgorithms::MDNorm::determineBasisVector()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -1765,7 +1820,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
@@ -1791,7 +1846,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
@@ -1819,9 +1874,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Flag indicating if the input workspace is from diffraction. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00100">100</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00102">102</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00726">Mantid::MDAlgorithms::MDNorm::getBinParameters()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00113">getValuesFromOtherDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00726">Mantid::MDAlgorithms::MDNorm::getBinParameters()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00113">getValuesFromOtherDimensions()</a>.</p>
 
 </div>
 </div>
@@ -1847,9 +1902,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>cached values for incident energy and momentum, final momentum min/max </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">80</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>.</p>
 
 </div>
 </div>
@@ -1873,7 +1928,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">88</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">90</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01092">Mantid::MDAlgorithms::MDNorm::determineBasisVector()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
@@ -1899,9 +1954,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">90</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">92</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>.</p>
 
 </div>
 </div>
@@ -1927,7 +1982,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>index of h,k,l, dE dimensions in the output workspaces </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">88</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">90</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01092">Mantid::MDAlgorithms::MDNorm::determineBasisVector()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
@@ -1955,9 +2010,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>flag for integrated h,k,l, dE dimensions </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">80</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">82</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -1981,9 +2036,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -2009,9 +2064,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>limits for h,k,l, dE dimensions </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -2037,9 +2092,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>cached X values along dimensions h,k,l. dE </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">90</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">92</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
 
 </div>
 </div>
@@ -2065,7 +2120,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Input workspace. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00069">69</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">71</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01163">Mantid::MDAlgorithms::MDNorm::binBackgroundWS()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01263">Mantid::MDAlgorithms::MDNorm::binInputWS()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00293">calculateNormalization()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00274">calculateNormalization()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00726">Mantid::MDAlgorithms::MDNorm::getBinParameters()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01382">Mantid::MDAlgorithms::MDNorm::getValuesFromOtherDimensions()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00113">getValuesFromOtherDimensions()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00044">inputEnergyMode()</a>.</p>
 
@@ -2091,9 +2146,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">80</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
 
 </div>
 </div>
@@ -2117,9 +2172,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">80</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
 
 </div>
 </div>
@@ -2143,9 +2198,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">80</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>.</p>
 
 </div>
 </div>
@@ -2169,7 +2224,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">88</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">90</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01092">Mantid::MDAlgorithms::MDNorm::determineBasisVector()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
@@ -2195,9 +2250,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">80</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">82</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -2221,9 +2276,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -2247,9 +2302,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -2273,9 +2328,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">90</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">92</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
 
 </div>
 </div>
@@ -2299,7 +2354,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">88</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">90</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01092">Mantid::MDAlgorithms::MDNorm::determineBasisVector()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
@@ -2325,9 +2380,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00080">80</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">82</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -2351,9 +2406,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -2377,9 +2432,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00076">76</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00078">78</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>.</p>
 
 </div>
 </div>
@@ -2403,9 +2458,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00090">90</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">92</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00685">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00665">calculateIntersections()</a>, and <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>.</p>
 
 </div>
 </div>
@@ -2431,7 +2486,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Normalization workspace. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00071">71</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00073">73</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00209">cacheDimensionXValues()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00092">createNormalizationWS()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01382">Mantid::MDAlgorithms::MDNorm::getValuesFromOtherDimensions()</a>.</p>
 
@@ -2459,7 +2514,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>number of experiment infos </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00098">98</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00100">100</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
@@ -2487,7 +2542,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Progress bar. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00104">104</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00106">106</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00089">Mantid::MDAlgorithms::MDNorm::init()</a>, and <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00044">Mantid::MDAlgorithms::MDNormDirectSC::init()</a>.</p>
 
@@ -2515,7 +2570,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Sample position. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00092">92</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00094">94</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00156">Mantid::MDAlgorithms::MDNormDirectSC::cacheInputs()</a>, <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00143">Mantid::MDAlgorithms::MDNormSCD::cacheInputs()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>.</p>
 
@@ -2543,7 +2598,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>internal array to accumulate signals to avoid copying (serial) each loop </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00106">106</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00108">108</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00508">Mantid::MDAlgorithms::MDNorm::exec()</a>, <a class="el" href="../../d5/d69/MDNormDirectSC_8cpp_source.html#l00101">Mantid::MDAlgorithms::MDNormDirectSC::exec()</a>, and <a class="el" href="../../d5/dd4/MDNormSCD_8cpp_source.html#l00102">Mantid::MDAlgorithms::MDNormSCD::exec()</a>.</p>
 
@@ -2571,7 +2626,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>matrix for transforming from intersections to positions in the normalization workspace </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00086">86</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00088">88</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00458">calculateNormInner()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00144">findIntegratedDimensions()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00726">Mantid::MDAlgorithms::MDNorm::getBinParameters()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01382">Mantid::MDAlgorithms::MDNorm::getValuesFromOtherDimensions()</a>.</p>
 
@@ -2599,7 +2654,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>UB matrix. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00082">82</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00084">84</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01163">Mantid::MDAlgorithms::MDNorm::binBackgroundWS()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01298">Mantid::MDAlgorithms::MDNorm::binMDEventWorkspace()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00250">calQTransform()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00726">Mantid::MDAlgorithms::MDNorm::getBinParameters()</a>.</p>
 
@@ -2627,7 +2682,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>W matrix. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00084">84</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00086">86</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01163">Mantid::MDAlgorithms::MDNorm::binBackgroundWS()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01298">Mantid::MDAlgorithms::MDNorm::binMDEventWorkspace()</a>, <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00250">calQTransform()</a>, <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l00726">Mantid::MDAlgorithms::MDNorm::getBinParameters()</a>, and <a class="el" href="../../d1/db3/MDNorm_8cpp_source.html#l01142">Mantid::MDAlgorithms::MDNorm::setQUnit()</a>.</p>
 
@@ -2653,7 +2708,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00041">41</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00043">43</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>.</p>
 
@@ -2679,7 +2734,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00042">42</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html#l00044">44</a> of file <a class="el" href="../../dd/d8c/MDNormBase_8h_source.html">MDNormBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/da3/MDNormBase_8cpp_source.html#l00318">calculateNormContinuous()</a>.</p>
 

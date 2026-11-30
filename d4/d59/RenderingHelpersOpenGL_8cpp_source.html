@@ -267,8 +267,8 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>  gluQuadricDrawStyle(qobj, GLU_FILL);</div>
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>  gluQuadricNormals(qobj, GL_SMOOTH);</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>  glPushMatrix();</div>
-<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>  <span class="keyword">auto</span> center = shapeInfo.points()[0];</div>
-<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  glTranslated(center[0], center[1], center[2]);</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>  <span class="keyword">auto</span> <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a> = shapeInfo.points()[0];</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  glTranslated(<a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[0], <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[1], <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[2]);</div>
 <div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>  gluSphere(qobj, shapeInfo.radius(), <a class="code hl_variable" href="../../d4/d82/classMantid_1_1Geometry_1_1Sphere.html#a8b8c709beb5a18969599c1d2f92d8d4c">Sphere::g_NSLICES</a>, <a class="code hl_variable" href="../../d4/d82/classMantid_1_1Geometry_1_1Sphere.html#a9bb95f35c44cda76f0a3e145b9060a5c">Sphere::g_NSTACKS</a>);</div>
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>  glPopMatrix();</div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>  gluDeleteQuadric(qobj);</div>
@@ -368,8 +368,8 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>  GLUquadricObj *qobj = gluNewQuadric();</div>
 <div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>  gluQuadricDrawStyle(qobj, GLU_FILL);</div>
 <div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>  gluQuadricNormals(qobj, GL_SMOOTH);</div>
-<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>  <span class="keyword">auto</span> center = shapeInfo.points()[0];</div>
-<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>  glTranslated(center[0], center[1], center[2]);</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>  <span class="keyword">auto</span> <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a> = shapeInfo.points()[0];</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>  glTranslated(<a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[0], <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[1], <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[2]);</div>
 <div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>  GLdouble mat[16];</div>
 <div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>  V3D unit(0, 0, 1);</div>
 <div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>  <span class="comment">// gluCylinder widens along +z, so turn +z onto the direction from the tip to the base</span></div>
@@ -392,8 +392,8 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>  gluQuadricNormals(qobj, GL_SMOOTH);</div>
 <div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>  gluQuadricTexture(qobj, <span class="keyword">true</span>);</div>
 <div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>  glPushMatrix();</div>
-<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>  <span class="keyword">auto</span> center = shapeInfo.points()[0];</div>
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>  glTranslated(center[0], center[1], center[2]);</div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>  <span class="keyword">auto</span> <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a> = shapeInfo.points()[0];</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>  glTranslated(<a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[0], <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[1], <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a>[2]);</div>
 <div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>  GLdouble mat[16];</div>
 <div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>  V3D unit(0, 0, 1);</div>
 <div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>  <span class="keyword">auto</span> axis = shapeInfo.points()[1];</div>
@@ -460,6 +460,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="ttc" id="aGetAllEi_8cpp_html_a89f6abd564014faeff7cd20c340a9c7d"><div class="ttname"><a href="../../d6/d64/GetAllEi_8cpp.html#a89f6abd564014faeff7cd20c340a9c7d">height</a></div><div class="ttdeci">double height</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">GetAllEi.cpp:155</a></div></div>
 <div class="ttc" id="aIObjComponent_8h_html"><div class="ttname"><a href="../../d8/d9a/IObjComponent_8h.html">IObjComponent.h</a></div></div>
 <div class="ttc" id="aIObject_8h_html"><div class="ttname"><a href="../../d1/df5/IObject_8h.html">IObject.h</a></div></div>
+<div class="ttc" id="aIntegratePeaksShapeMD_8cpp_html_a0bab4fef19c26b247449394564e75c0a"><div class="ttname"><a href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a0bab4fef19c26b247449394564e75c0a">center</a></div><div class="ttdeci">V3D center</div><div class="ttdef"><b>Definition</b> <a href="../../d8/df1/IntegratePeaksShapeMD_8cpp_source.html#l00084">IntegratePeaksShapeMD.cpp:84</a></div></div>
 <div class="ttc" id="aOpenGL__Headers_8h_html"><div class="ttname"><a href="../../d3/deb/OpenGL__Headers_8h.html">OpenGL_Headers.h</a></div></div>
 <div class="ttc" id="aQuat_8h_html"><div class="ttname"><a href="../../d9/de9/Quat_8h.html">Quat.h</a></div></div>
 <div class="ttc" id="aRenderingHelpers_8h_html"><div class="ttname"><a href="../../d4/d18/RenderingHelpers_8h.html">RenderingHelpers.h</a></div></div>

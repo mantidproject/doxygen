@@ -500,7 +500,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>  std::fill(YSum.begin(), YSum.end(), 0.0);</div>
 <div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>  std::fill(YErrorSum.begin(), YErrorSum.end(), 0.0);</div>
 <div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span> </div>
-<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>  std::vector&lt;double&gt; normalization(<a class="code hl_variable" href="../../d2/d5c/classMantid_1_1Algorithms_1_1SumSpectra.html#a13c53266aedfdbe549392d8ae5b4cca7">m_yLength</a>, 0.0);</div>
+<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>  std::vector&lt;double&gt; <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a>(<a class="code hl_variable" href="../../d2/d5c/classMantid_1_1Algorithms_1_1SumSpectra.html#a13c53266aedfdbe549392d8ae5b4cca7">m_yLength</a>, 0.0);</div>
 <div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>  std::vector&lt;size_t&gt; nZeroes(<a class="code hl_variable" href="../../d2/d5c/classMantid_1_1Algorithms_1_1SumSpectra.html#a13c53266aedfdbe549392d8ae5b4cca7">m_yLength</a>, 0);</div>
 <div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span> </div>
 <div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>  <span class="comment">// Loop over spectra (cache-friendly: each spectrum&#39;s data is contiguous in memory)</span></div>
@@ -511,7 +511,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00446" name="l00446"></a><span class="lineno">  446</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> ev = e[jbin];</div>
 <div class="line"><a id="l00447" name="l00447"></a><span class="lineno">  447</span>      <span class="keywordflow">if</span> (std::isnormal(ev)) {</div>
 <div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> weight = 1.0 / (ev * ev);</div>
-<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>        normalization[jbin] += weight;</div>
+<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>        <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a>[jbin] += weight;</div>
 <div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span>        YSum[jbin] += weight * <a class="code hl_variable" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a9f73ed0b16ebc46f67c4428af703eb07">y</a>[jbin];</div>
 <div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span>      } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span>        nZeroes[jbin]++;</div>
@@ -521,8 +521,8 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>  }</div>
 <div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span>  <span class="comment">// apply the normalization factor and optional scaling</span></div>
 <div class="line"><a id="l00458" name="l00458"></a><span class="lineno">  458</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> jbin = 0; jbin &lt; <a class="code hl_variable" href="../../d2/d5c/classMantid_1_1Algorithms_1_1SumSpectra.html#a13c53266aedfdbe549392d8ae5b4cca7">m_yLength</a>; jbin++) {</div>
-<div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span>    <span class="keywordflow">if</span> (normalization[jbin] != 0.) {</div>
-<div class="line"><a id="l00460" name="l00460"></a><span class="lineno">  460</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> norm = 1.0 / normalization[jbin];</div>
+<div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a>[jbin] != 0.) {</div>
+<div class="line"><a id="l00460" name="l00460"></a><span class="lineno">  460</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> norm = 1.0 / <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a>[jbin];</div>
 <div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span>      YSum[jbin] *= norm;</div>
 <div class="line"><a id="l00462" name="l00462"></a><span class="lineno">  462</span>      <span class="comment">// NOTE: the total error ends up being the root of the normalization factor</span></div>
 <div class="line"><a id="l00463" name="l00463"></a><span class="lineno">  463</span>      YErrorSum[jbin] = std::sqrt(norm);</div>
@@ -603,7 +603,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>  std::fill(YErrorSum.begin(), YErrorSum.end(), 0.0);</div>
 <div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>  std::fill(FracSum.begin(), FracSum.end(), 0.0);</div>
 <div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span> </div>
-<div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>  std::vector&lt;double&gt; normalization(<a class="code hl_variable" href="../../d2/d5c/classMantid_1_1Algorithms_1_1SumSpectra.html#a13c53266aedfdbe549392d8ae5b4cca7">m_yLength</a>, 0.0);</div>
+<div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>  std::vector&lt;double&gt; <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a>(<a class="code hl_variable" href="../../d2/d5c/classMantid_1_1Algorithms_1_1SumSpectra.html#a13c53266aedfdbe549392d8ae5b4cca7">m_yLength</a>, 0.0);</div>
 <div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>  std::vector&lt;size_t&gt; nZeroes(<a class="code hl_variable" href="../../d2/d5c/classMantid_1_1Algorithms_1_1SumSpectra.html#a13c53266aedfdbe549392d8ae5b4cca7">m_yLength</a>, 0);</div>
 <div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span> </div>
 <div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>  <span class="comment">// Loop over spectra (cache-friendly: each spectrum&#39;s data is contiguous in memory)</span></div>
@@ -619,7 +619,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>      <span class="comment">// now perform weighted sum of the mapped values</span></div>
 <div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>      <span class="keywordflow">if</span> (std::isnormal(ev)) { <span class="comment">// is non-zero, nan, or infinity</span></div>
 <div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> weight = 1.0 / (ev * ev);</div>
-<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>        normalization[jbin] += weight;</div>
+<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>        <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a>[jbin] += weight;</div>
 <div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>        YSum[jbin] += weight * yv;</div>
 <div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>      } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>        nZeroes[jbin]++;</div>
@@ -630,8 +630,8 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span>  }</div>
 <div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span>  <span class="comment">// apply the normalization factor and optional scaling</span></div>
 <div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> jbin = 0; jbin &lt; <a class="code hl_variable" href="../../d2/d5c/classMantid_1_1Algorithms_1_1SumSpectra.html#a13c53266aedfdbe549392d8ae5b4cca7">m_yLength</a>; jbin++) {</div>
-<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span>    <span class="keywordflow">if</span> (normalization[jbin] != 0.) {</div>
-<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> norm = 1.0 / normalization[jbin];</div>
+<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a>[jbin] != 0.) {</div>
+<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> norm = 1.0 / <a class="code hl_variable" href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a>[jbin];</div>
 <div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>      YSum[jbin] *= norm;</div>
 <div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>      <span class="comment">// NOTE: the total error is the sqrt of the normalization factor</span></div>
 <div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>      YErrorSum[jbin] = std::sqrt(norm);</div>
@@ -695,6 +695,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="ttc" id="aEnabledWhenProperty_8h_html"><div class="ttname"><a href="../../d9/d51/EnabledWhenProperty_8h.html">EnabledWhenProperty.h</a></div></div>
 <div class="ttc" id="aEventWorkspace_8h_html"><div class="ttname"><a href="../../df/d08/EventWorkspace_8h.html">EventWorkspace.h</a></div></div>
 <div class="ttc" id="aIDetector_8h_html"><div class="ttname"><a href="../../d5/d64/IDetector_8h.html">IDetector.h</a></div></div>
+<div class="ttc" id="aIntegratePeaksShapeMD_8cpp_html_a477df4692e01512265c699cd6456ba57"><div class="ttname"><a href="../../d8/df1/IntegratePeaksShapeMD_8cpp.html#a477df4692e01512265c699cd6456ba57">normalization</a></div><div class="ttdeci">ProfileFitNormalization normalization</div><div class="ttdef"><b>Definition</b> <a href="../../d8/df1/IntegratePeaksShapeMD_8cpp_source.html#l00085">IntegratePeaksShapeMD.cpp:85</a></div></div>
 <div class="ttc" id="aKernel_2src_2DeltaEMode_8cpp_html_a88e786823474a4114810b8da86f8916e"><div class="ttname"><a href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp.html#a88e786823474a4114810b8da86f8916e">index</a></div><div class="ttdeci">std::map&lt; DeltaEMode::Type, std::string &gt; index</div><div class="ttdef"><b>Definition</b> <a href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">DeltaEMode.cpp:19</a></div></div>
 <div class="ttc" id="aRebinnedOutput_8h_html"><div class="ttname"><a href="../../d0/d94/RebinnedOutput_8h.html">RebinnedOutput.h</a></div></div>
 <div class="ttc" id="aRun_8h_html"><div class="ttname"><a href="../../dd/d49/Run_8h.html">Run.h</a></div></div>
