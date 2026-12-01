@@ -148,10 +148,10 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  std::vector&lt;std::string&gt; units = UnitFactory::Instance().getKeys();</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="comment">// remove some known units that will not work</span></div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  units.erase(std::remove(units.begin(), units.end(), <span class="stringliteral">&quot;Empty&quot;</span>), units.end());</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  units.erase(std::remove(units.begin(), units.end(), <span class="stringliteral">&quot;Label&quot;</span>), units.end());</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  units.erase(std::remove(units.begin(), units.end(), <span class="stringliteral">&quot;Time&quot;</span>), units.end());</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  units.erase(std::remove(units.begin(), units.end(), <span class="stringliteral">&quot;Degrees&quot;</span>), units.end());</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  std::erase(units, <span class="stringliteral">&quot;Empty&quot;</span>);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  std::erase(units, <span class="stringliteral">&quot;Label&quot;</span>);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  std::erase(units, <span class="stringliteral">&quot;Time&quot;</span>);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  std::erase(units, <span class="stringliteral">&quot;Degrees&quot;</span>);</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  <span class="comment">// add a default do nothing value</span></div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  units.insert(units.begin(), <span class="stringliteral">&quot;AsInput&quot;</span>);</div>
