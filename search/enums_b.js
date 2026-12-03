@@ -8,5 +8,6 @@ var searchData=
   ['memorystatsignore_5',['MemoryStatsIgnore',['../d9/dec/namespaceMantid_1_1Kernel.html#a99dfaea285688c099c9bba352f1eb253',1,'Mantid::Kernel']]],
   ['mergelogtype_6',['MergeLogType',['../db/da9/classMantid_1_1Algorithms_1_1SampleLogsBehaviour.html#ae2aa34d1752af366775ab33e429c2126',1,'Mantid::Algorithms::SampleLogsBehaviour']]],
   ['modes_7',['Modes',['../d1/d12/namespaceMantid_1_1Algorithms.html#aa126ffb8522bf501f5dd61691f509022',1,'Mantid::Algorithms']]],
-  ['multichanneltype_8',['MultichannelType',['../dd/d61/classMantid_1_1DataHandling_1_1LoadILLSANS.html#a90b2074b1cd6289a3d065a49f9330f3b',1,'Mantid::DataHandling::LoadILLSANS']]]
+  ['mscorrectionmode_8',['MSCorrectionMode',['../d1/d12/namespaceMantid_1_1Algorithms.html#a275defe66dba85a724477562a5a2b1de',1,'Mantid::Algorithms']]],
+  ['multichanneltype_9',['MultichannelType',['../dd/d61/classMantid_1_1DataHandling_1_1LoadILLSANS.html#a90b2074b1cd6289a3d065a49f9330f3b',1,'Mantid::DataHandling::LoadILLSANS']]]
 ];
