@@ -96,6 +96,7 @@ $(function() {
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../da/dd7/ExperimentInfo_8h_source.html">MantidAPI/ExperimentInfo.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../da/dd3/InstrumentFileFinder_8h_source.html">MantidAPI/InstrumentFileFinder.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../de/da8/LabFrameSample_8h_source.html">MantidAPI/LabFrameSample.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../dd/d49/Run_8h_source.html">MantidAPI/Run.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../df/d9d/Sample_8h_source.html">MantidAPI/Sample.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../dd/d48/SpectrumInfo_8h_source.html">MantidAPI/SpectrumInfo.h</a>&quot;</code><br />
@@ -107,7 +108,6 @@ $(function() {
 <code>#include &quot;<a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html">MantidGeometry/Instrument/ReferenceFrame.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../dc/daa/Instrument__fwd_8h_source.html">MantidGeometry/Instrument_fwd.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d1/df5/IObject_8h_source.html">MantidGeometry/Objects/IObject.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../da/dfe/ShapeRotation_8h_source.html">MantidGeometry/Objects/ShapeRotation.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../db/d9d/WarningSuppressions_8h_source.html">MantidKernel/WarningSuppressions.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../dd/d97/PySequenceToVector_8h_source.html">MantidPythonInterface/core/Converters/PySequenceToVector.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../da/d42/ToPyList_8h_source.html">MantidPythonInterface/core/Converters/ToPyList.h</a>&quot;</code><br />
@@ -149,9 +149,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00109">109</a> of file <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html">ExperimentInfo.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00108">108</a> of file <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html">ExperimentInfo.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00922">Mantid::API::ExperimentInfo::baseComponentInfo()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00899">Mantid::API::ExperimentInfo::componentInfo()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00828">Mantid::API::ExperimentInfo::detectorInfo()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00645">Mantid::API::ExperimentInfo::getEFixed()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00622">Mantid::API::ExperimentInfo::getEMode()</a>, <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00052">getInstrumentDeprecated()</a>, <a class="el" href="../../dd/d17/API_2src_2InstrumentFileFinder_8cpp_source.html#l00155">Mantid::API::InstrumentFileFinder::getInstrumentFilename()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00956">Mantid::API::ExperimentInfo::getInstrumentName()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00963">Mantid::API::ExperimentInfo::getReferenceFrame()</a>, <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00045">getResourceFilenames()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00593">Mantid::API::ExperimentInfo::getRunNumber()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00522">Mantid::API::ExperimentInfo::mutableRun()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00504">Mantid::API::ExperimentInfo::mutableSample()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00358">Mantid::API::ExperimentInfo::populateInstrumentParameters()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00512">Mantid::API::ExperimentInfo::run()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00494">Mantid::API::ExperimentInfo::sample()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00754">Mantid::API::ExperimentInfo::setEFixed()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00850">Mantid::API::ExperimentInfo::spectrumInfo()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00922">Mantid::API::ExperimentInfo::baseComponentInfo()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00899">Mantid::API::ExperimentInfo::componentInfo()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00828">Mantid::API::ExperimentInfo::detectorInfo()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00645">Mantid::API::ExperimentInfo::getEFixed()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00622">Mantid::API::ExperimentInfo::getEMode()</a>, <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00052">getInstrumentDeprecated()</a>, <a class="el" href="../../dd/d17/API_2src_2InstrumentFileFinder_8cpp_source.html#l00155">Mantid::API::InstrumentFileFinder::getInstrumentFilename()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00956">Mantid::API::ExperimentInfo::getInstrumentName()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00963">Mantid::API::ExperimentInfo::getReferenceFrame()</a>, <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00045">getResourceFilenames()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00593">Mantid::API::ExperimentInfo::getRunNumber()</a>, <a class="el" href="../../d1/d4d/LabFrameSample_8cpp_source.html#l00020">Mantid::API::labFrameSampleShape()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00522">Mantid::API::ExperimentInfo::mutableRun()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00504">Mantid::API::ExperimentInfo::mutableSample()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00358">Mantid::API::ExperimentInfo::populateInstrumentParameters()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00512">Mantid::API::ExperimentInfo::run()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00494">Mantid::API::ExperimentInfo::sample()</a>, <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00754">Mantid::API::ExperimentInfo::setEFixed()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00850">Mantid::API::ExperimentInfo::spectrumInfo()</a>.</p>
 
 </div>
 </div>
@@ -176,7 +176,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l00230">Mantid::API::ExperimentInfo::getInstrument()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00109">export_ExperimentInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00108">export_ExperimentInfo()</a>.</p>
 
 </div>
 </div>
@@ -256,7 +256,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="../../dd/d17/API_2src_2InstrumentFileFinder_8cpp_source.html#l00266">Mantid::API::InstrumentFileFinder::getResourceFilenames()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00109">export_ExperimentInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d4/d64/PythonInterface_2mantid_2api_2src_2Exports_2ExperimentInfo_8cpp_source.html#l00108">export_ExperimentInfo()</a>.</p>
 
 </div>
 </div>
