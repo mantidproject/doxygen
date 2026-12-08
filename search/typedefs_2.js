@@ -22,5 +22,6 @@ var searchData=
   ['braggscatterer_5fsptr_19',['BraggScatterer_sptr',['../dc/d67/namespaceMantid_1_1Geometry.html#ab75ad9e552f7ef69147eeb44a631391f',1,'Mantid::Geometry']]],
   ['braggscattererfactory_20',['BraggScattererFactory',['../dc/d67/namespaceMantid_1_1Geometry.html#abc475a5e3d4cc4ae76304e20b0eaad69',1,'Mantid::Geometry']]],
   ['braggscattererincrystalstructure_5fsptr_21',['BraggScattererInCrystalStructure_sptr',['../dc/d67/namespaceMantid_1_1Geometry.html#a75411a69a4654564e8e05ece9c73498c',1,'Mantid::Geometry']]],
-  ['buttonopts_22',['ButtonOpts',['../df/d7a/namespaceMantidQt_1_1MantidWidgets.html#aeb47d133255d05128054fc7738162bbf',1,'MantidQt::MantidWidgets']]]
+  ['buildernode_22',['BuilderNode',['../dc/dca/classMantid_1_1Geometry_1_1InstrumentDefinitionParser.html#a6461779cde58bf36a192800aabea3497',1,'Mantid::Geometry::InstrumentDefinitionParser']]],
+  ['buttonopts_23',['ButtonOpts',['../df/d7a/namespaceMantidQt_1_1MantidWidgets.html#aeb47d133255d05128054fc7738162bbf',1,'MantidQt::MantidWidgets']]]
 ];

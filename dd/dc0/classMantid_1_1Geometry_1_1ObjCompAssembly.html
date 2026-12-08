@@ -91,6 +91,7 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pri-types">Private Types</a> &#124;
 <a href="#pri-methods">Private Member Functions</a> &#124;
@@ -433,6 +434,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a79e21a1384800e20a3ef31c3c3f2b553 inherit pub_methods_classMantid_1_1Geometry_1_1Component"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the index of the component, or <a class="el" href="../../d8/d76/classMantid_1_1Geometry_1_1ComponentInfo.html#ad8a9b0605c0533a0f171bad09af83b0f" title="The index of no component, e.g. one that is not part of this instrument.">ComponentInfo::invalidIndex</a> if the instrument has not been cached.  <br /></td></tr>
 <tr class="separator:a79e21a1384800e20a3ef31c3c3f2b553 inherit pub_methods_classMantid_1_1Geometry_1_1Component"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a5b8db5baa6b0c8d712d9a51ed558be88" id="r_a5b8db5baa6b0c8d712d9a51ed558be88"><td class="memItemLeft" align="right" valign="top">static std::shared_ptr&lt; <a class="el" href="../../de/da6/classMantid_1_1Geometry_1_1IObject.html">IObject</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc0/classMantid_1_1Geometry_1_1ObjCompAssembly.html#a5b8db5baa6b0c8d712d9a51ed558be88">createOutline</a> (std::vector&lt; <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Kernel::V3D</a> &gt; const &amp;relativePositions, std::shared_ptr&lt; const <a class="el" href="../../de/da6/classMantid_1_1Geometry_1_1IObject.html">IObject</a> &gt; const &amp;firstShape)</td></tr>
+<tr class="memdesc:a5b8db5baa6b0c8d712d9a51ed558be88"><td class="mdescLeft">&#160;</td><td class="mdescRight">The outline of an assembly of components at the given relative positions, the first of the given shape.  <br /></td></tr>
+<tr class="separator:a5b8db5baa6b0c8d712d9a51ed558be88"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a4b0d41fb99e50b671e723f18ac25e38c" id="r_a4b0d41fb99e50b671e723f18ac25e38c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc0/classMantid_1_1Geometry_1_1ObjCompAssembly.html#a4b0d41fb99e50b671e723f18ac25e38c">getChildren</a> (std::vector&lt; <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a56c1b37214af178c007ac7ed78a5a40e">IComponent_const_sptr</a> &gt; &amp;outVector, bool recursive) const override</td></tr>
@@ -610,7 +617,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00034">34</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00036">36</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
 </div>
 </div>
@@ -651,7 +658,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00045">45</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00047">47</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#af936c15340f9a905a669ef94a084e3a2">Mantid::Geometry::ICompAssembly::add()</a>.</p>
 
@@ -681,7 +688,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00056">56</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00058">58</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
 </div>
 </div>
@@ -710,9 +717,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Destructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00082">82</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00084">84</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">m_group</a>.</p>
+<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">m_group</a>.</p>
 
 </div>
 </div>
@@ -754,9 +761,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#af936c15340f9a905a669ef94a084e3a2">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00103">103</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00105">105</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">m_group</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>, and <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#ad7a44f9d48715482d794558c0f6961b3">Mantid::Geometry::IComponent::setParent()</a>.</p>
+<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">m_group</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>, and <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#ad7a44f9d48715482d794558c0f6961b3">Mantid::Geometry::IComponent::setParent()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/d15/InstrumentCreationHelper_8cpp_source.html#l00179">InstrumentCreationHelper::addDetector()</a>.</p>
 
@@ -799,9 +806,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#a7ee44fe00a58998c8603c3f9e2adeaa6">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00127">127</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00129">129</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a7842822f90fa0816d7038f37653683c7">Mantid::Geometry::IComponent::clone()</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">m_group</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>, and <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#ad7a44f9d48715482d794558c0f6961b3">Mantid::Geometry::IComponent::setParent()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a7842822f90fa0816d7038f37653683c7">Mantid::Geometry::IComponent::clone()</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">m_group</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>, and <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#ad7a44f9d48715482d794558c0f6961b3">Mantid::Geometry::IComponent::setParent()</a>.</p>
 
 </div>
 </div>
@@ -853,9 +860,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#ad2cbb740b72159e270d3a73e93b7c307">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00153">153</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00155">155</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a7842822f90fa0816d7038f37653683c7">Mantid::Geometry::IComponent::clone()</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">m_group</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>, <a class="el" href="../../d9/df2/AugmentedLagrangianOptimizer_8cpp_source.html#l00042">n</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#af40521d3d59841671180b3debcdbafa4">Mantid::Geometry::IComponent::setName()</a>, and <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#ad7a44f9d48715482d794558c0f6961b3">Mantid::Geometry::IComponent::setParent()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a7842822f90fa0816d7038f37653683c7">Mantid::Geometry::IComponent::clone()</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">m_group</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>, <a class="el" href="../../d9/df2/AugmentedLagrangianOptimizer_8cpp_source.html#l00042">n</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#af40521d3d59841671180b3debcdbafa4">Mantid::Geometry::IComponent::setName()</a>, and <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#ad7a44f9d48715482d794558c0f6961b3">Mantid::Geometry::IComponent::setParent()</a>.</p>
 
 </div>
 </div>
@@ -888,12 +895,12 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#a3d73006d2349e636cb7cc6ffbb3441a3">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00095">95</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00097">97</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
 </div>
 </div>
 <a id="af1058ae9285b32f4dfd776b05813d30a" name="af1058ae9285b32f4dfd776b05813d30a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af1058ae9285b32f4dfd776b05813d30a">&#9670;&#160;</a></span>createOutline()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af1058ae9285b32f4dfd776b05813d30a">&#9670;&#160;</a></span>createOutline() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -910,9 +917,62 @@ Additional Inherited Members</h2></td></tr>
 <p>Set the outline of the assembly. </p>
 <p>Creates an Object and sets m_shape point to it. All child components must be detectors and positioned along a straight line and have the same shape. The shape can be either a box or a cylinder. </p><dl class="section return"><dt>Returns</dt><dd>The shape of the outline: "cylinder", "box", ... </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00324">324</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00326">326</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, <a class="el" href="../../d2/d16/classMantid_1_1Geometry_1_1detail_1_1ShapeInfo.html#a1ab7c62a646522f9319183fe7aebfc3bad4a73a6358bb0266ec8562f37e81d414">Mantid::Geometry::detail::ShapeInfo::CUBOID</a>, <a class="el" href="../../d2/d16/classMantid_1_1Geometry_1_1detail_1_1ShapeInfo.html#a1ab7c62a646522f9319183fe7aebfc3baddec32fe897072b48368b1abe03de2aa">Mantid::Geometry::detail::ShapeInfo::CYLINDER</a>, <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00145">Mantid::Kernel::Logger::debug()</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00022">fabs</a>, <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a6e2c3bb366023464404e005e59c22edb">Mantid::Geometry::g_log</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#aee7138ede40d7d9f808a122766915211">Mantid::Geometry::IComponent::getRelativePos()</a>, <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">m_group</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">nelements()</a>, <a class="el" href="../../dc/d98/TrustRegionMinimizer_8cpp_source.html#l00493">obj</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00281">Mantid::Kernel::V3D::scalar_prod()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00555">setOutline()</a>, <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00117">Mantid::Kernel::Logger::warning()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00239">Mantid::Kernel::V3D::X()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::y</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00240">Mantid::Kernel::V3D::Y()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::z</a>, and <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00241">Mantid::Kernel::V3D::Z()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00326">createOutline()</a>, <a class="el" href="../../dd/dfd/Geometry_2src_2Instrument_2Component_8cpp_source.html#l00312">Mantid::Geometry::Component::getRelativePos()</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">m_group</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00573">setOutline()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../df/d3d/InstrumentDefinitionParser_8cpp_source.html#l01174">Mantid::Geometry::InstrumentDefinitionParser::appendAssembly()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00326">createOutline()</a>.</p>
+
+</div>
+</div>
+<a id="a5b8db5baa6b0c8d712d9a51ed558be88" name="a5b8db5baa6b0c8d712d9a51ed558be88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b8db5baa6b0c8d712d9a51ed558be88">&#9670;&#160;</a></span>createOutline() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="../../de/da6/classMantid_1_1Geometry_1_1IObject.html">IObject</a> &gt; Mantid::Geometry::ObjCompAssembly::createOutline </td>
+          <td>(</td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Kernel::V3D</a> &gt; const &amp;&#160;</td>
+          <td class="paramname"><em>relativePositions</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; const <a class="el" href="../../de/da6/classMantid_1_1Geometry_1_1IObject.html">IObject</a> &gt; const &amp;&#160;</td>
+          <td class="paramname"><em>firstShape</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The outline of an assembly of components at the given relative positions, the first of the given shape. </p>
+<p>The outline of an assembly of components at the given positions relative to the assembly, the first of which has the given shape.</p>
+<p>They must lie along a straight line, and the shape must be a box or a cylinder. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">relativePositions</td><td>:: The positions of the components, relative to the assembly </td></tr>
+    <tr><td class="paramname">firstShape</td><td>:: The shape of the first component </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The shape of the outline, or null if none could be made </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00347">347</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, <a class="el" href="../../d2/d16/classMantid_1_1Geometry_1_1detail_1_1ShapeInfo.html#a1ab7c62a646522f9319183fe7aebfc3bad4a73a6358bb0266ec8562f37e81d414">Mantid::Geometry::detail::ShapeInfo::CUBOID</a>, <a class="el" href="../../d2/d16/classMantid_1_1Geometry_1_1detail_1_1ShapeInfo.html#a1ab7c62a646522f9319183fe7aebfc3baddec32fe897072b48368b1abe03de2aa">Mantid::Geometry::detail::ShapeInfo::CYLINDER</a>, <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00145">Mantid::Kernel::Logger::debug()</a>, <a class="el" href="../../dd/d52/Matrix_8cpp_source.html#l00022">fabs</a>, <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a6e2c3bb366023464404e005e59c22edb">Mantid::Geometry::g_log</a>, <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>, <a class="el" href="../../dc/d98/TrustRegionMinimizer_8cpp_source.html#l00493">obj</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00281">Mantid::Kernel::V3D::scalar_prod()</a>, <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00117">Mantid::Kernel::Logger::warning()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00239">Mantid::Kernel::V3D::X()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::y</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00240">Mantid::Kernel::V3D::Y()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::z</a>, and <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00241">Mantid::Kernel::V3D::Z()</a>.</p>
 
 </div>
 </div>
@@ -946,7 +1006,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00059">59</a> of file <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html">ObjCompAssembly.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00218">getChildren()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00240">getComponentByName()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00296">testIntersectionWithChildren()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00220">getChildren()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00242">getComponentByName()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00298">testIntersectionWithChildren()</a>.</p>
 
 </div>
 </div>
@@ -996,9 +1056,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#a4cb97da413b406f97b4a19baa11d4fef">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00218">218</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00220">220</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00059">getChild()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">nelements()</a>.</p>
+<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00059">getChild()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00176">nelements()</a>.</p>
 
 </div>
 </div>
@@ -1049,9 +1109,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#a5b1f6e1273884aedc917ef703c0346db">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00240">240</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00242">242</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00145">Mantid::Kernel::Logger::debug()</a>, <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a6e2c3bb366023464404e005e59c22edb">Mantid::Geometry::g_log</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00059">getChild()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">nelements()</a>.</p>
+<p class="reference">References <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00145">Mantid::Kernel::Logger::debug()</a>, <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a6e2c3bb366023464404e005e59c22edb">Mantid::Geometry::g_log</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00059">getChild()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00176">nelements()</a>.</p>
 
 </div>
 </div>
@@ -1084,11 +1144,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#abf9d7ac1a409cef88953bb6588c698ef">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">174</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00176">176</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/da1/Component_8h_source.html#l00315">Mantid::Geometry::Component::m_base</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">m_group</a>, and <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/da1/Component_8h_source.html#l00315">Mantid::Geometry::Component::m_base</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">m_group</a>, and <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00324">createOutline()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00218">getChildren()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00240">getComponentByName()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00566">Mantid::Geometry::operator&lt;&lt;()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00194">operator[]()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00258">printChildren()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00273">printTree()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00296">testIntersectionWithChildren()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00220">getChildren()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00242">getComponentByName()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00584">Mantid::Geometry::operator&lt;&lt;()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00196">operator[]()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00260">printChildren()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00275">printTree()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00298">testIntersectionWithChildren()</a>.</p>
 
 </div>
 </div>
@@ -1136,9 +1196,9 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00061">61</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00063">63</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">m_group</a>.</p>
+<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">m_group</a>.</p>
 
 </div>
 </div>
@@ -1179,11 +1239,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#af4eac6cd49cdf2687281549793e7d325">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00194">194</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00196">196</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d1/da6/ParComponentFactory_8cpp_source.html#l00056">Mantid::Geometry::ParComponentFactory::create()</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00315">Mantid::Geometry::Component::m_base</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">m_group</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">nelements()</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/da6/ParComponentFactory_8cpp_source.html#l00056">Mantid::Geometry::ParComponentFactory::create()</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00315">Mantid::Geometry::Component::m_base</a>, <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">m_group</a>, <a class="el" href="../../d0/da1/Component_8h_source.html#l00317">Mantid::Geometry::Component::m_map</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00176">nelements()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00258">printChildren()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00273">printTree()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00260">printChildren()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00275">printTree()</a>.</p>
 
 </div>
 </div>
@@ -1223,11 +1283,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#ab0469796251a62674b6b3d35b6b868c5">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00258">258</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00260">260</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">nelements()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00194">operator[]()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00176">nelements()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00196">operator[]()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00566">Mantid::Geometry::operator&lt;&lt;()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00584">Mantid::Geometry::operator&lt;&lt;()</a>.</p>
 
 </div>
 </div>
@@ -1265,9 +1325,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#a213a43bc3fcba33a20de026e298957f4">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00273">273</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00275">275</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">nelements()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00194">operator[]()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00176">nelements()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00196">operator[]()</a>.</p>
 
 </div>
 </div>
@@ -1297,7 +1357,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a0fe37346fb9f98e2311cb4706cd08208">Mantid::Geometry::IComponent</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00312">312</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00314">314</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#a6d230187237283350a79a4014d2a43a2">Mantid::Geometry::ComponentVisitor::registerObjComponentAssembly()</a>.</p>
 
@@ -1327,11 +1387,11 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00555">555</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00573">573</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d4/dee/ObjComponent_8h_source.html#l00086">Mantid::Geometry::ObjComponent::m_shape</a>, and <a class="el" href="../../dc/d98/TrustRegionMinimizer_8cpp_source.html#l00493">obj</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00324">createOutline()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00326">createOutline()</a>.</p>
 
 </div>
 </div>
@@ -1382,9 +1442,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#ab798e72461bee449cd8a1bd66d064185">Mantid::Geometry::ICompAssembly</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00296">296</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00298">298</a> of file <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html">ObjCompAssembly.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00059">getChild()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">nelements()</a>.</p>
+<p class="reference">References <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00059">getChild()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00176">nelements()</a>.</p>
 
 </div>
 </div>
@@ -1442,9 +1502,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>the group of child components </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00089">89</a> of file <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html">ObjCompAssembly.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html#l00092">92</a> of file <a class="el" href="../../df/de1/ObjCompAssembly_8h_source.html">ObjCompAssembly.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00103">add()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00127">addCopy()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00153">addCopy()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00324">createOutline()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00174">nelements()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00061">operator=()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00194">operator[]()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00082">~ObjCompAssembly()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00105">add()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00129">addCopy()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00155">addCopy()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00326">createOutline()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00176">nelements()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00063">operator=()</a>, <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00196">operator[]()</a>, and <a class="el" href="../../d5/d07/Geometry_2src_2Instrument_2ObjCompAssembly_8cpp_source.html#l00084">~ObjCompAssembly()</a>.</p>
 
 </div>
 </div>
