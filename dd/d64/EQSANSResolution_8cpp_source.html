@@ -114,24 +114,27 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">// Register the algorithm into the AlgorithmFactory</span></div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><a class="code hl_define" href="../../d7/d36/Algorithm_8h.html#afdb48240ab340a0026eeadc6de8b72e1">DECLARE_ALGORITHM</a>(EQSANSResolution)</div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">/*</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * Double Boltzmann fit to the TOF resolution as a function of wavelength</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> */</span></div>
-<div class="foldopen" id="foldopen00021" data-start="{" data-end="}">
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html#a678df965eb08ed9eada6853b3e43021f">   21</a></span>double <a class="code hl_class" href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html">EQSANSResolution</a>::getTOFResolution(<span class="keywordtype">double</span> wl) {</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  <span class="keywordflow">if</span> (wl &gt; 2.0) {</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordflow">return</span> 0.0148 * wl * wl * wl - 0.5233 * wl * wl + 6.4797 * wl + 231.99;</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordflow">return</span> 392.31 * pow(wl, 6) - 3169.3 * pow(wl, 5) + 10445 * pow(wl, 4) - 17872 * wl * wl * wl + 16509 * wl * wl -</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>           7448.4 * wl + 1280.5;</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  }</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>}</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html#ac872a73010d232720e178f0260afbabc">   18</a></span><a class="code hl_class" href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html">EQSANSResolution</a>::<a class="code hl_class" href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html">EQSANSResolution</a>() { deprecatedDate(<span class="stringliteral">&quot;2026-12-07&quot;</span>); }</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">/*</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * Double Boltzmann fit to the TOF resolution as a function of wavelength</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="}">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html#a678df965eb08ed9eada6853b3e43021f">   23</a></span><span class="keywordtype">double</span> <a class="code hl_function" href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html#a678df965eb08ed9eada6853b3e43021f">EQSANSResolution::getTOFResolution</a>(<span class="keywordtype">double</span> wl) {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <span class="keywordflow">if</span> (wl &gt; 2.0) {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordflow">return</span> 0.0148 * wl * wl * wl - 0.5233 * wl * wl + 6.4797 * wl + 231.99;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordflow">return</span> 392.31 * pow(wl, 6) - 3169.3 * pow(wl, 5) + 10445 * pow(wl, 4) - 17872 * wl * wl * wl + 16509 * wl * wl -</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>           7448.4 * wl + 1280.5;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  }</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>}</div>
 </div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>} <span class="comment">// namespace Mantid::Algorithms</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>} <span class="comment">// namespace Mantid::Algorithms</span></div>
 <div class="ttc" id="aAlgorithm_8h_html_afdb48240ab340a0026eeadc6de8b72e1"><div class="ttname"><a href="../../d7/d36/Algorithm_8h.html#afdb48240ab340a0026eeadc6de8b72e1">DECLARE_ALGORITHM</a></div><div class="ttdeci">#define DECLARE_ALGORITHM(classname)</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d36/Algorithm_8h_source.html#l00547">Algorithm.h:547</a></div></div>
 <div class="ttc" id="aEQSANSResolution_8h_html"><div class="ttname"><a href="../../dd/d86/EQSANSResolution_8h.html">EQSANSResolution.h</a></div></div>
-<div class="ttc" id="aclassMantid_1_1Algorithms_1_1EQSANSResolution_html"><div class="ttname"><a href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html">Mantid::Algorithms::EQSANSResolution</a></div><div class="ttdoc">Computes the resolution on EQSANS data Required Properties:</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d86/EQSANSResolution_8h_source.html#l00041">EQSANSResolution.h:41</a></div></div>
+<div class="ttc" id="aclassMantid_1_1Algorithms_1_1EQSANSResolution_html"><div class="ttname"><a href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html">Mantid::Algorithms::EQSANSResolution</a></div><div class="ttdoc">Computes the resolution on EQSANS data Required Properties:</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d86/EQSANSResolution_8h_source.html#l00042">EQSANSResolution.h:42</a></div></div>
+<div class="ttc" id="aclassMantid_1_1Algorithms_1_1EQSANSResolution_html_a678df965eb08ed9eada6853b3e43021f"><div class="ttname"><a href="../../d0/d51/classMantid_1_1Algorithms_1_1EQSANSResolution.html#a678df965eb08ed9eada6853b3e43021f">Mantid::Algorithms::EQSANSResolution::getTOFResolution</a></div><div class="ttdeci">double getTOFResolution(double wl) override</div><div class="ttdoc">Initialisation code.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d64/EQSANSResolution_8cpp_source.html#l00023">EQSANSResolution.cpp:23</a></div></div>
 <div class="ttc" id="anamespaceMantid_1_1Algorithms_html"><div class="ttname"><a href="../../d1/d12/namespaceMantid_1_1Algorithms.html">Mantid::Algorithms</a></div><div class="ttdef"><b>Definition</b> <a href="../../d1/dc6/AbsorptionCorrection_8h_source.html#l00029">AbsorptionCorrection.h:29</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
