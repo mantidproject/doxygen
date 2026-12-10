@@ -184,9 +184,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ae0d51844b77eba1876d5e0e2ba6fa061" id="r_ae0d51844b77eba1876d5e0e2ba6fa061"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#ac5f8129981ff0276c8e97eccb301203e">Mantid::Geometry::Instrument_sptr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#ae0d51844b77eba1876d5e0e2ba6fa061">createTestUnnamedRectangular2</a> (int num_banks, int pixels, double pixelSpacing)</td></tr>
 <tr class="memdesc:ae0d51844b77eba1876d5e0e2ba6fa061"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an test instrument with multiple nameless banks.  <br /></td></tr>
 <tr class="separator:ae0d51844b77eba1876d5e0e2ba6fa061"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af54716508bd22cde67a8394521b7b77c" id="r_af54716508bd22cde67a8394521b7b77c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::unique_ptr&lt; <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html">Mantid::Geometry::IDetector</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#af54716508bd22cde67a8394521b7b77c">createVectorOfCylindricalDetectors</a> (const double R_min=4.5, const double R_max=5, const double z0=4)</td></tr>
-<tr class="memdesc:af54716508bd22cde67a8394521b7b77c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a detector vector containing detectors ring R_min &ndash; min radius of the ring R_max &ndash; max radius of the ring, center has to be in 0 position, z &ndash; axial z-coordinate of the detectors position; The detectors are the cylinders with 1.5cm height and 0.5 cm radius.  <br /></td></tr>
-<tr class="separator:af54716508bd22cde67a8394521b7b77c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94c49f08528ae6fb95c8cc35a5e7b4f3" id="r_a94c49f08528ae6fb95c8cc35a5e7b4f3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::shared_ptr&lt; <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html">Mantid::Geometry::IDetector</a> const &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#a94c49f08528ae6fb95c8cc35a5e7b4f3">createVectorOfCylindricalDetectors</a> (const double R_min=4.5, const double R_max=5, const double z0=4)</td></tr>
+<tr class="memdesc:a94c49f08528ae6fb95c8cc35a5e7b4f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a detector vector containing detectors ring R_min &ndash; min radius of the ring R_max &ndash; max radius of the ring, center has to be in 0 position, z &ndash; axial z-coordinate of the detectors position; The detectors are the cylinders with 1.5cm height and 0.5 cm radius.  <br /></td></tr>
+<tr class="separator:a94c49f08528ae6fb95c8cc35a5e7b4f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc6625cdf04b1b9057a73fc369b8f6bf" id="r_afc6625cdf04b1b9057a73fc369b8f6bf"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#afc6625cdf04b1b9057a73fc369b8f6bf">cuboidXML</a> (double xHalfLength, double yHalfLength=-1.0, double zHalfLength=-1.0, const <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Mantid::Kernel::V3D</a> &amp;<a class="el" href="../../d3/d17/EstimatePeakIntensities_8cpp.html#a98fde6c7b4025f809ebd3b5da1bf6918">centre</a>={0.0, 0.0, 0.0}, const std::string &amp;id=&quot;detector-shape&quot;)</td></tr>
 <tr class="separator:afc6625cdf04b1b9057a73fc369b8f6bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6e41a605205748a03fef90450f1e4818" id="r_a6e41a605205748a03fef90450f1e4818"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#a6e41a605205748a03fef90450f1e4818">double_cmprsn</a> (double x1, double x2)</td></tr>
@@ -195,6 +195,9 @@ Functions</h2></td></tr>
 <tr class="memitem:aa37f040ec599f26a4f8c013f20a37a1e" id="r_aa37f040ec599f26a4f8c013f20a37a1e"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#aa37f040ec599f26a4f8c013f20a37a1e">hollowCylinderXML</a> (double innerRadius, double outerRadius, double <a class="el" href="../../d6/d64/GetAllEi_8cpp.html#a89f6abd564014faeff7cd20c340a9c7d">height</a>, const <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Mantid::Kernel::V3D</a> &amp;baseCentre, const <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Mantid::Kernel::V3D</a> &amp;axis, const std::string &amp;id)</td></tr>
 <tr class="memdesc:aa37f040ec599f26a4f8c013f20a37a1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the XML for a hollow cylinder.  <br /></td></tr>
 <tr class="separator:aa37f040ec599f26a4f8c013f20a37a1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2eff954c78623aad0a4a949fd0477eab" id="r_a2eff954c78623aad0a4a949fd0477eab"><td class="memItemLeft" align="right" valign="top">std::pair&lt; std::unique_ptr&lt; <a class="el" href="../../d8/d76/classMantid_1_1Geometry_1_1ComponentInfo.html">Mantid::Geometry::ComponentInfo</a> &gt;, std::unique_ptr&lt; <a class="el" href="../../de/d2f/classMantid_1_1Geometry_1_1DetectorInfo.html">Mantid::Geometry::DetectorInfo</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#a2eff954c78623aad0a4a949fd0477eab">makeWrappers</a> (<a class="el" href="../../da/d03/classMantid_1_1Geometry_1_1Instrument.html">Mantid::Geometry::Instrument</a> const &amp;instrument)</td></tr>
+<tr class="memdesc:a2eff954c78623aad0a4a949fd0477eab"><td class="mdescLeft">&#160;</td><td class="mdescRight">A ComponentInfo and DetectorInfo of the instrument, with a parameter store of their own.  <br /></td></tr>
+<tr class="separator:a2eff954c78623aad0a4a949fd0477eab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6a65957aa6db4ff06a0531b4dd0a866d" id="r_a6a65957aa6db4ff06a0531b4dd0a866d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#ac5f8129981ff0276c8e97eccb301203e">Mantid::Geometry::Instrument_sptr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#a6a65957aa6db4ff06a0531b4dd0a866d">sansInstrument</a> (const <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Mantid::Kernel::V3D</a> &amp;sourcePos, const <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Mantid::Kernel::V3D</a> &amp;samplePos, const <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Mantid::Kernel::V3D</a> &amp;trolley1Pos, const <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Mantid::Kernel::V3D</a> &amp;trolley2Pos)</td></tr>
 <tr class="separator:a6a65957aa6db4ff06a0531b4dd0a866d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c35ad8c4b568922cd2beb9c08be6b5f" id="r_a3c35ad8c4b568922cd2beb9c08be6b5f"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d8d/namespaceComponentCreationHelper.html#a3c35ad8c4b568922cd2beb9c08be6b5f">sphereXML</a> (double radius, const <a class="el" href="../../d5/d9d/classMantid_1_1Kernel_1_1V3D.html">Mantid::Kernel::V3D</a> &amp;<a class="el" href="../../d3/d17/EstimatePeakIntensities_8cpp.html#a98fde6c7b4025f809ebd3b5da1bf6918">centre</a>, const std::string &amp;id)</td></tr>
@@ -260,9 +263,9 @@ Functions</h2></td></tr>
 
 <p>Adds a rectangular bank to a legacy tree, for tests that build one by hand. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00567">567</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00568">568</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/dea/Geometry_2src_2Instrument_2CompAssembly_8cpp_source.html#l00108">Mantid::Geometry::CompAssembly::add()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00900">Mantid::Geometry::Instrument::markAsDetector()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, and <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::y</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/dea/Geometry_2src_2Instrument_2CompAssembly_8cpp_source.html#l00108">Mantid::Geometry::CompAssembly::add()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00900">Mantid::Geometry::Instrument::markAsDetector()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, and <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::y</a>.</p>
 
 </div>
 </div>
@@ -331,7 +334,7 @@ Functions</h2></td></tr>
 <p>Adds a rectangular bank of capped-cylinder pixels under <code>parent</code> of an instrument being built. </p>
 <p>Adds a rectangular bank of capped-cylinder pixels to an instrument being built. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00594">594</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00595">595</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00269">Mantid::Geometry::BeamlineBuilder::addRectangularBank()</a>.</p>
 
@@ -371,7 +374,7 @@ Functions</h2></td></tr>
 
 <p>Add a sample to an instrument being built, moving the instrument's root to samplePos. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00123">123</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00127">127</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00395">Mantid::Geometry::BeamlineBuilder::addComponent()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00606">Mantid::Geometry::BeamlineBuilder::setRelativePosition()</a>, and <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00523">Mantid::Geometry::BeamlineBuilder::setSample()</a>.</p>
 
@@ -406,7 +409,7 @@ Functions</h2></td></tr>
 <p>A set of helper functions for creating various component structures for the unit tests. </p>
 <p>Add a sample at samplePos to given instrument. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00116">116</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00120">120</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 </div>
 </div>
@@ -450,7 +453,7 @@ Functions</h2></td></tr>
 
 <p>Add a source with given name and sourcePos under <code>parent</code> of an instrument being built. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00084">84</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00088">88</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00400">Mantid::Geometry::BeamlineBuilder::addObjComponent()</a>, <a class="el" href="../../d7/d7c/API_2src_2Run_8cpp_source.html#l00060">name</a>, and <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00514">Mantid::Geometry::BeamlineBuilder::setSource()</a>.</p>
 
@@ -490,7 +493,7 @@ Functions</h2></td></tr>
 
 <p>Add a source with given name and sourcePos to given instrument. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00077">77</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00081">81</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d7/d7c/API_2src_2Run_8cpp_source.html#l00060">name</a>, and <a class="el" href="../../dd/dfd/Geometry_2src_2Instrument_2Component_8cpp_source.html#l00206">Mantid::Geometry::Component::setPos()</a>.</p>
 
@@ -543,11 +546,11 @@ Functions</h2></td></tr>
 <p>Return the appropriate XML for the requested cylinder. </p>
 <p>Return the XML for a capped cylinder. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00056">56</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00060">60</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00239">Mantid::Kernel::V3D::X()</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00240">Mantid::Kernel::V3D::Y()</a>, and <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00241">Mantid::Kernel::V3D::Z()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>.</p>
 
 </div>
 </div>
@@ -597,11 +600,11 @@ Functions</h2></td></tr>
 
 <p>Create a capped cylinder object. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">72</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">76</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00056">cappedCylinderXML()</a>, <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, and <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00060">cappedCylinderXML()</a>, <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, and <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d1/d15/InstrumentCreationHelper_8cpp_source.html#l00024">InstrumentCreationHelper::addFullInstrumentToWorkspace()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00567">addRectangularBank()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00509">createCylInstrumentWithDetInGivenPositions()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00461">createCylInstrumentWithVerticalOffsetsSpecified()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00271">createDetectorGroupWith5CylindricalDetectors()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00291">createDetectorGroupWithNCylindricalDetectorsWithGaps()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00899">createInstrumentWithPSDTubes()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00236">createTestAssemblyOfFourCylinders()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00428">createTestInstrumentCylindrical()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00307">createVectorOfCylindricalDetectors()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d1/d15/InstrumentCreationHelper_8cpp_source.html#l00024">InstrumentCreationHelper::addFullInstrumentToWorkspace()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00568">addRectangularBank()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00510">createCylInstrumentWithDetInGivenPositions()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00462">createCylInstrumentWithVerticalOffsetsSpecified()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00295">createDetectorGroupWith5CylindricalDetectors()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00311">createDetectorGroupWithNCylindricalDetectorsWithGaps()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00904">createInstrumentWithPSDTubes()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00240">createTestAssemblyOfFourCylinders()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00429">createTestInstrumentCylindrical()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00322">createVectorOfCylindricalDetectors()</a>.</p>
 
 </div>
 </div>
@@ -663,7 +666,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>a pointer to the cuboid shape </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00201">201</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00205">205</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, <a class="el" href="../../d4/d8e/Kernel_2src_2Quat_8cpp_source.html#l00453">Mantid::Kernel::Quat::getRotation()</a>, and <a class="el" href="../../d7/df6/PythonInterface_2mantid_2geometry_2src_2Exports_2ComponentInfo_8cpp_source.html#l00182">rotation</a>.</p>
 
@@ -716,9 +719,9 @@ Functions</h2></td></tr>
 <p>Create a cuboid shape. </p>
 <p>Create a cuboid shape for your pixels. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00185">185</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00189">189</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00151">cuboidXML()</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00155">cuboidXML()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/d15/InstrumentCreationHelper_8cpp_source.html#l00209">InstrumentCreationHelper::addDetector()</a>, and <a class="el" href="../../d1/d15/InstrumentCreationHelper_8cpp_source.html#l00179">InstrumentCreationHelper::addDetector()</a>.</p>
 
@@ -764,9 +767,9 @@ Functions</h2></td></tr>
 
 <p>create instrument with cylindrical detectors located in specific angular positions </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00509">509</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00510">510</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00505">double_cmprsn()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00506">double_cmprsn()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l01075">WorkspaceCreationHelper::createProcessedInelasticWS()</a>.</p>
 
@@ -843,9 +846,9 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Instrument with single bank as described by parameters. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00461">461</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00462">462</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00260">Mantid::Geometry::BeamlineBuilder::addOutlineAssembly()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00018">Mantid::Geometry::Left</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Y</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00260">Mantid::Geometry::BeamlineBuilder::addOutlineAssembly()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00018">Mantid::Geometry::Left</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Y</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>.</p>
 
 </div>
 </div>
@@ -866,9 +869,9 @@ Functions</h2></td></tr>
 
 <p>Create a detector group containing 5 detectors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00271">271</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00295">295</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
 
 </div>
 </div>
@@ -901,9 +904,9 @@ Functions</h2></td></tr>
 <p>Create a detector group containing n detectors with gaps. </p>
 <p>Create a detector group containing N cylindrical detectors with gaps. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00291">291</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00311">311</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
 
 </div>
 </div>
@@ -926,9 +929,9 @@ Functions</h2></td></tr>
 <p>createEmptyInstrument, creates a geometrically nonsensical instrument specifically to be populated with detectors.</p>
 <p>Components are added to satisfy basic checks in algorithms. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00712">712</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00717">717</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00395">Mantid::Geometry::BeamlineBuilder::addComponent()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00400">Mantid::Geometry::BeamlineBuilder::addObjComponent()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00146">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00523">Mantid::Geometry::BeamlineBuilder::setSample()</a>, and <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00514">Mantid::Geometry::BeamlineBuilder::setSource()</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00395">Mantid::Geometry::BeamlineBuilder::addComponent()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00400">Mantid::Geometry::BeamlineBuilder::addObjComponent()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00150">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00523">Mantid::Geometry::BeamlineBuilder::setSample()</a>, and <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00514">Mantid::Geometry::BeamlineBuilder::setSource()</a>.</p>
 
 </div>
 </div>
@@ -984,9 +987,9 @@ Functions</h2></td></tr>
 
 <p>Create a hollow cylinder object. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00111">111</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00115">115</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00093">hollowCylinderXML()</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00097">hollowCylinderXML()</a>.</p>
 
 </div>
 </div>
@@ -1025,9 +1028,9 @@ Functions</h2></td></tr>
 <p>Create a hollow shell, i.e. </p>
 <p>the intersection of two spheres or radius r1 and r2 </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00255">255</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00259">259</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d3/d17/EstimatePeakIntensities_8cpp_source.html#l00037">centre</a>, <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00134">sphereXML()</a>.</p>
+<p class="reference">References <a class="el" href="../../d3/d17/EstimatePeakIntensities_8cpp_source.html#l00037">centre</a>, <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00138">sphereXML()</a>.</p>
 
 </div>
 </div>
@@ -1063,7 +1066,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00793">793</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00798">798</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00395">Mantid::Geometry::BeamlineBuilder::addComponent()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00400">Mantid::Geometry::BeamlineBuilder::addObjComponent()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00523">Mantid::Geometry::BeamlineBuilder::setSample()</a>, and <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00514">Mantid::Geometry::BeamlineBuilder::setSource()</a>.</p>
 
@@ -1101,9 +1104,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00899">899</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00904">904</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00260">Mantid::Geometry::BeamlineBuilder::addOutlineAssembly()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00018">Mantid::Geometry::Right</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::X</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Y</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>, and <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::z</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00260">Mantid::Geometry::BeamlineBuilder::addOutlineAssembly()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00018">Mantid::Geometry::Right</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::X</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Y</a>, <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>, and <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::z</a>.</p>
 
 </div>
 </div>
@@ -1159,9 +1162,9 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Instrument generated. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00853">853</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00858">858</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00260">Mantid::Geometry::BeamlineBuilder::addOutlineAssembly()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00146">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00260">Mantid::Geometry::BeamlineBuilder::addOutlineAssembly()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00150">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>.</p>
 
 </div>
 </div>
@@ -1210,9 +1213,9 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Instrument generated. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00750">750</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00755">755</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00146">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::X</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00150">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::X</a>.</p>
 
 </div>
 </div>
@@ -1253,9 +1256,9 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Instrument generated. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00772">772</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00777">777</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00146">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::X</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00150">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::X</a>.</p>
 
 </div>
 </div>
@@ -1294,9 +1297,9 @@ Functions</h2></td></tr>
 <p>Create a detector group containing detectors ring R_min &ndash; min radius of the ring R_max &ndash; max radius of the ring, center has to be in 0 position, z &ndash; axial z-coordinate of the detectors position; The detectors are the cylinders with 1.5cm height and 0.5 cm radius. </p>
 <p>Create a group of detectors arranged in a ring;. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00346">346</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00358">358</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00307">createVectorOfCylindricalDetectors()</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00322">createVectorOfCylindricalDetectors()</a>.</p>
 
 </div>
 </div>
@@ -1365,9 +1368,9 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Instrument generated. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00824">824</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00829">829</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00260">Mantid::Geometry::BeamlineBuilder::addOutlineAssembly()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00146">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00260">Mantid::Geometry::BeamlineBuilder::addOutlineAssembly()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00150">createSphere()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>.</p>
 
 </div>
 </div>
@@ -1405,11 +1408,11 @@ Functions</h2></td></tr>
 
 <p>Create a sphere object. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00146">146</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00150">150</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d3/d17/EstimatePeakIntensities_8cpp_source.html#l00037">centre</a>, <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00134">sphereXML()</a>.</p>
+<p class="reference">References <a class="el" href="../../d3/d17/EstimatePeakIntensities_8cpp_source.html#l00037">centre</a>, <a class="el" href="../../d0/d88/ShapeFactory_8cpp_source.html#l00108">Mantid::Geometry::ShapeFactory::createShape()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00138">sphereXML()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d1/d15/InstrumentCreationHelper_8cpp_source.html#l00024">InstrumentCreationHelper::addFullInstrumentToWorkspace()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00712">createEmptyInstrument()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00853">createInstrumentWithSourceRotation()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00750">createMinimalInstrument()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00772">createMinimalInstrumentWithMonitor()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00824">createSimpleInstrumentWithRotation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d1/d15/InstrumentCreationHelper_8cpp_source.html#l00024">InstrumentCreationHelper::addFullInstrumentToWorkspace()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00717">createEmptyInstrument()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00858">createInstrumentWithSourceRotation()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00755">createMinimalInstrument()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00777">createMinimalInstrumentWithMonitor()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00829">createSimpleInstrumentWithRotation()</a>.</p>
 
 </div>
 </div>
@@ -1430,9 +1433,9 @@ Functions</h2></td></tr>
 
 <p>Create a component assembly at the origin made up of 4 cylindrical detectors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00236">236</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00240">240</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>, and <a class="el" href="../../dd/dfd/Geometry_2src_2Instrument_2Component_8cpp_source.html#l00206">Mantid::Geometry::Component::setPos()</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, and <a class="el" href="../../dd/dfd/Geometry_2src_2Instrument_2Component_8cpp_source.html#l00206">Mantid::Geometry::Component::setPos()</a>.</p>
 
 </div>
 </div>
@@ -1500,11 +1503,11 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Created instrument </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00428">428</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00429">429</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00069">MuonWorkspaceCreationHelper::createCountsWorkspace()</a>, <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00588">WorkspaceCreationHelper::createEventWorkspaceWithNonUniformInstrument()</a>, <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00921">WorkspaceCreationHelper::createGroupedWorkspace2D()</a>, and <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00936">WorkspaceCreationHelper::createGroupedWorkspace2DWithRingsAndBoxes()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00077">MuonWorkspaceCreationHelper::createCountsWorkspace()</a>, <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00588">WorkspaceCreationHelper::createEventWorkspaceWithNonUniformInstrument()</a>, <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00921">WorkspaceCreationHelper::createGroupedWorkspace2D()</a>, and <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00936">WorkspaceCreationHelper::createGroupedWorkspace2DWithRingsAndBoxes()</a>.</p>
 
 </div>
 </div>
@@ -1573,7 +1576,7 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00639">639</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00640">640</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00497">WorkspaceCreationHelper::create2DWorkspaceWithRectangularInstrument()</a>, <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00524">WorkspaceCreationHelper::createEventWorkspaceWithFullInstrument()</a>, and <a class="el" href="../../d9/d4a/SingleCrystalDiffractionTestHelper_8cpp_source.html#l00090">Mantid::SingleCrystalDiffractionTestHelper::WorkspaceBuilder::createInstrument()</a>.</p>
 
@@ -1629,7 +1632,7 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00687">687</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00688">688</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l00561">WorkspaceCreationHelper::createEventWorkspaceWithFullInstrument2()</a>, <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l01329">WorkspaceCreationHelper::createLeanPeaksWorkspace()</a>, and <a class="el" href="../../d7/d0a/WorkspaceCreationHelper_8cpp_source.html#l01302">WorkspaceCreationHelper::createPeaksWorkspace()</a>.</p>
 
@@ -1669,7 +1672,7 @@ Functions</h2></td></tr>
 
 <p>createTestInstrumentRectangular, plus an "extended-detector-space" component of the given shape at the origin, for predicting peaks that miss the detectors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00646">646</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00647">647</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00400">Mantid::Geometry::BeamlineBuilder::addObjComponent()</a>.</p>
 
@@ -1719,18 +1722,18 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00703">703</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00704">704</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 </div>
 </div>
-<a id="af54716508bd22cde67a8394521b7b77c" name="af54716508bd22cde67a8394521b7b77c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af54716508bd22cde67a8394521b7b77c">&#9670;&#160;</a></span>createVectorOfCylindricalDetectors()</h2>
+<a id="a94c49f08528ae6fb95c8cc35a5e7b4f3" name="a94c49f08528ae6fb95c8cc35a5e7b4f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94c49f08528ae6fb95c8cc35a5e7b4f3">&#9670;&#160;</a></span>createVectorOfCylindricalDetectors()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::unique_ptr&lt; <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html">IDetector</a> &gt; &gt; ComponentCreationHelper::createVectorOfCylindricalDetectors </td>
+          <td class="memname">std::vector&lt; std::shared_ptr&lt; <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html">IDetector</a> const &gt; &gt; ComponentCreationHelper::createVectorOfCylindricalDetectors </td>
           <td>(</td>
           <td class="paramtype">const double&#160;</td>
           <td class="paramname"><em>R_min</em> = <code>4.5</code>, </td>
@@ -1757,11 +1760,11 @@ Functions</h2></td></tr>
 
 <p>Create a detector vector containing detectors ring R_min &ndash; min radius of the ring R_max &ndash; max radius of the ring, center has to be in 0 position, z &ndash; axial z-coordinate of the detectors position; The detectors are the cylinders with 1.5cm height and 0.5 cm radius. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00307">307</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00322">322</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00072">createCappedCylinder()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, and <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::y</a>.</p>
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00409">Mantid::Geometry::BeamlineBuilder::addDetector()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00076">createCappedCylinder()</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>, <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::x</a>, and <a class="el" href="../../d8/d82/Geometry_2src_2Crystal_2SpaceGroupFactory_8cpp_source.html#l00674">Mantid::Geometry::y</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00346">createRingOfCylindricalDetectors()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00358">createRingOfCylindricalDetectors()</a>.</p>
 
 </div>
 </div>
@@ -1809,11 +1812,11 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00151">151</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00155">155</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00239">Mantid::Kernel::V3D::X()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00185">createCuboid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00189">createCuboid()</a>.</p>
 
 </div>
 </div>
@@ -1845,11 +1848,11 @@ Functions</h2></td></tr>
 
 <p>create instrument with cylindrical detectors located in specific positions </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00505">505</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00506">506</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d8/d8b/He3TubeEfficiency_8cpp_source.html#l00036">TOL</a>, and <a class="el" href="../../d2/d08/FloatingPointComparison_8cpp_source.html#l00182">Mantid::Kernel::withinRelativeDifference()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00509">createCylInstrumentWithDetInGivenPositions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00510">createCylInstrumentWithDetInGivenPositions()</a>.</p>
 
 </div>
 </div>
@@ -1905,11 +1908,35 @@ Functions</h2></td></tr>
 
 <p>Return the XML for a hollow cylinder. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00093">93</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00097">97</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00239">Mantid::Kernel::V3D::X()</a>, <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00240">Mantid::Kernel::V3D::Y()</a>, and <a class="el" href="../../dd/dcf/V3D_8h_source.html#l00241">Mantid::Kernel::V3D::Z()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00111">createHollowCylinder()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00115">createHollowCylinder()</a>.</p>
+
+</div>
+</div>
+<a id="a2eff954c78623aad0a4a949fd0477eab" name="a2eff954c78623aad0a4a949fd0477eab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2eff954c78623aad0a4a949fd0477eab">&#9670;&#160;</a></span>makeWrappers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::pair&lt; std::unique_ptr&lt; <a class="el" href="../../d8/d76/classMantid_1_1Geometry_1_1ComponentInfo.html">ComponentInfo</a> &gt;, std::unique_ptr&lt; <a class="el" href="../../de/d2f/classMantid_1_1Geometry_1_1DetectorInfo.html">DetectorInfo</a> &gt; &gt; ComponentCreationHelper::makeWrappers </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d03/classMantid_1_1Geometry_1_1Instrument.html">Mantid::Geometry::Instrument</a> const &amp;&#160;</td>
+          <td class="paramname"><em>instrument</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>A ComponentInfo and DetectorInfo of the instrument, with a parameter store of their own. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00708">708</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01648">Mantid::Geometry::Instrument::makeBaseBeamline()</a>.</p>
 
 </div>
 </div>
@@ -1951,7 +1978,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00868">868</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00873">873</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00155">height</a>, <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00542">Mantid::Geometry::BeamlineBuilder::setReferenceFrame()</a>, and <a class="el" href="../../dc/d49/ReferenceFrame_8h_source.html#l00016">Mantid::Geometry::Z</a>.</p>
 
@@ -1991,11 +2018,11 @@ Functions</h2></td></tr>
 
 <p>Return the XML for a sphere. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00134">134</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00138">138</a> of file <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html">ComponentCreationHelper.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d3/d17/EstimatePeakIntensities_8cpp_source.html#l00037">centre</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00255">createHollowShell()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00146">createSphere()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00259">createHollowShell()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00150">createSphere()</a>.</p>
 
 </div>
 </div>

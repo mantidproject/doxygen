@@ -130,6 +130,9 @@ Functions</h2></td></tr>
 <tr class="memitem:aedd2ccc7d7919ee1749ac71a875977b9" id="r_aedd2ccc7d7919ee1749ac71a875977b9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#af3d93880dabd4c45bfdebcaadd27b2fa">Mantid::API::MatrixWorkspace_sptr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/de1/namespaceMuonWorkspaceCreationHelper.html#aedd2ccc7d7919ee1749ac71a875977b9">createWorkspaceWithInstrumentandRun</a> (const std::string &amp;instrName, int runNumber, size_t <a class="el" href="../../dd/d65/LoadNexusProcessed_8cpp.html#a15a0b33d16a5a54e1aa3265a092a9523">nSpectra</a>)</td></tr>
 <tr class="memdesc:aedd2ccc7d7919ee1749ac71a875977b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a single-point workspace with instrument and runNumber set.  <br /></td></tr>
 <tr class="separator:aedd2ccc7d7919ee1749ac71a875977b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acbb67c6e802e3ca14226cd166f54bba8" id="r_acbb67c6e802e3ca14226cd166f54bba8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#ac5f8129981ff0276c8e97eccb301203e">Mantid::Geometry::Instrument_sptr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/de1/namespaceMuonWorkspaceCreationHelper.html#acbb67c6e802e3ca14226cd166f54bba8">emptyInstrument</a> (std::string const &amp;<a class="el" href="../../d7/d7c/API_2src_2Run_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>)</td></tr>
+<tr class="memdesc:acbb67c6e802e3ca14226cd166f54bba8"><td class="mdescLeft">&#160;</td><td class="mdescRight">An instrument with nothing but a root of the given name.  <br /></td></tr>
+<tr class="separator:acbb67c6e802e3ca14226cd166f54bba8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a9714f37a780673d340cf87746d44a5fa" name="a9714f37a780673d340cf87746d44a5fa"></a>
@@ -177,11 +180,11 @@ template&lt;typename Function  = yDataAsymmetry&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Pointer to the workspace. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../da/de3/MuonWorkspaceCreationHelper_8h_source.html#l00059">59</a> of file <a class="el" href="../../da/de3/MuonWorkspaceCreationHelper_8h_source.html">MuonWorkspaceCreationHelper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/de3/MuonWorkspaceCreationHelper_8h_source.html#l00062">62</a> of file <a class="el" href="../../da/de3/MuonWorkspaceCreationHelper_8h_source.html">MuonWorkspaceCreationHelper.h</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d4/df5/WorkspaceCreationHelper_8h_source.html#l00206">WorkspaceCreationHelper::create2DWorkspaceFromFunction()</a>.</p>
+<p class="reference">References <a class="el" href="../../d4/df5/WorkspaceCreationHelper_8h_source.html#l00206">WorkspaceCreationHelper::create2DWorkspaceFromFunction()</a>, and <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00029">emptyInstrument()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00135">createMultiPeriodAsymmetryData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00138">createMultiPeriodAsymmetryData()</a>.</p>
 
 </div>
 </div>
@@ -256,9 +259,9 @@ template&lt;typename Function  = yDataAsymmetry&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Pointer to the workspace. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00069">69</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00077">77</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d4/df5/WorkspaceCreationHelper_8h_source.html#l00206">WorkspaceCreationHelper::create2DWorkspaceFromFunction()</a>, and <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00428">ComponentCreationHelper::createTestInstrumentCylindrical()</a>.</p>
+<p class="reference">References <a class="el" href="../../d4/df5/WorkspaceCreationHelper_8h_source.html#l00206">WorkspaceCreationHelper::create2DWorkspaceFromFunction()</a>, <a class="el" href="../../d0/dd7/ComponentCreationHelper_8cpp_source.html#l00429">ComponentCreationHelper::createTestInstrumentCylindrical()</a>, and <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00029">emptyInstrument()</a>.</p>
 
 </div>
 </div>
@@ -303,11 +306,11 @@ template&lt;typename Function  = yDataAsymmetry&gt; </div>
 <p>Create a matrix workspace appropriate for Group Counts. </p>
 <p>One detector per spectra, numbers starting from 1. The detector ID and spectrum number are equal. Y values increase from 0 in integer steps. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00095">95</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00101">101</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00095">createCountsWorkspace()</a>.</p>
+<p class="reference">References <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00101">createCountsWorkspace()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00095">createCountsWorkspace()</a>, <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00111">createMultiPeriodWorkspaceGroup()</a>, and <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00235">createWorkspaceGroupConsecutiveDetectorIDs()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00101">createCountsWorkspace()</a>, <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00117">createMultiPeriodWorkspaceGroup()</a>, and <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00235">createWorkspaceGroupConsecutiveDetectorIDs()</a>.</p>
 
 </div>
 </div>
@@ -391,9 +394,9 @@ template&lt;typename Function  = yDataAsymmetry&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00135">135</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00138">138</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../da/de3/MuonWorkspaceCreationHelper_8h_source.html#l00059">createAsymmetryWorkspace()</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
+<p class="reference">References <a class="el" href="../../da/de3/MuonWorkspaceCreationHelper_8h_source.html#l00062">createAsymmetryWorkspace()</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
 
 </div>
 </div>
@@ -448,9 +451,9 @@ template&lt;typename Function  = yDataAsymmetry&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Pointer to the workspace group. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00111">111</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00117">117</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00095">createCountsWorkspace()</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
+<p class="reference">References <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00101">createCountsWorkspace()</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
 
 </div>
 </div>
@@ -547,7 +550,7 @@ template&lt;typename Function  = yDataAsymmetry&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00235">235</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00095">createCountsWorkspace()</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
+<p class="reference">References <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00101">createCountsWorkspace()</a>, and <a class="el" href="../../d8/dcc/namespacestd.html#ad612d1c5d02b14bd78aa4a6372e22512">std::to_string()</a>.</p>
 
 </div>
 </div>
@@ -596,7 +599,33 @@ template&lt;typename Function  = yDataAsymmetry&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00217">217</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../de/d06/SingletonHolder_8h_source.html#l00091">Mantid::Kernel::SingletonHolder&lt; T &gt;::Instance()</a>, and <a class="el" href="../../dd/d65/LoadNexusProcessed_8cpp_source.html#l00073">nSpectra</a>.</p>
+<p class="reference">References <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00029">emptyInstrument()</a>, <a class="el" href="../../de/d06/SingletonHolder_8h_source.html#l00091">Mantid::Kernel::SingletonHolder&lt; T &gt;::Instance()</a>, and <a class="el" href="../../dd/d65/LoadNexusProcessed_8cpp_source.html#l00073">nSpectra</a>.</p>
+
+</div>
+</div>
+<a id="acbb67c6e802e3ca14226cd166f54bba8" name="acbb67c6e802e3ca14226cd166f54bba8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbb67c6e802e3ca14226cd166f54bba8">&#9670;&#160;</a></span>emptyInstrument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#ac5f8129981ff0276c8e97eccb301203e">Geometry::Instrument_sptr</a> MuonWorkspaceCreationHelper::emptyInstrument </td>
+          <td>(</td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>name</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>An instrument with nothing but a root of the given name. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00029">29</a> of file <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html">MuonWorkspaceCreationHelper.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00255">Mantid::Geometry::BeamlineBuilder::addAssembly()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00702">Mantid::Geometry::BeamlineBuilder::build()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01684">Mantid::Geometry::Instrument::fromBeamline()</a>, <a class="el" href="../../d7/d7c/API_2src_2Run_8cpp_source.html#l00060">name</a>, and <a class="el" href="../../d0/d28/BeamlineBuilder_8h_source.html#l00052">Mantid::Geometry::BeamlineBuilder::noParent</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../da/de3/MuonWorkspaceCreationHelper_8h_source.html#l00062">createAsymmetryWorkspace()</a>, <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00077">createCountsWorkspace()</a>, and <a class="el" href="../../d2/d28/MuonWorkspaceCreationHelper_8cpp_source.html#l00217">createWorkspaceWithInstrumentandRun()</a>.</p>
 
 </div>
 </div>
