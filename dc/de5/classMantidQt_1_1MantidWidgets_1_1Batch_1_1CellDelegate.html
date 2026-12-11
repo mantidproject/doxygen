@@ -91,6 +91,7 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="../../dd/d1a/classMantidQt_1_1MantidWidgets_1_1Batch_1_1CellDelegate-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">MantidQt::MantidWidgets::Batch::CellDelegate Class Reference</div></div>
@@ -112,6 +113,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a392bee528e1334241a0b4a20b8279e3d" id="r_a392bee528e1334241a0b4a20b8279e3d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de5/classMantidQt_1_1MantidWidgets_1_1Batch_1_1CellDelegate.html#a392bee528e1334241a0b4a20b8279e3d">paint</a> (QPainter *painter, const QStyleOptionViewItem &amp;option, const QModelIndex &amp;<a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp.html#a88e786823474a4114810b8da86f8916e">index</a>) const override</td></tr>
 <tr class="separator:a392bee528e1334241a0b4a20b8279e3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:ae647535d4fc478e897810946df38ccf0" id="r_ae647535d4fc478e897810946df38ccf0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de5/classMantidQt_1_1MantidWidgets_1_1Batch_1_1CellDelegate.html#ae647535d4fc478e897810946df38ccf0">initStyleOption</a> (QStyleOptionViewItem *option, const QModelIndex &amp;<a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp.html#a88e786823474a4114810b8da86f8916e">index</a>) const override</td></tr>
+<tr class="separator:ae647535d4fc478e897810946df38ccf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:ad8053bc65adc4aec8fbbf14a72724a22" id="r_ad8053bc65adc4aec8fbbf14a72724a22"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/de9/classMantidQt_1_1MantidWidgets_1_1Batch_1_1FilteredTreeModel.html">FilteredTreeModel</a> const  &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de5/classMantidQt_1_1MantidWidgets_1_1Batch_1_1CellDelegate.html#ad8053bc65adc4aec8fbbf14a72724a22">m_filteredModel</a></td></tr>
@@ -123,7 +129,7 @@ Private Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00020">20</a> of file <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html">CellDelegate.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00025">25</a> of file <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html">CellDelegate.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a78b88423216b92a1f24a6f9253915fa0" name="a78b88423216b92a1f24a6f9253915fa0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a78b88423216b92a1f24a6f9253915fa0">&#9670;&#160;</a></span>CellDelegate()</h2>
@@ -171,11 +177,51 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00015">15</a> of file <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html">CellDelegate.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00042">42</a> of file <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html">CellDelegate.cpp</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="ae647535d4fc478e897810946df38ccf0" name="ae647535d4fc478e897810946df38ccf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae647535d4fc478e897810946df38ccf0">&#9670;&#160;</a></span>initStyleOption()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MantidQt::MantidWidgets::Batch::CellDelegate::initStyleOption </td>
+          <td>(</td>
+          <td class="paramtype">QStyleOptionViewItem *&#160;</td>
+          <td class="paramname"><em>option</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QModelIndex &amp;&#160;</td>
+          <td class="paramname"><em>index</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00046">46</a> of file <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html">CellDelegate.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00029">MantidQt::MantidWidgets::Batch::adaptCellColoursForDarkMode()</a>, <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d5/d88/ColorTheme_8h_source.html#l00016">MantidQt::MantidWidgets::isDarkMode()</a>, and <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00035">m_view</a>.</p>
+
+</div>
+</div>
 <a id="a392bee528e1334241a0b4a20b8279e3d" name="a392bee528e1334241a0b4a20b8279e3d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a392bee528e1334241a0b4a20b8279e3d">&#9670;&#160;</a></span>paint()</h2>
 
@@ -216,9 +262,9 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00019">19</a> of file <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html">CellDelegate.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00052">52</a> of file <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html">CellDelegate.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/dff/StrictQModelIndices_8h_source.html#l00076">MantidQt::MantidWidgets::Batch::fromMainModel()</a>, <a class="el" href="../../d6/d8f/CellStandardItem_8cpp_source.html#l00084">MantidQt::MantidWidgets::Batch::getBorderColor()</a>, <a class="el" href="../../d6/d8f/CellStandardItem_8cpp_source.html#l00041">MantidQt::MantidWidgets::Batch::getBorderThickness()</a>, <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00028">m_filteredModel</a>, <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00029">m_mainModel</a>, <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00027">m_view</a>, and <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00117">MantidQt::MantidWidgets::Batch::modelItemFromIndex()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d88/ColorTheme_8h_source.html#l00017">MantidQt::MantidWidgets::defaultLineColour()</a>, <a class="el" href="../../d9/dff/StrictQModelIndices_8h_source.html#l00076">MantidQt::MantidWidgets::Batch::fromMainModel()</a>, <a class="el" href="../../d6/d8f/CellStandardItem_8cpp_source.html#l00084">MantidQt::MantidWidgets::Batch::getBorderColor()</a>, <a class="el" href="../../d6/d8f/CellStandardItem_8cpp_source.html#l00041">MantidQt::MantidWidgets::Batch::getBorderThickness()</a>, <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00036">m_filteredModel</a>, <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00037">m_mainModel</a>, <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00035">m_view</a>, and <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00117">MantidQt::MantidWidgets::Batch::modelItemFromIndex()</a>.</p>
 
 </div>
 </div>
@@ -243,9 +289,9 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00028">28</a> of file <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html">CellDelegate.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00036">36</a> of file <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html">CellDelegate.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00019">paint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00052">paint()</a>.</p>
 
 </div>
 </div>
@@ -269,9 +315,9 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00029">29</a> of file <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html">CellDelegate.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00037">37</a> of file <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html">CellDelegate.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00019">paint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00052">paint()</a>.</p>
 
 </div>
 </div>
@@ -295,9 +341,9 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00027">27</a> of file <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html">CellDelegate.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html#l00035">35</a> of file <a class="el" href="../../d3/d1a/CellDelegate_8h_source.html">CellDelegate.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00019">paint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00046">initStyleOption()</a>, and <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00052">paint()</a>.</p>
 
 </div>
 </div>

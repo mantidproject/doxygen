@@ -384,7 +384,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>    cell-&gt;setForeground(QBrush(Qt::red));</div>
 <div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d4/de8/classMantidQt_1_1MantidWidgets_1_1EditLocalParameterDialog.html#a58e35ab5bcdec5c974634d9195c66a5c">m_ties</a>[<a class="code hl_variable" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp.html#a88e786823474a4114810b8da86f8916e">index</a>].isEmpty()) {</div>
 <div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    text = <span class="stringliteral">&quot;tied&quot;</span>;</div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>    cell-&gt;setForeground(QBrush(Qt::blue));</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>    cell-&gt;setForeground(<a class="code hl_variable" href="../../d4/de8/classMantidQt_1_1MantidWidgets_1_1EditLocalParameterDialog.html#aca52f044d9d743a6fe298eda3941a78b">m_uiForm</a>.tableWidget-&gt;palette().link()); <span class="comment">// blue, lighter on a dark theme</span></div>
 <div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>  } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>    text = <span class="stringliteral">&quot;fitted&quot;</span>;</div>
 <div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>    cell-&gt;setForeground(QBrush(Qt::darkGreen));</div>

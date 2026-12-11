@@ -164,6 +164,9 @@ Enumerations</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:ab061bf9a030fa1414d4926de7aff7d5e" id="r_ab061bf9a030fa1414d4926de7aff7d5e"><td class="memItemLeft" align="right" valign="top">QModelIndex&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d2d/namespaceMantidQt_1_1MantidWidgets_1_1Batch.html#ab061bf9a030fa1414d4926de7aff7d5e">above</a> (QModelIndex const &amp;<a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp.html#a88e786823474a4114810b8da86f8916e">index</a>)</td></tr>
 <tr class="separator:ab061bf9a030fa1414d4926de7aff7d5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae0389c5d769a989fd00d9c7b39555518" id="r_ae0389c5d769a989fd00d9c7b39555518"><td class="memItemLeft" align="right" valign="top">EXPORT_OPT_MANTIDQT_COMMON void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d2d/namespaceMantidQt_1_1MantidWidgets_1_1Batch.html#ae0389c5d769a989fd00d9c7b39555518">adaptCellColoursForDarkMode</a> (QStyleOptionViewItem &amp;option, QColor const &amp;themeTextColour)</td></tr>
+<tr class="memdesc:ae0389c5d769a989fd00d9c7b39555518"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adjust the cell colours in a style option so they can be read on a dark theme.  <br /></td></tr>
+<tr class="separator:ae0389c5d769a989fd00d9c7b39555518"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1466ba73ea1377fe9bcaa9a7643d1fdb" id="r_a1466ba73ea1377fe9bcaa9a7643d1fdb"><td class="memTemplParams" colspan="2">template&lt;typename RowLocationConstIterator &gt; </td></tr>
 <tr class="memitem:a1466ba73ea1377fe9bcaa9a7643d1fdb"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../db/d2d/namespaceMantidQt_1_1MantidWidgets_1_1Batch.html#a1466ba73ea1377fe9bcaa9a7643d1fdb">allNodesDescendedFromParentOfFirstRoot</a> (RowLocationConstIterator sortedRegionBegin, RowLocationConstIterator sortedRegionEnd)</td></tr>
 <tr class="separator:a1466ba73ea1377fe9bcaa9a7643d1fdb"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -361,6 +364,53 @@ Functions</h2></td></tr>
 <p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/d44/JobTreeView_8cpp_source.html#l00446">MantidQt::MantidWidgets::Batch::JobTreeView::editAtRowAbove()</a>, and <a class="el" href="../../d8/d44/JobTreeView_8cpp_source.html#l00291">MantidQt::MantidWidgets::Batch::JobTreeView::siblingIfExistsElseParent()</a>.</p>
+
+</div>
+</div>
+<a id="ae0389c5d769a989fd00d9c7b39555518" name="ae0389c5d769a989fd00d9c7b39555518"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0389c5d769a989fd00d9c7b39555518">&#9670;&#160;</a></span>adaptCellColoursForDarkMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MantidQt::MantidWidgets::Batch::adaptCellColoursForDarkMode </td>
+          <td>(</td>
+          <td class="paramtype">QStyleOptionViewItem &amp;&#160;</td>
+          <td class="paramname"><em>option</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QColor const &amp;&#160;</td>
+          <td class="paramname"><em>themeTextColour</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adjust the cell colours in a style option so they can be read on a dark theme. </p>
+<p>Cells are given fixed colours (a white background and black text by default).</p>
+<p>On a dark theme:</p><ul>
+<li>the default white background is dropped, so the view's own background shows through.</li>
+<li>black (or unset) text on a cell with no background is replaced with the theme's text colour.</li>
+<li>light text on a light (for example pastel state) background is replaced with black. <dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">option</td><td>:: The style option to adjust </td></tr>
+    <tr><td class="paramname">themeTextColour</td><td>:: The text colour of the current theme </td></tr>
+  </table>
+  </dd>
+</dl>
+</li>
+</ul>
+
+<p class="definition">Definition at line <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00029">29</a> of file <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html">CellDelegate.cpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00046">MantidQt::MantidWidgets::Batch::CellDelegate::initStyleOption()</a>.</p>
 
 </div>
 </div>
@@ -660,7 +710,7 @@ template&lt;typename RowLocationConstIterator &gt; </div>
 
 <p class="reference">References <a class="el" href="../../df/d4a/AssertOrThrow_8h_source.html#l00015">assertOrThrow()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../da/d6f/classMantidQt_1_1MantidWidgets_1_1Batch_1_1JobTreeView.html#a1a84b98fe06858c1d6cd23a3e3ba924d">MantidQt::MantidWidgets::Batch::JobTreeView::indexesAreOnSameRow()</a>, <a class="el" href="../../d5/d5f/RowLocationAdapter_8cpp_source.html#l00034">MantidQt::MantidWidgets::Batch::RowLocationAdapter::indexIfExistsAt()</a>, <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00019">MantidQt::MantidWidgets::Batch::CellDelegate::paint()</a>, and <a class="el" href="../../df/dc0/FilteredTreeModel_8cpp_source.html#l00028">MantidQt::MantidWidgets::Batch::FilteredTreeModel::rowLocationAt()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../da/d6f/classMantidQt_1_1MantidWidgets_1_1Batch_1_1JobTreeView.html#a1a84b98fe06858c1d6cd23a3e3ba924d">MantidQt::MantidWidgets::Batch::JobTreeView::indexesAreOnSameRow()</a>, <a class="el" href="../../d5/d5f/RowLocationAdapter_8cpp_source.html#l00034">MantidQt::MantidWidgets::Batch::RowLocationAdapter::indexIfExistsAt()</a>, <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00052">MantidQt::MantidWidgets::Batch::CellDelegate::paint()</a>, and <a class="el" href="../../df/dc0/FilteredTreeModel_8cpp_source.html#l00028">MantidQt::MantidWidgets::Batch::FilteredTreeModel::rowLocationAt()</a>.</p>
 
 </div>
 </div>
@@ -706,7 +756,7 @@ template&lt;typename RowLocationConstIterator &gt; </div>
 
 <p class="reference">References <a class="el" href="../../d2/daa/CellStandardItem_8h_source.html#l00020">BorderColor</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d6/d8f/CellStandardItem_8cpp_source.html#l00021">extractCellPropertiesFromItem()</a>, and <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00019">MantidQt::MantidWidgets::Batch::CellDelegate::paint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d6/d8f/CellStandardItem_8cpp_source.html#l00021">extractCellPropertiesFromItem()</a>, and <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00052">MantidQt::MantidWidgets::Batch::CellDelegate::paint()</a>.</p>
 
 </div>
 </div>
@@ -730,7 +780,7 @@ template&lt;typename RowLocationConstIterator &gt; </div>
 
 <p class="reference">References <a class="el" href="../../d2/daa/CellStandardItem_8h_source.html#l00020">BorderThickness</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d6/d8f/CellStandardItem_8cpp_source.html#l00021">extractCellPropertiesFromItem()</a>, and <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00019">MantidQt::MantidWidgets::Batch::CellDelegate::paint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d6/d8f/CellStandardItem_8cpp_source.html#l00021">extractCellPropertiesFromItem()</a>, and <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00052">MantidQt::MantidWidgets::Batch::CellDelegate::paint()</a>.</p>
 
 </div>
 </div>
@@ -1096,7 +1146,7 @@ template&lt;typename RowLocationConstIterator &gt; </div>
 
 <p class="reference">References <a class="el" href="../../df/d4a/AssertOrThrow_8h_source.html#l00015">assertOrThrow()</a>, and <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00045">MantidQt::MantidWidgets::Batch::QtStandardItemTreeModelAdapter::appendChildRow()</a>, <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00103">MantidQt::MantidWidgets::Batch::QtStandardItemTreeModelAdapter::cellFromCellIndex()</a>, <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00053">MantidQt::MantidWidgets::Batch::QtStandardItemTreeModelAdapter::insertChildRow()</a>, <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00019">MantidQt::MantidWidgets::Batch::CellDelegate::paint()</a>, and <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00069">MantidQt::MantidWidgets::Batch::QtStandardItemTreeModelAdapter::setCellAtCellIndex()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00045">MantidQt::MantidWidgets::Batch::QtStandardItemTreeModelAdapter::appendChildRow()</a>, <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00103">MantidQt::MantidWidgets::Batch::QtStandardItemTreeModelAdapter::cellFromCellIndex()</a>, <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00053">MantidQt::MantidWidgets::Batch::QtStandardItemTreeModelAdapter::insertChildRow()</a>, <a class="el" href="../../d6/d54/CellDelegate_8cpp_source.html#l00052">MantidQt::MantidWidgets::Batch::CellDelegate::paint()</a>, and <a class="el" href="../../d1/d14/QtStandardItemTreeAdapter_8cpp_source.html#l00069">MantidQt::MantidWidgets::Batch::QtStandardItemTreeModelAdapter::setCellAtCellIndex()</a>.</p>
 
 </div>
 </div>
