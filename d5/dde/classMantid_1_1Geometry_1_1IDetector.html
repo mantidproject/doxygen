@@ -116,9 +116,9 @@ Inheritance diagram for Mantid::Geometry::IDetector:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a912eb672ee70147a25ad60f675657386" id="r_a912eb672ee70147a25ad60f675657386"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html">IDetector</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html#a912eb672ee70147a25ad60f675657386">cloneParameterized</a> (const <a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html">ParameterMap</a> *map) const =0</td></tr>
-<tr class="memdesc:a912eb672ee70147a25ad60f675657386"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a cloned instance with a parameter map applied.  <br /></td></tr>
-<tr class="separator:a912eb672ee70147a25ad60f675657386"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8210f7466d92f4e1537974810d45024" id="r_ad8210f7466d92f4e1537974810d45024"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html">IDetector</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html#ad8210f7466d92f4e1537974810d45024">cloneParameterized</a> (std::shared_ptr&lt; <a class="el" href="../../d3/dc2/structMantid_1_1Geometry_1_1BeamlineRef.html">BeamlineRef</a> const &gt; const &amp;beamline) const =0</td></tr>
+<tr class="memdesc:ad8210f7466d92f4e1537974810d45024"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a cloned instance with a parameter map applied.  <br /></td></tr>
+<tr class="separator:ad8210f7466d92f4e1537974810d45024"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a97d57222bbbaacf0c14a493263d9a294" id="r_a97d57222bbbaacf0c14a493263d9a294"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html#a97d57222bbbaacf0c14a493263d9a294">getDistance</a> (const <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html">IComponent</a> &amp;comp) const override=0</td></tr>
 <tr class="memdesc:a97d57222bbbaacf0c14a493263d9a294"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the distance of this detector object from another <a class="el" href="../../d7/dca/classMantid_1_1Geometry_1_1Component.html" title="Component is a wrapper for a Component which can modify some of its parameters, e....">Component</a>.  <br /></td></tr>
 <tr class="separator:a97d57222bbbaacf0c14a493263d9a294"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -333,7 +333,7 @@ Additional Inherited Members</h2></td></tr>
 <dl class="section author"><dt>Author</dt><dd>Russell Taylor, Tessella Support Services plc </dd></dl>
 <dl class="section date"><dt>Date</dt><dd>08/04/2008 </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00040">40</a> of file <a class="el" href="../../d5/d64/IDetector_8h_source.html">IDetector.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00038">38</a> of file <a class="el" href="../../d5/d64/IDetector_8h_source.html">IDetector.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ae1cdbf3b01066c8334d9f37ec3bc75d3" name="ae1cdbf3b01066c8334d9f37ec3bc75d3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae1cdbf3b01066c8334d9f37ec3bc75d3">&#9670;&#160;</a></span>IDetector()</h2>
@@ -361,13 +361,13 @@ Additional Inherited Members</h2></td></tr>
 <p>(Empty) Constructor. </p>
 <p>prevent Warning C4436 and many failing unit tests on MSVC 2015. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00091">91</a> of file <a class="el" href="../../d5/d64/IDetector_8h_source.html">IDetector.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00089">89</a> of file <a class="el" href="../../d5/d64/IDetector_8h_source.html">IDetector.h</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a912eb672ee70147a25ad60f675657386" name="a912eb672ee70147a25ad60f675657386"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a912eb672ee70147a25ad60f675657386">&#9670;&#160;</a></span>cloneParameterized()</h2>
+<a id="ad8210f7466d92f4e1537974810d45024" name="ad8210f7466d92f4e1537974810d45024"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8210f7466d92f4e1537974810d45024">&#9670;&#160;</a></span>cloneParameterized()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -378,8 +378,8 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">virtual <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html">IDetector</a> * Mantid::Geometry::IDetector::cloneParameterized </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html">ParameterMap</a> *&#160;</td>
-          <td class="paramname"><em>map</em></td><td>)</td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="../../d3/dc2/structMantid_1_1Geometry_1_1BeamlineRef.html">BeamlineRef</a> const &gt; const &amp;&#160;</td>
+          <td class="paramname"><em>beamline</em></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
@@ -392,7 +392,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Create a cloned instance with a parameter map applied. </p>
 
-<p>Implemented in <a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html#a05d5dde446581ddddb29b89e1293f4a3">Mantid::Geometry::DetectorGroup</a>, <a class="el" href="../../d3/d38/classMantid_1_1Geometry_1_1Detector.html#ae8fd850c6d011d1d7dae072c212a3d37">Mantid::Geometry::Detector</a>, and <a class="el" href="../../d9/dbd/classMantid_1_1Geometry_1_1GridDetectorPixel.html#aed92b9450d0e613865fc5397ecb23778">Mantid::Geometry::GridDetectorPixel</a>.</p>
+<p>Implemented in <a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html#a15f165e2bad621c95b6e00ff367fb53e">Mantid::Geometry::DetectorGroup</a>, <a class="el" href="../../d3/d38/classMantid_1_1Geometry_1_1Detector.html#a658189d6c9e318415a6d55b9351d99dc">Mantid::Geometry::Detector</a>, and <a class="el" href="../../d9/dbd/classMantid_1_1Geometry_1_1GridDetectorPixel.html#a3189cd889061e5d410aeafc1704b8290">Mantid::Geometry::GridDetectorPixel</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d1/da6/ParComponentFactory_8cpp_source.html#l00029">Mantid::Geometry::ParComponentFactory::createDetector()</a>.</p>
 
@@ -464,7 +464,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implemented in <a class="el" href="../../d3/d38/classMantid_1_1Geometry_1_1Detector.html#acc0b7c43b938dedcfe0c7d449871f2da">Mantid::Geometry::Detector</a>, and <a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html#a2ca8c7b0edbf89cc45d5af4e6ca84b62">Mantid::Geometry::DetectorGroup</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d1/dd2/ConvertSpectrumAxis_8cpp_source.html#l00187">Mantid::Algorithms::ConvertSpectrumAxis::getEfixed()</a>, <a class="el" href="../../da/d94/API_2src_2WorkspaceNearestNeighbourInfo_8cpp_source.html#l00044">Mantid::API::WorkspaceNearestNeighbourInfo::getNeighbours()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00900">Mantid::Geometry::Instrument::markAsDetector()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00922">Mantid::Geometry::Instrument::markAsDetectorIncomplete()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00964">Mantid::Geometry::Instrument::markAsMonitor()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00988">Mantid::Geometry::Instrument::markAsMonitorIncomplete()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">Mantid::Geometry::InstrumentVisitor::registerDetector()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01004">Mantid::Geometry::Instrument::removeDetector()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d1/dd2/ConvertSpectrumAxis_8cpp_source.html#l00187">Mantid::Algorithms::ConvertSpectrumAxis::getEfixed()</a>, <a class="el" href="../../da/d94/API_2src_2WorkspaceNearestNeighbourInfo_8cpp_source.html#l00044">Mantid::API::WorkspaceNearestNeighbourInfo::getNeighbours()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00889">Mantid::Geometry::Instrument::markAsDetector()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00911">Mantid::Geometry::Instrument::markAsDetectorIncomplete()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00953">Mantid::Geometry::Instrument::markAsMonitor()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00977">Mantid::Geometry::Instrument::markAsMonitorIncomplete()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00333">Mantid::Geometry::InstrumentVisitor::registerDetector()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00993">Mantid::Geometry::Instrument::removeDetector()</a>.</p>
 
 </div>
 </div>

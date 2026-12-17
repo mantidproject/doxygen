@@ -170,8 +170,8 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:ab12dda3726909ea426fb42c009174df0" id="r_ab12dda3726909ea426fb42c009174df0"><td class="memItemLeft" align="right" valign="top">static std::pair&lt; std::unique_ptr&lt; <a class="el" href="../../d8/d76/classMantid_1_1Geometry_1_1ComponentInfo.html">ComponentInfo</a> &gt;, std::unique_ptr&lt; <a class="el" href="../../de/d2f/classMantid_1_1Geometry_1_1DetectorInfo.html">DetectorInfo</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#ab12dda3726909ea426fb42c009174df0">makeWrappers</a> (const <a class="el" href="../../da/d03/classMantid_1_1Geometry_1_1Instrument.html">Instrument</a> &amp;instrument, <a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html">ParameterMap</a> *pmap=nullptr)</td></tr>
-<tr class="separator:ab12dda3726909ea426fb42c009174df0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa06f18126a2ea28fd90f77ba32cfec6" id="r_afa06f18126a2ea28fd90f77ba32cfec6"><td class="memItemLeft" align="right" valign="top">static std::pair&lt; std::unique_ptr&lt; <a class="el" href="../../d8/d76/classMantid_1_1Geometry_1_1ComponentInfo.html">ComponentInfo</a> &gt;, std::unique_ptr&lt; <a class="el" href="../../de/d2f/classMantid_1_1Geometry_1_1DetectorInfo.html">DetectorInfo</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#afa06f18126a2ea28fd90f77ba32cfec6">makeWrappers</a> (const <a class="el" href="../../da/d03/classMantid_1_1Geometry_1_1Instrument.html">Instrument</a> &amp;instrument)</td></tr>
+<tr class="separator:afa06f18126a2ea28fd90f77ba32cfec6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -179,7 +179,7 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:a3cf087f2bcfb5ee6d2d23e8134b83f9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extract the common aspects relevant to all component types.  <br /></td></tr>
 <tr class="separator:a3cf087f2bcfb5ee6d2d23e8134b83f9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae54ebce654a289395abebff9f8802128" id="r_ae54ebce654a289395abebff9f8802128"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="../../d8/d24/classMantid_1_1Geometry_1_1ParameterInfo.html">ParameterInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#ae54ebce654a289395abebff9f8802128">makeParameterInfo</a> () const</td></tr>
-<tr class="memdesc:ae54ebce654a289395abebff9f8802128"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rekey the <a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html" title="Parameter map iterator typedef.">ParameterMap</a>'s parameters from legacy component pointers to component indices.  <br /></td></tr>
+<tr class="memdesc:ae54ebce654a289395abebff9f8802128"><td class="mdescLeft">&#160;</td><td class="mdescRight">A parameter store for the walked instrument.  <br /></td></tr>
 <tr class="separator:ae54ebce654a289395abebff9f8802128"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d12a373b57fa856eb5975713ecf2274" id="r_a4d12a373b57fa856eb5975713ecf2274"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#a4d12a373b57fa856eb5975713ecf2274">markAsSourceOrSample</a> (<a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html">Mantid::Geometry::IComponent</a> *componentId, const size_t componentIndex)</td></tr>
 <tr class="separator:a4d12a373b57fa856eb5975713ecf2274"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -237,9 +237,6 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:aa7dc396a9f1bdd9e8ac6d2ef3503ef83" id="r_aa7dc396a9f1bdd9e8ac6d2ef3503ef83"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; std::map&lt; size_t, Beamline::PixelGridComponent &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#aa7dc396a9f1bdd9e8ac6d2ef3503ef83">m_pixelGridComponents</a></td></tr>
 <tr class="memdesc:aa7dc396a9f1bdd9e8ac6d2ef3503ef83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rectangular/Grid bank pixel-grid metadata.  <br /></td></tr>
 <tr class="separator:aa7dc396a9f1bdd9e8ac6d2ef3503ef83"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1cf3b0d290a7725c0750beefe12dbf47" id="r_a1cf3b0d290a7725c0750beefe12dbf47"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html">Mantid::Geometry::ParameterMap</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#a1cf3b0d290a7725c0750beefe12dbf47">m_pmap</a></td></tr>
-<tr class="memdesc:a1cf3b0d290a7725c0750beefe12dbf47"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d9/dc5/classMantid_1_1Geometry_1_1Parameter.html" title="Base class for parameters of an instrument.">Parameter</a> map to purge.  <br /></td></tr>
-<tr class="separator:a1cf3b0d290a7725c0750beefe12dbf47"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a473dbe009695a59fbeec6bf875959c28" id="r_a473dbe009695a59fbeec6bf875959c28"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; std::vector&lt; Eigen::Vector3d &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#a473dbe009695a59fbeec6bf875959c28">m_positions</a></td></tr>
 <tr class="memdesc:a473dbe009695a59fbeec6bf875959c28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Positions for non-detectors.  <br /></td></tr>
 <tr class="separator:a473dbe009695a59fbeec6bf875959c28"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -275,7 +272,7 @@ Private Attributes</h2></td></tr>
 <div class="textblock"><p><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html" title="InstrumentVisitor : Visitor for components with access to Info wrapping features.">InstrumentVisitor</a> : Visitor for components with access to Info wrapping features. </p>
 <p>This visitor ensures only minimal changes are required to any of the IComponent/Instrument1.0 hierachy in order to fully process it. It also eliminates the need for any dynamic casting. Note that <a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html" title="InstrumentVisitor : Visitor for components with access to Info wrapping features.">InstrumentVisitor</a> provides accessors for the client to extract visited information. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00050">50</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00049">49</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a1f8ed9950dbd707559e4a0b8df7d8c54" name="a1f8ed9950dbd707559e4a0b8df7d8c54"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1f8ed9950dbd707559e4a0b8df7d8c54">&#9670;&#160;</a></span>InstrumentVisitor()</h2>
@@ -301,9 +298,9 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00108">108</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00094">94</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d6/d16/ParameterMap_8cpp_source.html#l00799">Mantid::Geometry::ParameterMap::get()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#aac4f23e5befd7444c6d54b2e0d64c9a2">Mantid::Geometry::IComponent::getComponentID()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00056">m_assemblySortedDetectorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00092">m_instrument</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00053">m_orderedDetectorIds</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00095">m_pmap</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00101">m_sampleId</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00098">m_sourceId</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#aac4f23e5befd7444c6d54b2e0d64c9a2">Mantid::Geometry::IComponent::getComponentID()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00055">m_assemblySortedDetectorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00091">m_instrument</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00052">m_orderedDetectorIds</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00097">m_sampleId</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00094">m_sourceId</a>.</p>
 
 </div>
 </div>
@@ -334,11 +331,11 @@ Private Attributes</h2></td></tr>
 
 <p>Extract the common aspects relevant to all component types. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">162</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">137</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#aac4f23e5befd7444c6d54b2e0d64c9a2">Mantid::Geometry::IComponent::getComponentID()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#afbed8261ade45e5adb24a7519c47c986">Mantid::Geometry::IComponent::getName()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a1df890cced40267900a821b0836a75e6">Mantid::Geometry::IComponent::getPos()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a575cdf2cce053f27ab53673e05a39cdc">Mantid::Geometry::IComponent::getRotation()</a>, <a class="el" href="../../df/d56/IComponent_8h_source.html#l00126">Mantid::Geometry::IComponent::getScaleFactor()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a48f1451daf9f607e13e04978da5af9d8">Mantid::Geometry::IComponent::getSideBySideViewPos()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00122">m_names</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00110">m_nullShape</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00095">m_pmap</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00077">m_positions</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00083">m_rotations</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00116">m_scaleFactors</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00113">m_shapes</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00344">markAsSourceOrSample()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00180">recordIndex()</a>, <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00044">Mantid::Kernel::toQuaterniond()</a>, <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00041">Mantid::Kernel::toVector2d()</a>, and <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00038">Mantid::Kernel::toVector3d()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#aac4f23e5befd7444c6d54b2e0d64c9a2">Mantid::Geometry::IComponent::getComponentID()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#afbed8261ade45e5adb24a7519c47c986">Mantid::Geometry::IComponent::getName()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a1df890cced40267900a821b0836a75e6">Mantid::Geometry::IComponent::getPos()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a575cdf2cce053f27ab53673e05a39cdc">Mantid::Geometry::IComponent::getRotation()</a>, <a class="el" href="../../df/d56/IComponent_8h_source.html#l00126">Mantid::Geometry::IComponent::getScaleFactor()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a48f1451daf9f607e13e04978da5af9d8">Mantid::Geometry::IComponent::getSideBySideViewPos()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00118">m_names</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00106">m_nullShape</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00076">m_positions</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00082">m_rotations</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00112">m_scaleFactors</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00109">m_shapes</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00318">markAsSourceOrSample()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00154">recordIndex()</a>, <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00044">Mantid::Kernel::toQuaterniond()</a>, <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00041">Mantid::Kernel::toVector2d()</a>, and <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00038">Mantid::Kernel::toVector3d()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerInfiniteComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerInfiniteComponent()</a>.</p>
 
 </div>
 </div>
@@ -357,11 +354,11 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">410</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">383</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00059">m_assemblySortedComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00056">m_assemblySortedDetectorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00065">m_children</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00071">m_componentRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00119">m_componentType</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00068">m_detectorRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00122">m_names</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00062">m_parentComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00128">m_pixelGridComponents</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00077">m_positions</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00083">m_rotations</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00107">m_sampleIndex</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00116">m_scaleFactors</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00125">m_sideBySideViewPositions</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00104">m_sourceIndex</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00131">m_structuredGridComponents</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00058">m_assemblySortedComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00055">m_assemblySortedDetectorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00064">m_children</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00070">m_componentRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00115">m_componentType</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00067">m_detectorRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00118">m_names</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00061">m_parentComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00124">m_pixelGridComponents</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00076">m_positions</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00082">m_rotations</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00103">m_sampleIndex</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00112">m_scaleFactors</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00121">m_sideBySideViewPositions</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00100">m_sourceIndex</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00127">m_structuredGridComponents</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">makeWrappers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">makeWrappers()</a>.</p>
 
 </div>
 </div>
@@ -380,11 +377,11 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00422">422</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00395">395</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00053">m_orderedDetectorIds</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00052">m_orderedDetectorIds</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">makeWrappers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">makeWrappers()</a>.</p>
 
 </div>
 </div>
@@ -403,11 +400,11 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00406">406</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00379">379</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00074">m_detectorIdToIndexMap</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00073">m_detectorIdToIndexMap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">makeWrappers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">makeWrappers()</a>.</p>
 
 </div>
 </div>
@@ -426,11 +423,11 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00417">417</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00390">390</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00080">m_detectorPositions</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00086">m_detectorRotations</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00089">m_monitorIndices</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00079">m_detectorPositions</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00085">m_detectorRotations</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00088">m_monitorIndices</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">makeWrappers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">makeWrappers()</a>.</p>
 
 </div>
 </div>
@@ -449,9 +446,9 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00404">404</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00377">377</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00402">size()</a>.</p>
+<p class="reference">References <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00375">size()</a>.</p>
 
 </div>
 </div>
@@ -478,13 +475,14 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Rekey the <a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html" title="Parameter map iterator typedef.">ParameterMap</a>'s parameters from legacy component pointers to component indices. </p>
+<p>A parameter store for the walked instrument. </p>
+<p>A parameter store for the walked instrument: a copy of a parametrized instrument's, else an empty one. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00425">425</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00398">398</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00092">m_instrument</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00095">m_pmap</a>, and <a class="el" href="../../d6/d16/ParameterMap_8cpp_source.html#l00153">Mantid::Geometry::ParameterMap::rekey()</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00091">m_instrument</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">makeWrappers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">makeWrappers()</a>.</p>
 
 </div>
 </div>
@@ -505,16 +503,16 @@ Private Attributes</h2></td></tr>
 
 <p>Make the wrappers from the data collected by <a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#a4fc950d2b68c54aa632f02d1558ffca4">walkInstrument()</a>, which must be called first. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">430</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">407</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../db/d9d/WarningSuppressions_8h_source.html#l00121">ALLOW_DEPRECATED</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00422">detectorIds()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00406">detectorIdToIndexMap()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00417">detectorInfo()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00092">m_instrument</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00113">m_shapes</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00425">makeParameterInfo()</a>.</p>
+<p class="reference">References <a class="el" href="../../db/d9d/WarningSuppressions_8h_source.html#l00121">ALLOW_DEPRECATED</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00395">detectorIds()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00379">detectorIdToIndexMap()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00390">detectorInfo()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00091">m_instrument</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00109">m_shapes</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00398">makeParameterInfo()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d6/d16/ParameterMap_8cpp_source.html#l01166">Mantid::Geometry::ParameterMap::buildInstrumentMetadata()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01622">Mantid::Geometry::Instrument::cachedBeamline()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00447">makeWrappers()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01604">Mantid::Geometry::Instrument::parseTreeAndCacheBeamline()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d6/d16/ParameterMap_8cpp_source.html#l01157">Mantid::Geometry::ParameterMap::buildInstrumentMetadata()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01584">Mantid::Geometry::Instrument::cachedBeamline()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00424">makeWrappers()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01566">Mantid::Geometry::Instrument::parseTreeAndCacheBeamline()</a>.</p>
 
 </div>
 </div>
-<a id="ab12dda3726909ea426fb42c009174df0" name="ab12dda3726909ea426fb42c009174df0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab12dda3726909ea426fb42c009174df0">&#9670;&#160;</a></span>makeWrappers() <span class="overload">[2/2]</span></h2>
+<a id="afa06f18126a2ea28fd90f77ba32cfec6" name="afa06f18126a2ea28fd90f77ba32cfec6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa06f18126a2ea28fd90f77ba32cfec6">&#9670;&#160;</a></span>makeWrappers() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -526,18 +524,8 @@ Private Attributes</h2></td></tr>
           <td class="memname">std::pair&lt; std::unique_ptr&lt; <a class="el" href="../../d8/d76/classMantid_1_1Geometry_1_1ComponentInfo.html">ComponentInfo</a> &gt;, std::unique_ptr&lt; <a class="el" href="../../de/d2f/classMantid_1_1Geometry_1_1DetectorInfo.html">DetectorInfo</a> &gt; &gt; Mantid::Geometry::InstrumentVisitor::makeWrappers </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="../../da/d03/classMantid_1_1Geometry_1_1Instrument.html">Instrument</a> &amp;&#160;</td>
-          <td class="paramname"><em>instrument</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramname"><em>instrument</em></td><td>)</td>
           <td></td>
-          <td class="paramtype"><a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html">ParameterMap</a> *&#160;</td>
-          <td class="paramname"><em>pmap</em> = <code>nullptr</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
         </tr>
       </table>
   </td>
@@ -547,9 +535,9 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00447">447</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00424">424</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00347">Mantid::Geometry::Instrument::baseInstrument()</a>, <a class="el" href="../../d1/da6/ParComponentFactory_8cpp_source.html#l00043">Mantid::Geometry::ParComponentFactory::createInstrument()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00360">Mantid::Geometry::Instrument::getParameterMap()</a>, <a class="el" href="../../dd/dfd/Geometry_2src_2Instrument_2Component_8cpp_source.html#l00075">Mantid::Geometry::Component::isParametrized()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01638">Mantid::Geometry::Instrument::makeBeamline()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">makeWrappers()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00153">walkInstrument()</a>.</p>
+<p class="reference">References <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l00343">Mantid::Geometry::Instrument::baseInstrument()</a>, <a class="el" href="../../dd/dfd/Geometry_2src_2Instrument_2Component_8cpp_source.html#l00315">Mantid::Geometry::Component::beamline()</a>, <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00029">Mantid::Geometry::BeamlineRef::componentInfo</a>, <a class="el" href="../../dd/dfd/Geometry_2src_2Instrument_2Component_8cpp_source.html#l00087">Mantid::Geometry::Component::isParametrized()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">makeWrappers()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00135">walkInstrument()</a>.</p>
 
 </div>
 </div>
@@ -587,11 +575,11 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00344">344</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00318">318</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00101">m_sampleId</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00107">m_sampleIndex</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00098">m_sourceId</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00104">m_sourceIndex</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00097">m_sampleId</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00103">m_sampleIndex</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00094">m_sourceId</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00100">m_sourceIndex</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">registerDetector()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00333">registerDetector()</a>.</p>
 
 </div>
 </div>
@@ -631,11 +619,11 @@ Private Attributes</h2></td></tr>
 
 <p>Stores the component index in an unparametrized component, so only the walk of a finished base tree sets it. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00180">180</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00154">154</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00095">m_pmap</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00091">m_instrument</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">registerDetector()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00333">registerDetector()</a>.</p>
 
 </div>
 </div>
@@ -665,11 +653,11 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#a7fd865236b80dfd5e40242dd44243747">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">189</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">163</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#a4cb97da413b406f97b4a19baa11d4fef">Mantid::Geometry::ICompAssembly::getChildren()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00059">m_assemblySortedComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00056">m_assemblySortedDetectorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00065">m_children</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00071">m_componentRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00119">m_componentType</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00068">m_detectorRanges</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00062">m_parentComponentIndices</a>.</p>
+<p class="reference">References <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, <a class="el" href="../../d7/d36/classMantid_1_1Geometry_1_1ICompAssembly.html#a4cb97da413b406f97b4a19baa11d4fef">Mantid::Geometry::ICompAssembly::getChildren()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00058">m_assemblySortedComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00055">m_assemblySortedDetectorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00064">m_children</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00070">m_componentRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00115">m_componentType</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00067">m_detectorRanges</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00061">m_parentComponentIndices</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00302">registerGridBank()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00334">registerObjComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00289">registerRectangularBank()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00326">registerStructuredBank()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00276">registerGridBank()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00308">registerObjComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00263">registerRectangularBank()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00300">registerStructuredBank()</a>.</p>
 
 </div>
 </div>
@@ -708,9 +696,9 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#a6ebce60dc0e93cf35324abcd252364bd">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">359</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00333">333</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../dd/d65/LoadNexusProcessed_8cpp_source.html#l00079">detectorIndex</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#aac4f23e5befd7444c6d54b2e0d64c9a2">Mantid::Geometry::IComponent::getComponentID()</a>, <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html#a98c14db658ac2d5cc163147124199814">Mantid::Geometry::IDetector::getID()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#afbed8261ade45e5adb24a7519c47c986">Mantid::Geometry::IComponent::getName()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a1df890cced40267900a821b0836a75e6">Mantid::Geometry::IComponent::getPos()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a575cdf2cce053f27ab53673e05a39cdc">Mantid::Geometry::IComponent::getRotation()</a>, <a class="el" href="../../df/d56/IComponent_8h_source.html#l00126">Mantid::Geometry::IComponent::getScaleFactor()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a48f1451daf9f607e13e04978da5af9d8">Mantid::Geometry::IComponent::getSideBySideViewPos()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00056">m_assemblySortedDetectorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00074">m_detectorIdToIndexMap</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00092">m_instrument</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00089">m_monitorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00095">m_pmap</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00344">markAsSourceOrSample()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00180">recordIndex()</a>, <a class="el" href="../../df/db2/classMantid_1_1Geometry_1_1IObjComponent.html#a28d8012bb2db57418115c8f11b3bc739">Mantid::Geometry::IObjComponent::shape()</a>, <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00044">Mantid::Kernel::toQuaterniond()</a>, <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00041">Mantid::Kernel::toVector2d()</a>, and <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00038">Mantid::Kernel::toVector3d()</a>.</p>
+<p class="reference">References <a class="el" href="../../dd/d65/LoadNexusProcessed_8cpp_source.html#l00079">detectorIndex</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#aac4f23e5befd7444c6d54b2e0d64c9a2">Mantid::Geometry::IComponent::getComponentID()</a>, <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html#a98c14db658ac2d5cc163147124199814">Mantid::Geometry::IDetector::getID()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#afbed8261ade45e5adb24a7519c47c986">Mantid::Geometry::IComponent::getName()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a1df890cced40267900a821b0836a75e6">Mantid::Geometry::IComponent::getPos()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a575cdf2cce053f27ab53673e05a39cdc">Mantid::Geometry::IComponent::getRotation()</a>, <a class="el" href="../../df/d56/IComponent_8h_source.html#l00126">Mantid::Geometry::IComponent::getScaleFactor()</a>, <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a48f1451daf9f607e13e04978da5af9d8">Mantid::Geometry::IComponent::getSideBySideViewPos()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00055">m_assemblySortedDetectorIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00073">m_detectorIdToIndexMap</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00091">m_instrument</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00088">m_monitorIndices</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00318">markAsSourceOrSample()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00154">recordIndex()</a>, <a class="el" href="../../df/db2/classMantid_1_1Geometry_1_1IObjComponent.html#a28d8012bb2db57418115c8f11b3bc739">Mantid::Geometry::IObjComponent::shape()</a>, <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00044">Mantid::Kernel::toQuaterniond()</a>, <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00041">Mantid::Kernel::toVector2d()</a>, and <a class="el" href="../../d6/d0e/EigenConversionHelpers_8h_source.html#l00038">Mantid::Kernel::toVector3d()</a>.</p>
 
 </div>
 </div>
@@ -749,11 +737,11 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#aef6762e4ef57197b50ce5e61708c1bba">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">226</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">200</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00059">m_assemblySortedComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00065">m_children</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00071">m_componentRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00119">m_componentType</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00068">m_detectorRanges</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00062">m_parentComponentIndices</a>.</p>
+<p class="reference">References <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00058">m_assemblySortedComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00064">m_children</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00070">m_componentRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00115">m_componentType</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00067">m_detectorRanges</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00061">m_parentComponentIndices</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00278">registerGenericObjComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerGenericObjComponent()</a>.</p>
 
 </div>
 </div>
@@ -792,9 +780,9 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#a802b285201bd834038242774a2ad6ef8">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00278">278</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">252</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerGenericComponent()</a>, and <a class="el" href="../../df/db2/classMantid_1_1Geometry_1_1IObjComponent.html#a28d8012bb2db57418115c8f11b3bc739">Mantid::Geometry::IObjComponent::shape()</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">registerGenericComponent()</a>, and <a class="el" href="../../df/db2/classMantid_1_1Geometry_1_1IObjComponent.html#a28d8012bb2db57418115c8f11b3bc739">Mantid::Geometry::IObjComponent::shape()</a>.</p>
 
 </div>
 </div>
@@ -833,9 +821,9 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#aa156ad67c2d6915ef9db7fbddff24569">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00302">302</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00276">276</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00053">m_orderedDetectorIds</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00052">m_orderedDetectorIds</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>.</p>
 
 </div>
 </div>
@@ -874,11 +862,11 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#a069c3646e6f5866a35f92aad20d40922">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">252</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">226</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00059">m_assemblySortedComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00065">m_children</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00071">m_componentRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00119">m_componentType</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00068">m_detectorRanges</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00062">m_parentComponentIndices</a>.</p>
+<p class="reference">References <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00058">m_assemblySortedComponentIndices</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00064">m_children</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00070">m_componentRanges</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00115">m_componentType</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00067">m_detectorRanges</a>, and <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00061">m_parentComponentIndices</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00315">registerInfiniteObjComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00289">registerInfiniteObjComponent()</a>.</p>
 
 </div>
 </div>
@@ -917,9 +905,9 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#aae1e06fe3e3321cf4481c391400f24c1">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00315">315</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00289">289</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerInfiniteComponent()</a>, and <a class="el" href="../../df/db2/classMantid_1_1Geometry_1_1IObjComponent.html#a28d8012bb2db57418115c8f11b3bc739">Mantid::Geometry::IObjComponent::shape()</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerInfiniteComponent()</a>, and <a class="el" href="../../df/db2/classMantid_1_1Geometry_1_1IObjComponent.html#a28d8012bb2db57418115c8f11b3bc739">Mantid::Geometry::IObjComponent::shape()</a>.</p>
 
 </div>
 </div>
@@ -949,9 +937,9 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#a6d230187237283350a79a4014d2a43a2">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00334">334</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00308">308</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00053">m_orderedDetectorIds</a>, <a class="el" href="../../dc/d98/TrustRegionMinimizer_8cpp_source.html#l00493">obj</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00052">m_orderedDetectorIds</a>, <a class="el" href="../../dc/d98/TrustRegionMinimizer_8cpp_source.html#l00493">obj</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>.</p>
 
 </div>
 </div>
@@ -990,9 +978,9 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#a48861739a22214b9295eebb75a50fb75">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00289">289</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00263">263</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00053">m_orderedDetectorIds</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00052">m_orderedDetectorIds</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>.</p>
 
 </div>
 </div>
@@ -1031,9 +1019,9 @@ Private Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d7/d26/classMantid_1_1Geometry_1_1ComponentVisitor.html#a0ff91eadf3f823e1f592b9967c9b236d">Mantid::Geometry::ComponentVisitor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00326">326</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00300">300</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00053">m_orderedDetectorIds</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/d0a/Kernel_2src_2DeltaEMode_8cpp_source.html#l00019">index</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00052">m_orderedDetectorIds</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>.</p>
 
 </div>
 </div>
@@ -1055,11 +1043,11 @@ Private Attributes</h2></td></tr>
 <p><a class="el" href="../../da/de2/classMantid_1_1Geometry_1_1InstrumentVisitor.html#a2ce8019b844fa279806b84f8ca7f030e" title="InstrumentVisitor::size.">InstrumentVisitor::size</a>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The total size of the components visited. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00402">402</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00375">375</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00122">m_names</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00118">m_names</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00404">isEmpty()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00377">isEmpty()</a>.</p>
 
 </div>
 </div>
@@ -1078,11 +1066,11 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00153">153</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00135">135</a> of file <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html">InstrumentVisitor.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d9/d32/ParameterMap_8h_source.html#l00052">Mantid::Geometry::ParameterMap::empty()</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00092">m_instrument</a>, <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00095">m_pmap</a>, and <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a0fe37346fb9f98e2311cb4706cd08208">Mantid::Geometry::IComponent::registerContents()</a>.</p>
+<p class="reference">References <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00091">m_instrument</a>, and <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html#a0fe37346fb9f98e2311cb4706cd08208">Mantid::Geometry::IComponent::registerContents()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d6/d16/ParameterMap_8cpp_source.html#l01166">Mantid::Geometry::ParameterMap::buildInstrumentMetadata()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00447">makeWrappers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d6/d16/ParameterMap_8cpp_source.html#l01157">Mantid::Geometry::ParameterMap::buildInstrumentMetadata()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00424">makeWrappers()</a>.</p>
 
 </div>
 </div>
@@ -1109,9 +1097,9 @@ Private Attributes</h2></td></tr>
 
 <p><a class="el" href="../../d7/dca/classMantid_1_1Geometry_1_1Component.html" title="Component is a wrapper for a Component which can modify some of its parameters, e....">Component</a> indexes sorted by assembly. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00059">59</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00058">58</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerInfiniteComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerInfiniteComponent()</a>.</p>
 
 </div>
 </div>
@@ -1137,9 +1125,9 @@ Private Attributes</h2></td></tr>
 
 <p><a class="el" href="../../d3/d38/classMantid_1_1Geometry_1_1Detector.html" title="This class represents a detector - i.e.">Detector</a> indexes sorted by assembly. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00056">56</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00055">55</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00108">InstrumentVisitor()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">registerDetector()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00094">InstrumentVisitor()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00333">registerDetector()</a>.</p>
 
 </div>
 </div>
@@ -1165,9 +1153,9 @@ Private Attributes</h2></td></tr>
 
 <p>Stores instrument tree structure by storing children of all Components. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00065">65</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00064">64</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerInfiniteComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerInfiniteComponent()</a>.</p>
 
 </div>
 </div>
@@ -1193,9 +1181,9 @@ Private Attributes</h2></td></tr>
 
 <p><a class="el" href="../../d7/dca/classMantid_1_1Geometry_1_1Component.html" title="Component is a wrapper for a Component which can modify some of its parameters, e....">Component</a> ranges. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00071">71</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00070">70</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerInfiniteComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerInfiniteComponent()</a>.</p>
 
 </div>
 </div>
@@ -1221,9 +1209,9 @@ Private Attributes</h2></td></tr>
 
 <p>Structured bank flag. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00119">119</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00115">115</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerInfiniteComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerInfiniteComponent()</a>.</p>
 
 </div>
 </div>
@@ -1249,9 +1237,9 @@ Private Attributes</h2></td></tr>
 
 <p><a class="el" href="../../d3/d38/classMantid_1_1Geometry_1_1Detector.html" title="This class represents a detector - i.e.">Detector</a> ID -&gt; index mappings. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00074">74</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00073">73</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00406">detectorIdToIndexMap()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">registerDetector()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00379">detectorIdToIndexMap()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00333">registerDetector()</a>.</p>
 
 </div>
 </div>
@@ -1277,9 +1265,9 @@ Private Attributes</h2></td></tr>
 
 <p>Positions for detectors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00080">80</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00079">79</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00417">detectorInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00390">detectorInfo()</a>.</p>
 
 </div>
 </div>
@@ -1305,9 +1293,9 @@ Private Attributes</h2></td></tr>
 
 <p>Only Assemblies and other NON-detectors yield detector ranges. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00068">68</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00067">67</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerInfiniteComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerInfiniteComponent()</a>.</p>
 
 </div>
 </div>
@@ -1333,9 +1321,9 @@ Private Attributes</h2></td></tr>
 
 <p>Rotations for detectors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00086">86</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00085">85</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00417">detectorInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00390">detectorInfo()</a>.</p>
 
 </div>
 </div>
@@ -1361,9 +1349,9 @@ Private Attributes</h2></td></tr>
 
 <p><a class="el" href="../../da/d03/classMantid_1_1Geometry_1_1Instrument.html" title="Base Instrument Class.">Instrument</a> to build around. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00092">92</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00091">91</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00108">InstrumentVisitor()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00425">makeParameterInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">makeWrappers()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">registerDetector()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00153">walkInstrument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00094">InstrumentVisitor()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00398">makeParameterInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">makeWrappers()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00154">recordIndex()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00333">registerDetector()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00135">walkInstrument()</a>.</p>
 
 </div>
 </div>
@@ -1389,9 +1377,9 @@ Private Attributes</h2></td></tr>
 
 <p>Monitor indexes for detectors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00089">89</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00088">88</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00417">detectorInfo()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">registerDetector()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00390">detectorInfo()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00333">registerDetector()</a>.</p>
 
 </div>
 </div>
@@ -1417,9 +1405,9 @@ Private Attributes</h2></td></tr>
 
 <p><a class="el" href="../../d7/dca/classMantid_1_1Geometry_1_1Component.html" title="Component is a wrapper for a Component which can modify some of its parameters, e....">Component</a> names. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00122">122</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00118">118</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00402">size()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00375">size()</a>.</p>
 
 </div>
 </div>
@@ -1445,9 +1433,9 @@ Private Attributes</h2></td></tr>
 
 <p>Null shared (empty shape) </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00110">110</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00106">106</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>.</p>
 
 </div>
 </div>
@@ -1473,9 +1461,9 @@ Private Attributes</h2></td></tr>
 
 <p><a class="el" href="../../d3/d38/classMantid_1_1Geometry_1_1Detector.html" title="This class represents a detector - i.e.">Detector</a> indices. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00053">53</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00052">52</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00422">detectorIds()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00108">InstrumentVisitor()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00302">registerGridBank()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00334">registerObjComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00289">registerRectangularBank()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00326">registerStructuredBank()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00395">detectorIds()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00094">InstrumentVisitor()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00276">registerGridBank()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00308">registerObjComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00263">registerRectangularBank()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00300">registerStructuredBank()</a>.</p>
 
 </div>
 </div>
@@ -1501,9 +1489,9 @@ Private Attributes</h2></td></tr>
 
 <p>Index of the parent component. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00062">62</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00061">61</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00189">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00252">registerInfiniteComponent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00163">registerComponentAssembly()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00200">registerGenericComponent()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00226">registerInfiniteComponent()</a>.</p>
 
 </div>
 </div>
@@ -1529,37 +1517,9 @@ Private Attributes</h2></td></tr>
 
 <p>Rectangular/Grid bank pixel-grid metadata. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00128">128</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00124">124</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>.</p>
-
-</div>
-</div>
-<a id="a1cf3b0d290a7725c0750beefe12dbf47" name="a1cf3b0d290a7725c0750beefe12dbf47"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1cf3b0d290a7725c0750beefe12dbf47">&#9670;&#160;</a></span>m_pmap</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html">Mantid::Geometry::ParameterMap</a>* Mantid::Geometry::InstrumentVisitor::m_pmap</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><a class="el" href="../../d9/dc5/classMantid_1_1Geometry_1_1Parameter.html" title="Base class for parameters of an instrument.">Parameter</a> map to purge. </p>
-
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00095">95</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00108">InstrumentVisitor()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00425">makeParameterInfo()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00180">recordIndex()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00359">registerDetector()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00153">walkInstrument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>.</p>
 
 </div>
 </div>
@@ -1585,9 +1545,9 @@ Private Attributes</h2></td></tr>
 
 <p>Positions for non-detectors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00077">77</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00076">76</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>.</p>
 
 </div>
 </div>
@@ -1613,9 +1573,9 @@ Private Attributes</h2></td></tr>
 
 <p>Rotations for non-detectors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00083">83</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00082">82</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>.</p>
 
 </div>
 </div>
@@ -1641,9 +1601,9 @@ Private Attributes</h2></td></tr>
 
 <p>Sample id to look for. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00101">101</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00097">97</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00108">InstrumentVisitor()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00344">markAsSourceOrSample()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00094">InstrumentVisitor()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00318">markAsSourceOrSample()</a>.</p>
 
 </div>
 </div>
@@ -1669,9 +1629,9 @@ Private Attributes</h2></td></tr>
 
 <p>Sample index to set. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00107">107</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00103">103</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00344">markAsSourceOrSample()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00318">markAsSourceOrSample()</a>.</p>
 
 </div>
 </div>
@@ -1697,9 +1657,9 @@ Private Attributes</h2></td></tr>
 
 <p>Scale factors. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00116">116</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00112">112</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>.</p>
 
 </div>
 </div>
@@ -1725,9 +1685,9 @@ Private Attributes</h2></td></tr>
 
 <p>Shapes stored in fly-weight fashion. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00113">113</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00109">109</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00162">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00430">makeWrappers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00137">commonRegistration()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00407">makeWrappers()</a>.</p>
 
 </div>
 </div>
@@ -1753,9 +1713,9 @@ Private Attributes</h2></td></tr>
 
 <p>Side-by-side (unwrapped) instrument-view positions when declared in the IDF. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00125">125</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00121">121</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>.</p>
 
 </div>
 </div>
@@ -1781,9 +1741,9 @@ Private Attributes</h2></td></tr>
 
 <p>Source id to look for. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00098">98</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00094">94</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00108">InstrumentVisitor()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00344">markAsSourceOrSample()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00094">InstrumentVisitor()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00318">markAsSourceOrSample()</a>.</p>
 
 </div>
 </div>
@@ -1809,9 +1769,9 @@ Private Attributes</h2></td></tr>
 
 <p>Source index to set. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00104">104</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00100">100</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00344">markAsSourceOrSample()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00318">markAsSourceOrSample()</a>.</p>
 
 </div>
 </div>
@@ -1837,9 +1797,9 @@ Private Attributes</h2></td></tr>
 
 <p>Pixel counts, ID numbering and pixel vertices of Structured banks, keyed by component index. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00131">131</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html#l00127">127</a> of file <a class="el" href="../../d0/d64/InstrumentVisitor_8h_source.html">InstrumentVisitor.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00410">componentInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00383">componentInfo()</a>.</p>
 
 </div>
 </div>

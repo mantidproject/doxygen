@@ -166,10 +166,10 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
 <div class="foldopen" id="foldopen00087" data-start="{" data-end="}">
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="../../d6/d23/classMantid_1_1Kernel_1_1LegacyNexusDescriptor.html#a45a829e6cb2e9b85a4e342a36f7ef2e3">   87</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="../../d6/d23/classMantid_1_1Kernel_1_1LegacyNexusDescriptor.html#a45a829e6cb2e9b85a4e342a36f7ef2e3">LegacyNexusDescriptor::walkFile</a>(Mantid::LegacyNexus::File &amp;file, <span class="keyword">const</span> std::string &amp;rootPath,</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>                                     <span class="keyword">const</span> std::string &amp;className, std::map&lt;std::string, std::string&gt; &amp;<a class="code hl_namespace" href="../../db/d02/namespacepmap.html">pmap</a>,</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>                                     <span class="keyword">const</span> std::string &amp;className, std::map&lt;std::string, std::string&gt; &amp;pmap,</div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>                                     <span class="keywordtype">int</span> level) {</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>  <span class="keywordflow">if</span> (!rootPath.empty()) {</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    <a class="code hl_namespace" href="../../db/d02/namespacepmap.html">pmap</a>.emplace(rootPath, className);</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    pmap.emplace(rootPath, className);</div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  }</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>  <span class="keyword">auto</span> dirents = file.getEntries();</div>
@@ -179,7 +179,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keyword">const</span> std::string &amp;entryClass = it-&gt;second;</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keyword">const</span> std::string entryPath = std::string(rootPath).append(<span class="stringliteral">&quot;/&quot;</span>).append(entryName);</div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keywordflow">if</span> (entryClass == <span class="stringliteral">&quot;SDS&quot;</span> || entryClass == <span class="stringliteral">&quot;ILL_data_scan_vars&quot;</span> || entryClass == <span class="stringliteral">&quot;NXill_data_scan_vars&quot;</span>) {</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>      <a class="code hl_namespace" href="../../db/d02/namespacepmap.html">pmap</a>.emplace(entryPath, entryClass);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>      pmap.emplace(entryPath, entryClass);</div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (entryClass == <span class="stringliteral">&quot;CDF0.0&quot;</span>) {</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>      <span class="comment">// Do nothing with this</span></div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    } <span class="keywordflow">else</span> {</div>
@@ -187,7 +187,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        <a class="code hl_variable" href="../../d6/d23/classMantid_1_1Kernel_1_1LegacyNexusDescriptor.html#a49384ba2e17392c8d941389202c38572">m_firstEntryNameType</a> = (*it); <span class="comment">// copy first entry name &amp; type</span></div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>      <span class="keywordflow">if</span> (!entryClass.empty()) {      <span class="comment">// handles buggy files</span></div>
 <div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        file.openGroup(entryName, entryClass);</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <a class="code hl_function" href="../../d6/d23/classMantid_1_1Kernel_1_1LegacyNexusDescriptor.html#a45a829e6cb2e9b85a4e342a36f7ef2e3">walkFile</a>(file, entryPath, entryClass, <a class="code hl_namespace" href="../../db/d02/namespacepmap.html">pmap</a>, level + 1);</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <a class="code hl_function" href="../../d6/d23/classMantid_1_1Kernel_1_1LegacyNexusDescriptor.html#a45a829e6cb2e9b85a4e342a36f7ef2e3">walkFile</a>(file, entryPath, entryClass, pmap, level + 1);</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>      }</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    }</div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>  }</div>
@@ -211,7 +211,6 @@ $(document).ready(function() { init_codefold(1); });
 <div class="ttc" id="aclassMantid_1_1Kernel_1_1LegacyNexusDescriptor_html_ae8b143e438b9902e1d4693c02fc0b721"><div class="ttname"><a href="../../d6/d23/classMantid_1_1Kernel_1_1LegacyNexusDescriptor.html#ae8b143e438b9902e1d4693c02fc0b721">Mantid::Kernel::LegacyNexusDescriptor::initialize</a></div><div class="ttdeci">void initialize(const std::string &amp;filename)</div><div class="ttdoc">Initialize object with filename.</div><div class="ttdef"><b>Definition</b> <a href="../../da/d29/LegacyNexusDescriptor_8cpp_source.html#l00067">LegacyNexusDescriptor.cpp:67</a></div></div>
 <div class="ttc" id="aclassMantid_1_1Kernel_1_1LegacyNexusDescriptor_html_af0a9e6daff1280fb6a38574e84a04fc3"><div class="ttname"><a href="../../d6/d23/classMantid_1_1Kernel_1_1LegacyNexusDescriptor.html#af0a9e6daff1280fb6a38574e84a04fc3">Mantid::Kernel::LegacyNexusDescriptor::pathExists</a></div><div class="ttdeci">bool pathExists(const std::string &amp;path) const</div><div class="ttdoc">Query if a path exists.</div><div class="ttdef"><b>Definition</b> <a href="../../da/d29/LegacyNexusDescriptor_8cpp_source.html#l00058">LegacyNexusDescriptor.cpp:58</a></div></div>
 <div class="ttc" id="anamespaceMantid_1_1Kernel_html"><div class="ttname"><a href="../../d9/dec/namespaceMantid_1_1Kernel.html">Mantid::Kernel</a></div><div class="ttdef"><b>Definition</b> <a href="../../dd/d94/AnnularRingAbsorption_8h_source.html#l00016">AnnularRingAbsorption.h:16</a></div></div>
-<div class="ttc" id="anamespacepmap_html"><div class="ttname"><a href="../../db/d02/namespacepmap.html">pmap</a></div><div class="ttdoc">Generate a tableworkspace to store the calibration results.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
