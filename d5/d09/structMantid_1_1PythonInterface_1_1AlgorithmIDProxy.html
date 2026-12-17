@@ -97,29 +97,30 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>Provides a concrete type to wrap &amp; return AlgorithmIDs that are actually just typedefs for void*.  
+<p>Provides a concrete Python type to wrap &amp; return AlgorithmIDs, which are plain integers in C++.  
  <a href="../../d5/d09/structMantid_1_1PythonInterface_1_1AlgorithmIDProxy.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:acbcadbba4a00372fd4fc4b87b9f4040d" id="r_acbcadbba4a00372fd4fc4b87b9f4040d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d09/structMantid_1_1PythonInterface_1_1AlgorithmIDProxy.html#acbcadbba4a00372fd4fc4b87b9f4040d">AlgorithmIDProxy</a> (<a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#ab88fedf6afa631ca21b652c4acb444d7">API::AlgorithmID</a> p)</td></tr>
-<tr class="memdesc:acbcadbba4a00372fd4fc4b87b9f4040d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct with existing pointer.  <br /></td></tr>
+<tr class="memitem:acbcadbba4a00372fd4fc4b87b9f4040d" id="r_acbcadbba4a00372fd4fc4b87b9f4040d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d09/structMantid_1_1PythonInterface_1_1AlgorithmIDProxy.html#acbcadbba4a00372fd4fc4b87b9f4040d">AlgorithmIDProxy</a> (<a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#ab9a0f81222a4e6acc2228dec58cb6559">API::AlgorithmID</a> p)</td></tr>
+<tr class="memdesc:acbcadbba4a00372fd4fc4b87b9f4040d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct with an existing ID.  <br /></td></tr>
 <tr class="separator:acbcadbba4a00372fd4fc4b87b9f4040d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a08ea577407c1d31d077bc73b30f0abb9" id="r_a08ea577407c1d31d077bc73b30f0abb9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d09/structMantid_1_1PythonInterface_1_1AlgorithmIDProxy.html#a08ea577407c1d31d077bc73b30f0abb9">operator==</a> (const <a class="el" href="../../d5/d09/structMantid_1_1PythonInterface_1_1AlgorithmIDProxy.html">AlgorithmIDProxy</a> &amp;<a class="el" href="../../d0/d18/ComptonScatteringCountRate_8cpp.html#a4a4185072ce68364465daf0b662bb479">rhs</a>)</td></tr>
 <tr class="separator:a08ea577407c1d31d077bc73b30f0abb9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:ab5db559e72b08c3721c37057f6aae607" id="r_ab5db559e72b08c3721c37057f6aae607"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#ab88fedf6afa631ca21b652c4acb444d7">API::AlgorithmID</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d09/structMantid_1_1PythonInterface_1_1AlgorithmIDProxy.html#ab5db559e72b08c3721c37057f6aae607">id</a></td></tr>
+<tr class="memitem:ab5db559e72b08c3721c37057f6aae607" id="r_ab5db559e72b08c3721c37057f6aae607"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#ab9a0f81222a4e6acc2228dec58cb6559">API::AlgorithmID</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d09/structMantid_1_1PythonInterface_1_1AlgorithmIDProxy.html#ab5db559e72b08c3721c37057f6aae607">id</a></td></tr>
 <tr class="memdesc:ab5db559e72b08c3721c37057f6aae607"><td class="mdescLeft">&#160;</td><td class="mdescRight">held ID value  <br /></td></tr>
 <tr class="separator:ab5db559e72b08c3721c37057f6aae607"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Provides a concrete type to wrap &amp; return AlgorithmIDs that are actually just typedefs for void*. </p>
+<div class="textblock"><p>Provides a concrete Python type to wrap &amp; return AlgorithmIDs, which are plain integers in C++. </p>
+<p>Keeping them opaque in Python stops them being confused with other integers. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html#l00017">17</a> of file <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html#l00018">18</a> of file <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="acbcadbba4a00372fd4fc4b87b9f4040d" name="acbcadbba4a00372fd4fc4b87b9f4040d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acbcadbba4a00372fd4fc4b87b9f4040d">&#9670;&#160;</a></span>AlgorithmIDProxy()</h2>
@@ -133,7 +134,7 @@ Public Attributes</h2></td></tr>
         <tr>
           <td class="memname">Mantid::PythonInterface::AlgorithmIDProxy::AlgorithmIDProxy </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#ab88fedf6afa631ca21b652c4acb444d7">API::AlgorithmID</a>&#160;</td>
+          <td class="paramtype"><a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#ab9a0f81222a4e6acc2228dec58cb6559">API::AlgorithmID</a>&#160;</td>
           <td class="paramname"><em>p</em></td><td>)</td>
           <td></td>
         </tr>
@@ -145,9 +146,9 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Construct with existing pointer. </p>
+<p>Construct with an existing ID. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html#l00019">19</a> of file <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html#l00020">20</a> of file <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>.</p>
 
 </div>
 </div>
@@ -176,7 +177,7 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html#l00021">21</a> of file <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html#l00022">22</a> of file <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>.</p>
 
 <p class="reference">References <a class="el" href="../../d0/d18/ComptonScatteringCountRate_8cpp_source.html#l00099">rhs</a>.</p>
 
@@ -190,14 +191,14 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#ab88fedf6afa631ca21b652c4acb444d7">API::AlgorithmID</a> Mantid::PythonInterface::AlgorithmIDProxy::id</td>
+          <td class="memname"><a class="el" href="../../d9/da0/namespaceMantid_1_1API.html#ab9a0f81222a4e6acc2228dec58cb6559">API::AlgorithmID</a> Mantid::PythonInterface::AlgorithmIDProxy::id</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>held ID value </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html#l00023">23</a> of file <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html#l00024">24</a> of file <a class="el" href="../../dd/d08/AlgorithmIDProxy_8h_source.html">AlgorithmIDProxy.h</a>.</p>
 
 </div>
 </div>

@@ -132,25 +132,27 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="keyword">auto</span> keepAliveInstances = API::AlgorithmManager::Instance().runningInstancesOf(<span class="stringliteral">&quot;CatalogKeepAlive&quot;</span>);</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;instance : keepAliveInstances) {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">auto</span> keepAliveInstance = API::AlgorithmManager::Instance().getAlgorithm(instance-&gt;getAlgorithmID());</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordflow">if</span> (logoutSession == instance-&gt;getPropertyValue(<span class="stringliteral">&quot;Session&quot;</span>)) {</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>      keepAliveInstance-&gt;cancel();</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>      API::CatalogManager::Instance().destroyCatalog(logoutSession);</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>      <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (logoutSession.empty()) {</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      keepAliveInstance-&gt;cancel();</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    }</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  }</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>}</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="comment">// The shared_ptr from runningInstancesOf() keeps the algorithm alive, so there is no need to look it up again</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="comment">// by ID (it may already have been removed from the manager). Only cancel() needs non-const access.</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">const</span> <span class="keyword">auto</span> keepAliveInstance = std::const_pointer_cast&lt;API::IAlgorithm&gt;(instance);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordflow">if</span> (logoutSession == instance-&gt;getPropertyValue(<span class="stringliteral">&quot;Session&quot;</span>)) {</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>      keepAliveInstance-&gt;cancel();</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      API::CatalogManager::Instance().destroyCatalog(logoutSession);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (logoutSession.empty()) {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      keepAliveInstance-&gt;cancel();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    }</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  }</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>}</div>
 </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>} <span class="comment">// namespace Mantid::ICat</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>} <span class="comment">// namespace Mantid::ICat</span></div>
 <div class="ttc" id="aAlgorithmManager_8h_html"><div class="ttname"><a href="../../df/d5d/AlgorithmManager_8h.html">AlgorithmManager.h</a></div></div>
 <div class="ttc" id="aAlgorithmProperty_8h_html"><div class="ttname"><a href="../../d8/d9c/AlgorithmProperty_8h.html">AlgorithmProperty.h</a></div></div>
-<div class="ttc" id="aAlgorithm_8h_html_afdb48240ab340a0026eeadc6de8b72e1"><div class="ttname"><a href="../../d7/d36/Algorithm_8h.html#afdb48240ab340a0026eeadc6de8b72e1">DECLARE_ALGORITHM</a></div><div class="ttdeci">#define DECLARE_ALGORITHM(classname)</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d36/Algorithm_8h_source.html#l00547">Algorithm.h:547</a></div></div>
+<div class="ttc" id="aAlgorithm_8h_html_afdb48240ab340a0026eeadc6de8b72e1"><div class="ttname"><a href="../../d7/d36/Algorithm_8h.html#afdb48240ab340a0026eeadc6de8b72e1">DECLARE_ALGORITHM</a></div><div class="ttdeci">#define DECLARE_ALGORITHM(classname)</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d36/Algorithm_8h_source.html#l00543">Algorithm.h:543</a></div></div>
 <div class="ttc" id="aCatalogLogout_8h_html"><div class="ttname"><a href="../../d7/d9b/CatalogLogout_8h.html">CatalogLogout.h</a></div></div>
 <div class="ttc" id="aCatalogManager_8h_html"><div class="ttname"><a href="../../d5/d12/CatalogManager_8h.html">CatalogManager.h</a></div></div>
-<div class="ttc" id="aclassMantid_1_1API_1_1Algorithm_html_a3f42e205cfdb677cc2b4033e4f2ef3da"><div class="ttname"><a href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#a3f42e205cfdb677cc2b4033e4f2ef3da">Mantid::API::Algorithm::getPropertyValue</a></div><div class="ttdeci">std::string getPropertyValue(const std::string &amp;name) const override</div><div class="ttdoc">Get the value of a property as a string.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/dc1/API_2src_2Algorithm_8cpp_source.html#l01961">Algorithm.cpp:1961</a></div></div>
+<div class="ttc" id="aclassMantid_1_1API_1_1Algorithm_html_a3f42e205cfdb677cc2b4033e4f2ef3da"><div class="ttname"><a href="../../d3/d69/classMantid_1_1API_1_1Algorithm.html#a3f42e205cfdb677cc2b4033e4f2ef3da">Mantid::API::Algorithm::getPropertyValue</a></div><div class="ttdeci">std::string getPropertyValue(const std::string &amp;name) const override</div><div class="ttdoc">Get the value of a property as a string.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/dc1/API_2src_2Algorithm_8cpp_source.html#l01939">Algorithm.cpp:1939</a></div></div>
 <div class="ttc" id="aclassMantid_1_1ICat_1_1CatalogLogout_html"><div class="ttname"><a href="../../d5/d61/classMantid_1_1ICat_1_1CatalogLogout.html">Mantid::ICat::CatalogLogout</a></div><div class="ttdoc">CatalogLogout is responsible for logging out of a catalog based on session information provided by th...</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d9b/CatalogLogout_8h_source.html#l00024">CatalogLogout.h:24</a></div></div>
 <div class="ttc" id="aclassMantid_1_1ICat_1_1CatalogLogout_html_ac8526dc39967a1a365135a8f52f717bb"><div class="ttname"><a href="../../d5/d61/classMantid_1_1ICat_1_1CatalogLogout.html#ac8526dc39967a1a365135a8f52f717bb">Mantid::ICat::CatalogLogout::exec</a></div><div class="ttdeci">void exec() override</div><div class="ttdoc">execute the algorithm</div><div class="ttdef"><b>Definition</b> <a href="../../df/d44/CatalogLogout_8cpp_source.html#l00024">CatalogLogout.cpp:24</a></div></div>
 <div class="ttc" id="anamespaceMantid_1_1ICat_html"><div class="ttname"><a href="../../db/dbe/namespaceMantid_1_1ICat.html">Mantid::ICat</a></div><div class="ttdef"><b>Definition</b> <a href="../../d7/dde/ICatalog_8h_source.html#l00016">ICatalog.h:16</a></div></div>
