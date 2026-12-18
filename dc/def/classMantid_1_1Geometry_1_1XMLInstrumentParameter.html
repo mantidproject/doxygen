@@ -107,6 +107,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a8aa149f31f99ff863676dd44ab74493f" id="r_a8aa149f31f99ff863676dd44ab74493f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/def/classMantid_1_1Geometry_1_1XMLInstrumentParameter.html#a8aa149f31f99ff863676dd44ab74493f">createParamValue</a> (const <a class="el" href="../../d5/d3f/classMantid_1_1Kernel_1_1TimeSeriesProperty.html">Mantid::Kernel::TimeSeriesProperty</a>&lt; double &gt; *logData, const <a class="el" href="../../d3/d11/classMantid_1_1Kernel_1_1TimeROI.html">Kernel::TimeROI</a> *) const</td></tr>
 <tr class="memdesc:a8aa149f31f99ff863676dd44ab74493f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns parameter value as generated using possibly equation expression etc.  <br /></td></tr>
 <tr class="separator:a8aa149f31f99ff863676dd44ab74493f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a061e3b9c8803a288f8bffb706a940df0" id="r_a061e3b9c8803a288f8bffb706a940df0"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/def/classMantid_1_1Geometry_1_1XMLInstrumentParameter.html#a061e3b9c8803a288f8bffb706a940df0">evaluateEquation</a> (const double extractedValue) const</td></tr>
+<tr class="memdesc:a061e3b9c8803a288f8bffb706a940df0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the result of the eq attribute with "value" replaced by the value given.  <br /></td></tr>
+<tr class="separator:a061e3b9c8803a288f8bffb706a940df0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5882f0d43abfc6f19ae87fcf83ef2e57" id="r_a5882f0d43abfc6f19ae87fcf83ef2e57"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/def/classMantid_1_1Geometry_1_1XMLInstrumentParameter.html#a5882f0d43abfc6f19ae87fcf83ef2e57">XMLInstrumentParameter</a> (std::string logfileID, std::string <a class="el" href="../../d5/d0b/FitMW_8cpp.html#aee90379adb0307effb138f4871edbc5c">value</a>, std::shared_ptr&lt; <a class="el" href="../../d9/d03/classMantid_1_1Kernel_1_1Interpolation.html">Kernel::Interpolation</a> &gt; interpolation, std::string formula, std::string formulaUnit, std::string resultUnit, std::string paramName, std::string type, std::string tie, std::vector&lt; std::string &gt; constraint, std::string &amp;penaltyFactor, std::string fitFunc, std::string extractSingleValueAs, std::string eq, const <a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html">Geometry::IComponent</a> *comp, double angleConvertConst, const std::string &amp;description, std::string visible)</td></tr>
 <tr class="memdesc:a5882f0d43abfc6f19ae87fcf83ef2e57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <br /></td></tr>
 <tr class="separator:a5882f0d43abfc6f19ae87fcf83ef2e57"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -144,6 +147,9 @@ average, first number, etc)  <br /></td></tr>
 <tr class="memitem:a8fa243b1ad962a387e8dfe2feca28987" id="r_a8fa243b1ad962a387e8dfe2feca28987"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="../../d9/d03/classMantid_1_1Kernel_1_1Interpolation.html">Kernel::Interpolation</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/def/classMantid_1_1Geometry_1_1XMLInstrumentParameter.html#a8fa243b1ad962a387e8dfe2feca28987">m_interpolation</a></td></tr>
 <tr class="memdesc:a8fa243b1ad962a387e8dfe2feca28987"><td class="mdescLeft">&#160;</td><td class="mdescRight">evaluating the formula  <br /></td></tr>
 <tr class="separator:a8fa243b1ad962a387e8dfe2feca28987"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac83c3c0bc1ce81785c8c431cf1a46255" id="r_ac83c3c0bc1ce81785c8c431cf1a46255"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/def/classMantid_1_1Geometry_1_1XMLInstrumentParameter.html#ac83c3c0bc1ce81785c8c431cf1a46255">m_logfileDefault</a></td></tr>
+<tr class="memdesc:ac83c3c0bc1ce81785c8c431cf1a46255"><td class="mdescLeft">&#160;</td><td class="mdescRight">value to put in the equation in place of the log value when the log is missing.  <br /></td></tr>
+<tr class="separator:ac83c3c0bc1ce81785c8c431cf1a46255"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a82c39f1b2cb2da49c2acb9adcf9a3652" id="r_a82c39f1b2cb2da49c2acb9adcf9a3652"><td class="memItemLeft" align="right" valign="top">const std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/def/classMantid_1_1Geometry_1_1XMLInstrumentParameter.html#a82c39f1b2cb2da49c2acb9adcf9a3652">m_logfileID</a></td></tr>
 <tr class="memdesc:a82c39f1b2cb2da49c2acb9adcf9a3652"><td class="mdescLeft">&#160;</td><td class="mdescRight">logfile id  <br /></td></tr>
 <tr class="separator:a82c39f1b2cb2da49c2acb9adcf9a3652"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -175,7 +181,7 @@ average, first number, etc)  <br /></td></tr>
 <dl class="section author"><dt>Author</dt><dd>Anders Markvardsen, ISIS, RAL </dd></dl>
 <dl class="section date"><dt>Date</dt><dd>12/1/2009 </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00041">41</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00042">42</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a5882f0d43abfc6f19ae87fcf83ef2e57" name="a5882f0d43abfc6f19ae87fcf83ef2e57"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5882f0d43abfc6f19ae87fcf83ef2e57">&#9670;&#160;</a></span>XMLInstrumentParameter()</h2>
@@ -327,7 +333,7 @@ average, first number, etc)  <br /></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00057">57</a> of file <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html">XMLInstrumentParameter.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00087">m_description</a>.</p>
+<p class="reference">References <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00094">m_description</a>.</p>
 
 </div>
 </div>
@@ -382,7 +388,41 @@ average, first number, etc)  <br /></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">94</a> of file <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html">XMLInstrumentParameter.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00108">Mantid::Kernel::Logger::error()</a>, <a class="el" href="../../de/d98/Kernel_2src_2TimeSeriesProperty_8cpp_source.html#l01816">Mantid::Kernel::TimeSeriesProperty&lt; TYPE &gt;::extractStatistic()</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00020">Mantid::Kernel::Math::FirstValue</a>, <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a6e2c3bb366023464404e005e59c22edb">Mantid::Geometry::g_log</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00021">Mantid::Kernel::Math::LastValue</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00073">m_eq</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00070">m_extractSingleValueAs</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00064">m_formula</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00069">m_interpolation</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00052">m_logfileID</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00055">m_paramName</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00056">m_type</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00053">m_value</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00023">Mantid::Kernel::Math::Maximum</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00026">Mantid::Kernel::Math::Median</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00022">Mantid::Kernel::Math::Minimum</a>, <a class="el" href="../../de/d98/Kernel_2src_2TimeSeriesProperty_8cpp_source.html#l01694">Mantid::Kernel::TimeSeriesProperty&lt; TYPE &gt;::nthValue()</a>, <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00154">position</a>, and <a class="el" href="../../d6/d56/LogParser_8cpp_source.html#l00314">Mantid::Kernel::timeMean()</a>.</p>
+<p class="reference">References <a class="el" href="../../df/df2/Kernel_2src_2Logger_8cpp_source.html#l00108">Mantid::Kernel::Logger::error()</a>, <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00179">evaluateEquation()</a>, <a class="el" href="../../de/d98/Kernel_2src_2TimeSeriesProperty_8cpp_source.html#l01816">Mantid::Kernel::TimeSeriesProperty&lt; TYPE &gt;::extractStatistic()</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00020">Mantid::Kernel::Math::FirstValue</a>, <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a6e2c3bb366023464404e005e59c22edb">Mantid::Geometry::g_log</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00021">Mantid::Kernel::Math::LastValue</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00074">m_eq</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00071">m_extractSingleValueAs</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00065">m_formula</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00070">m_interpolation</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00053">m_logfileID</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00056">m_paramName</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00057">m_type</a>, <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00054">m_value</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00023">Mantid::Kernel::Math::Maximum</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00026">Mantid::Kernel::Math::Median</a>, <a class="el" href="../../d1/dd6/Statistics_8h_source.html#l00022">Mantid::Kernel::Math::Minimum</a>, <a class="el" href="../../de/d98/Kernel_2src_2TimeSeriesProperty_8cpp_source.html#l01694">Mantid::Kernel::TimeSeriesProperty&lt; TYPE &gt;::nthValue()</a>, <a class="el" href="../../d6/d64/GetAllEi_8cpp_source.html#l00154">position</a>, and <a class="el" href="../../d6/d56/LogParser_8cpp_source.html#l00314">Mantid::Kernel::timeMean()</a>.</p>
+
+</div>
+</div>
+<a id="a061e3b9c8803a288f8bffb706a940df0" name="a061e3b9c8803a288f8bffb706a940df0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a061e3b9c8803a288f8bffb706a940df0">&#9670;&#160;</a></span>evaluateEquation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Mantid::Geometry::XMLInstrumentParameter::evaluateEquation </td>
+          <td>(</td>
+          <td class="paramtype">const double&#160;</td>
+          <td class="paramname"><em>extractedValue</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the result of the eq attribute with "value" replaced by the value given. </p>
+<p>Apply the eq attribute of the &lt;logfile&gt; element, with every "value" in it replaced by the value given.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">extractedValue</td><td>:: The value to put in place of "value" in the equation </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The result of the equation, or the value unchanged if no equation was given </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00179">179</a> of file <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html">XMLInstrumentParameter.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00074">m_eq</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>.</p>
 
 </div>
 </div>
@@ -401,7 +441,7 @@ average, first number, etc)  <br /></td></tr>
 
 <p>when this const equals 1 it means that angle=degree (default) is set in IDF otherwise if this const equals 180/pi it means that angle=radian is set in IDF </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00085">85</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00092">92</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
 </div>
 </div>
@@ -420,7 +460,7 @@ average, first number, etc)  <br /></td></tr>
 <p>value from the log value </p>
 <p>the component address </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00075">75</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00076">76</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
 </div>
 </div>
@@ -438,9 +478,9 @@ average, first number, etc)  <br /></td></tr>
 
 <p>specific to fitting </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00058">58</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00059">59</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -458,9 +498,9 @@ average, first number, etc)  <br /></td></tr>
 
 <p>if present, contains help string, describing the parameter </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00087">87</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00094">94</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>, and <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00057">XMLInstrumentParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>, and <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00057">XMLInstrumentParameter()</a>.</p>
 
 </div>
 </div>
@@ -480,9 +520,9 @@ average, first number, etc)  <br /></td></tr>
 average, first number, etc) </p>
 <p>muParser equation to calculate the parameter </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00073">73</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00074">74</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00179">evaluateEquation()</a>.</p>
 
 </div>
 </div>
@@ -500,7 +540,7 @@ average, first number, etc) </p>
 
 <p>describes the way to extract a </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00070">70</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00071">71</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>.</p>
 
@@ -520,9 +560,9 @@ average, first number, etc) </p>
 
 <p>specific to fitting parameter </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00062">62</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00063">63</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -541,9 +581,9 @@ average, first number, etc) </p>
 <p>specify fitting function </p>
 <p>specific to fitting parameter. Specify </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00064">64</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00065">65</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -562,9 +602,9 @@ average, first number, etc) </p>
 <p>formula to use for setting this parameter </p>
 <p>unit for formula (i.e. for Centre in formula) </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00066">66</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00067">67</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -583,9 +623,28 @@ average, first number, etc) </p>
 <p>evaluating the formula </p>
 <p>specific to fitting parameter </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00069">69</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00070">70</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+
+</div>
+</div>
+<a id="ac83c3c0bc1ce81785c8c431cf1a46255" name="ac83c3c0bc1ce81785c8c431cf1a46255"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac83c3c0bc1ce81785c8c431cf1a46255">&#9670;&#160;</a></span>m_logfileDefault</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;double&gt; Mantid::Geometry::XMLInstrumentParameter::m_logfileDefault</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>value to put in the equation in place of the log value when the log is missing. </p>
+<p>If this is not set, the parameter is not set either when the log is missing </p>
+
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00079">79</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
 </div>
 </div>
@@ -603,7 +662,7 @@ average, first number, etc) </p>
 
 <p>logfile id </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00052">52</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00053">53</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>.</p>
 
@@ -624,7 +683,7 @@ average, first number, etc) </p>
 <p>specify a value directly </p>
 <p>parameter name </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00055">55</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00056">56</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>.</p>
 
@@ -645,9 +704,9 @@ average, first number, etc) </p>
 <p>parameter specify lower and upper bound in that order </p>
 <p>specific to fitting parameter specify penalty factor </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00061">61</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00062">62</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -665,9 +724,9 @@ average, first number, etc) </p>
 
 <p>expected result (output) unit from </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00067">67</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00068">68</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -685,9 +744,9 @@ average, first number, etc) </p>
 
 <p>specific to fitting parameter specify any tie </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00057">57</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00058">58</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -705,9 +764,9 @@ average, first number, etc) </p>
 
 <p>type of the data, e.g. int, double or string </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00056">56</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00057">57</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -725,9 +784,9 @@ average, first number, etc) </p>
 
 <p>rather then extracting value from logfile, </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00053">53</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00054">54</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d8/d2c/XMLInstrumentParameter_8cpp_source.html#l00094">createParamValue()</a>, and <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
@@ -745,9 +804,9 @@ average, first number, etc) </p>
 
 <p>if present, describes whether the parameter shall be visible in InstrumentViewer </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00089">89</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html#l00096">96</a> of file <a class="el" href="../../de/d12/XMLInstrumentParameter_8h_source.html">XMLInstrumentParameter.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01390">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d5/d96/API_2src_2ExperimentInfo_8cpp_source.html#l01398">Mantid::API::ExperimentInfo::populateWithParameter()</a>.</p>
 
 </div>
 </div>
