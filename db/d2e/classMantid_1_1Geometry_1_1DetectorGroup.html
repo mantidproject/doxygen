@@ -209,7 +209,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a762c550dbd4d6191a3f42d868fc5ba7b inherit pub_methods_classMantid_1_1Geometry_1_1IComponent"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor.  <br /></td></tr>
 <tr class="separator:a762c550dbd4d6191a3f42d868fc5ba7b inherit pub_methods_classMantid_1_1Geometry_1_1IComponent"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader">ParameterMap access</h2></td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader">Parameter access</h2></td></tr>
 <tr class="memitem:a423bf3fb9e94b7e16fdf677dc89f839d" id="r_a423bf3fb9e94b7e16fdf677dc89f839d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html#a423bf3fb9e94b7e16fdf677dc89f839d">DetCollection</a> = std::map&lt; int, <a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html#a86004ac29a407e6aa298b4935d851672">IDetector_const_sptr</a> &gt;</td></tr>
 <tr class="memdesc:a423bf3fb9e94b7e16fdf677dc89f839d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The type of collection used for the detectors.  <br /></td></tr>
 <tr class="separator:a423bf3fb9e94b7e16fdf677dc89f839d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -267,9 +267,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac3557d4a1cf5ed667eb28de0a728243e" id="r_ac3557d4a1cf5ed667eb28de0a728243e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d96/classMantid_1_1Geometry_1_1IComponent.html">IComponent</a> const *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html#ac3557d4a1cf5ed667eb28de0a728243e">getBaseComponent</a> () const override</td></tr>
 <tr class="memdesc:ac3557d4a1cf5ed667eb28de0a728243e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns const pointer to itself.  <br /></td></tr>
 <tr class="separator:ac3557d4a1cf5ed667eb28de0a728243e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab4a56739acebaba697d56ef18a740af4" id="r_ab4a56739acebaba697d56ef18a740af4"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html">ParameterMap</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html#ab4a56739acebaba697d56ef18a740af4">parameterMap</a> () const override</td></tr>
-<tr class="memdesc:ab4a56739acebaba697d56ef18a740af4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper for legacy access mode. Always throws for <a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html" title="Holds a collection of detectors.">DetectorGroup</a>.  <br /></td></tr>
-<tr class="separator:ab4a56739acebaba697d56ef18a740af4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b181b766d04144940677a645df599ef" id="r_a7b181b766d04144940677a645df599ef"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d3/dc2/structMantid_1_1Geometry_1_1BeamlineRef.html">BeamlineRef</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html#a7b181b766d04144940677a645df599ef">beamline</a> () const override</td></tr>
+<tr class="memdesc:a7b181b766d04144940677a645df599ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper for legacy access mode. Always throws for <a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html" title="Holds a collection of detectors.">DetectorGroup</a>.  <br /></td></tr>
+<tr class="separator:a7b181b766d04144940677a645df599ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae755d940adf22d5c8d9b68882bd25ae6" id="r_ae755d940adf22d5c8d9b68882bd25ae6"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html#ae755d940adf22d5c8d9b68882bd25ae6">index</a> () const override</td></tr>
 <tr class="memdesc:ae755d940adf22d5c8d9b68882bd25ae6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper for legacy access mode. Always throws for <a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html" title="Holds a collection of detectors.">DetectorGroup</a>.  <br /></td></tr>
 <tr class="separator:ae755d940adf22d5c8d9b68882bd25ae6"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -526,9 +526,40 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00057">57</a> of file <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html">DetectorGroup.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00176">group_topology</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00171">m_detectors</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00165">m_id</a>, and <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00029">Mantid::Geometry::undef</a>.</p>
+<p class="reference">References <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00176">group_topology</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00171">m_detectors</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00165">m_id</a>, and <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00028">Mantid::Geometry::undef</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00042">DetectorGroup()</a>.</p>
+
+</div>
+</div>
+<a id="a7b181b766d04144940677a645df599ef" name="a7b181b766d04144940677a645df599ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b181b766d04144940677a645df599ef">&#9670;&#160;</a></span>beamline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d3/dc2/structMantid_1_1Geometry_1_1BeamlineRef.html">BeamlineRef</a> &amp; Mantid::Geometry::DetectorGroup::beamline </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Helper for legacy access mode. Always throws for <a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html" title="Holds a collection of detectors.">DetectorGroup</a>. </p>
+
+<p>Implements <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html#a77e097aabebfc244c9ea5d6f75355287">Mantid::Geometry::IDetector</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00428">428</a> of file <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html">DetectorGroup.cpp</a>.</p>
 
 </div>
 </div>
@@ -561,7 +592,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00366">366</a> of file <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html">DetectorGroup.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00028">Mantid::Geometry::cyl</a>, <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00081">getPos()</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00176">group_topology</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00179">groupCentre</a>, <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00218">isValid()</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00171">m_detectors</a>, <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00027">Mantid::Geometry::rect</a>, <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00029">Mantid::Geometry::undef</a>, and <a class="el" href="../../d4/d41/BoundingBox_8h_source.html#l00097">Mantid::Geometry::BoundingBox::width()</a>.</p>
+<p class="reference">References <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00027">Mantid::Geometry::cyl</a>, <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00081">getPos()</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00176">group_topology</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00179">groupCentre</a>, <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00218">isValid()</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00171">m_detectors</a>, <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00026">Mantid::Geometry::rect</a>, <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00028">Mantid::Geometry::undef</a>, and <a class="el" href="../../d4/d41/BoundingBox_8h_source.html#l00097">Mantid::Geometry::BoundingBox::width()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00353">getTopology()</a>.</p>
 
@@ -2043,7 +2074,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00353">353</a> of file <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html">DetectorGroup.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00366">calculateGroupTopology()</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00176">group_topology</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00179">groupCentre</a>, and <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00029">Mantid::Geometry::undef</a>.</p>
+<p class="reference">References <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00366">calculateGroupTopology()</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00176">group_topology</a>, <a class="el" href="../../da/d6f/DetectorGroup_8h_source.html#l00179">groupCentre</a>, and <a class="el" href="../../d5/d64/IDetector_8h_source.html#l00028">Mantid::Geometry::undef</a>.</p>
 
 </div>
 </div>
@@ -2444,37 +2475,6 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Private, unimplemented copy assignment operator. </p>
-
-</div>
-</div>
-<a id="ab4a56739acebaba697d56ef18a740af4" name="ab4a56739acebaba697d56ef18a740af4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab4a56739acebaba697d56ef18a740af4">&#9670;&#160;</a></span>parameterMap()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const <a class="el" href="../../d3/df3/classMantid_1_1Geometry_1_1ParameterMap.html">ParameterMap</a> &amp; Mantid::Geometry::DetectorGroup::parameterMap </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Helper for legacy access mode. Always throws for <a class="el" href="../../db/d2e/classMantid_1_1Geometry_1_1DetectorGroup.html" title="Holds a collection of detectors.">DetectorGroup</a>. </p>
-
-<p>Implements <a class="el" href="../../d5/dde/classMantid_1_1Geometry_1_1IDetector.html#afd4a8c6d728873386ec0ae1645ca8580">Mantid::Geometry::IDetector</a>.</p>
-
-<p class="definition">Definition at line <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html#l00428">428</a> of file <a class="el" href="../../d2/d4c/Geometry_2src_2Instrument_2DetectorGroup_8cpp_source.html">DetectorGroup.cpp</a>.</p>
 
 </div>
 </div>
