@@ -120,6 +120,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a7b4daf80507764d743a78e65846e2f69"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab69153087ac052b3f10f9b282a6a599d" id="r_ab69153087ac052b3f10f9b282a6a599d"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="../../de/d2f/classMantid_1_1Geometry_1_1DetectorInfo.html">DetectorInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc2/structMantid_1_1Geometry_1_1BeamlineRef.html#ab69153087ac052b3f10f9b282a6a599d">detectorInfo</a></td></tr>
 <tr class="separator:ab69153087ac052b3f10f9b282a6a599d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a679c200fc8f2f72f53d0e6eba7f0052c" id="r_a679c200fc8f2f72f53d0e6eba7f0052c"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="../../da/d03/classMantid_1_1Geometry_1_1Instrument.html">Instrument</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc2/structMantid_1_1Geometry_1_1BeamlineRef.html#a679c200fc8f2f72f53d0e6eba7f0052c">legacyInstrument</a> {}</td></tr>
+<tr class="memdesc:a679c200fc8f2f72f53d0e6eba7f0052c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transitional, until every component class is a view: the base instrument whose legacy tree holds the components of classes not yet converted.  <br /></td></tr>
+<tr class="separator:a679c200fc8f2f72f53d0e6eba7f0052c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2beb7874a115a79db35dda257fd953ec" id="r_a2beb7874a115a79db35dda257fd953ec"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="../../dc/d5c/classMantid_1_1Geometry_1_1InstrumentMetadata.html">InstrumentMetadata</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc2/structMantid_1_1Geometry_1_1BeamlineRef.html#a2beb7874a115a79db35dda257fd953ec">metadata</a></td></tr>
 <tr class="separator:a2beb7874a115a79db35dda257fd953ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a74c5c30d361235b354f8c73f714f3f30" id="r_a74c5c30d361235b354f8c73f714f3f30"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc2/structMantid_1_1Geometry_1_1BeamlineRef.html#a74c5c30d361235b354f8c73f714f3f30">writable</a> {false}</td></tr>
@@ -131,7 +134,7 @@ Public Attributes</h2></td></tr>
 <p>The <a class="el" href="../../d8/d76/classMantid_1_1Geometry_1_1ComponentInfo.html" title="ComponentInfo : Provides a component centric view on to the instrument.">ComponentInfo</a> and <a class="el" href="../../de/d2f/classMantid_1_1Geometry_1_1DetectorInfo.html" title="Geometry::DetectorInfo is an intermediate step towards a DetectorInfo that is part of Instrument-2....">DetectorInfo</a> are cross-linked, so they are always held together. Both share one parameter store. The metadata is null if none was given. Made by makeBeamlineRef, the two pointers share one owner, so holding either keeps both alive.</p>
 <p>Views of the beamline (<a class="el" href="../../d7/dca/classMantid_1_1Geometry_1_1Component.html" title="Component is a wrapper for a Component which can modify some of its parameters, e....">Component</a> and its subclasses) may write to it only if it is writable. A beamline shared by several owners, such as the cached base beamline of an instrument, is not. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00028">28</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00029">29</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a5e38beabfb0c73a49d9aa5ef2f8d87ee" name="a5e38beabfb0c73a49d9aa5ef2f8d87ee"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5e38beabfb0c73a49d9aa5ef2f8d87ee">&#9670;&#160;</a></span>mutableComponentInfo()</h2>
@@ -152,7 +155,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00744">744</a> of file <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html">BeamlineBuilder.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00033">writable</a>.</p>
+<p class="reference">References <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00034">writable</a>.</p>
 
 </div>
 </div>
@@ -175,7 +178,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00752">752</a> of file <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html">BeamlineBuilder.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00033">writable</a>.</p>
+<p class="reference">References <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00034">writable</a>.</p>
 
 </div>
 </div>
@@ -194,9 +197,9 @@ Public Attributes</h2></td></tr>
 
 <p>The base beamline this one was cloned from, such as a workspace's from its instrument's; null for a base. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00035">35</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00036">36</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01642">Mantid::Geometry::Instrument::ownedBeamline()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01664">Mantid::Geometry::Instrument::ownedBeamline()</a>.</p>
 
 </div>
 </div>
@@ -212,9 +215,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00029">29</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00030">30</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01628">Mantid::Geometry::Instrument::cloneBeamline()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01705">Mantid::Geometry::Instrument::fromBeamline()</a>, and <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00424">Mantid::Geometry::InstrumentVisitor::makeWrappers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01650">Mantid::Geometry::Instrument::cloneBeamline()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01729">Mantid::Geometry::Instrument::fromBeamline()</a>, <a class="el" href="../../df/d2a/InstrumentVisitor_8cpp_source.html#l00424">Mantid::Geometry::InstrumentVisitor::makeWrappers()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01769">Mantid::Geometry::Instrument::treeFromBeamline()</a>.</p>
 
 </div>
 </div>
@@ -230,9 +233,30 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00030">30</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00031">31</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01628">Mantid::Geometry::Instrument::cloneBeamline()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01705">Mantid::Geometry::Instrument::fromBeamline()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01650">Mantid::Geometry::Instrument::cloneBeamline()</a>, <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01729">Mantid::Geometry::Instrument::fromBeamline()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01769">Mantid::Geometry::Instrument::treeFromBeamline()</a>.</p>
+
+</div>
+</div>
+<a id="a679c200fc8f2f72f53d0e6eba7f0052c" name="a679c200fc8f2f72f53d0e6eba7f0052c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a679c200fc8f2f72f53d0e6eba7f0052c">&#9670;&#160;</a></span>legacyInstrument</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt;const <a class="el" href="../../da/d03/classMantid_1_1Geometry_1_1Instrument.html">Instrument</a>&gt; Mantid::Geometry::BeamlineRef::legacyInstrument {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Transitional, until every component class is a view: the base instrument whose legacy tree holds the components of classes not yet converted. </p>
+<p>Null for a beamline with no legacy tree. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00039">39</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01664">Mantid::Geometry::Instrument::ownedBeamline()</a>.</p>
 
 </div>
 </div>
@@ -248,9 +272,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00031">31</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00032">32</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01628">Mantid::Geometry::Instrument::cloneBeamline()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01705">Mantid::Geometry::Instrument::fromBeamline()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01650">Mantid::Geometry::Instrument::cloneBeamline()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01729">Mantid::Geometry::Instrument::fromBeamline()</a>.</p>
 
 </div>
 </div>
@@ -268,9 +292,9 @@ Public Attributes</h2></td></tr>
 
 <p>Whether views of this beamline may write to it. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00033">33</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html#l00034">34</a> of file <a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">BeamlineRef.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00744">mutableComponentInfo()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00752">mutableDetectorInfo()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01642">Mantid::Geometry::Instrument::ownedBeamline()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00744">mutableComponentInfo()</a>, <a class="el" href="../../d9/d24/BeamlineBuilder_8cpp_source.html#l00752">mutableDetectorInfo()</a>, and <a class="el" href="../../dc/d53/Geometry_2src_2Instrument_8cpp_source.html#l01664">Mantid::Geometry::Instrument::ownedBeamline()</a>.</p>
 
 </div>
 </div>

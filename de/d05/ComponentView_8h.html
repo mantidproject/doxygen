@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Mantid: Framework/Geometry/inc/MantidGeometry/ComponentParser.h File Reference</title>
+<title>Mantid: Framework/Geometry/inc/MantidGeometry/Instrument/ComponentView.h File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -85,28 +85,32 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="../../dir_bcbb2cf9a3d3d83e5515c82071a07177.html">Framework</a></li><li class="navelem"><a class="el" href="../../dir_dda9861aa22ac52b654e4d0c3e7e9067.html">Geometry</a></li><li class="navelem"><a class="el" href="../../dir_92cae71d393c9d3a35a6375a15a05a67.html">inc</a></li><li class="navelem"><a class="el" href="../../dir_5ba86845492c000f76fd9320e3ed99fb.html">MantidGeometry</a></li>  </ul>
+<li class="navelem"><a class="el" href="../../dir_bcbb2cf9a3d3d83e5515c82071a07177.html">Framework</a></li><li class="navelem"><a class="el" href="../../dir_dda9861aa22ac52b654e4d0c3e7e9067.html">Geometry</a></li><li class="navelem"><a class="el" href="../../dir_92cae71d393c9d3a35a6375a15a05a67.html">inc</a></li><li class="navelem"><a class="el" href="../../dir_5ba86845492c000f76fd9320e3ed99fb.html">MantidGeometry</a></li><li class="navelem"><a class="el" href="../../dir_826195f91abe905d3bc1411fd8563924.html">Instrument</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a>  </div>
-  <div class="headertitle"><div class="title">ComponentParser.h File Reference</div></div>
+  <div class="headertitle"><div class="title">ComponentView.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;MantidGeometry/DllConfig.h&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../d0/da1/Component_8h_source.html">MantidGeometry/Instrument/Component.h</a>&quot;</code><br />
-<code>#include &lt;Poco/DOM/NamedNodeMap.h&gt;</code><br />
-<code>#include &lt;Poco/SAX/Attributes.h&gt;</code><br />
-<code>#include &lt;Poco/SAX/ContentHandler.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="../../df/d56/IComponent_8h_source.html">MantidGeometry/IComponent.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../d8/dab/BeamlineRef_8h_source.html">MantidGeometry/Instrument/BeamlineRef.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../d9/de9/Quat_8h_source.html">MantidKernel/Quat.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../d5/dc2/V2D_8h_source.html">MantidKernel/V2D.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../dd/dcf/V3D_8h_source.html">MantidKernel/V3D.h</a>&quot;</code><br />
+<code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 </div>
-<p><a href="../../d4/d69/ComponentParser_8h_source.html">Go to the source code of this file.</a></p>
+<p><a href="../../de/d05/ComponentView_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d0a/classMantid_1_1Geometry_1_1ComponentParser.html">Mantid::Geometry::ComponentParser</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This class implements the <a class="el" href="../../db/d3d/namespacePoco.html">Poco</a> SAX ContentHandler class for reading component XML.  <a href="../../d4/d0a/classMantid_1_1Geometry_1_1ComponentParser.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9c/classMantid_1_1Geometry_1_1ComponentView.html">Mantid::Geometry::ComponentView</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A <a class="el" href="../../dd/d9c/classMantid_1_1Geometry_1_1ComponentView.html" title="A ComponentView is what a workspace gives for a generic Component of its instrument.">ComponentView</a> is what a workspace gives for a generic <a class="el" href="../../d7/dca/classMantid_1_1Geometry_1_1Component.html" title="Component is a wrapper for a Component which can modify some of its parameters, e....">Component</a> of its instrument.  <a href="../../dd/d9c/classMantid_1_1Geometry_1_1ComponentView.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -115,6 +119,10 @@ Namespaces</h2></td></tr>
 <tr class="memdesc:d8/d8e/namespaceMantid"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper class which provides the Collimation Length for SANS instruments. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:dc/d67/namespaceMantid_1_1Geometry" id="r_dc/d67/namespaceMantid_1_1Geometry"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d67/namespaceMantid_1_1Geometry.html">Mantid::Geometry</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:db/d3d/namespacePoco" id="r_db/d3d/namespacePoco"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d3d/namespacePoco.html">Poco</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:db/db7/namespacePoco_1_1XML" id="r_db/db7/namespacePoco_1_1XML"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db7/namespacePoco_1_1XML.html">Poco::XML</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 </div><!-- contents -->
